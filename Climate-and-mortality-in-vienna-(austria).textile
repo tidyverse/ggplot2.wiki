@@ -134,7 +134,25 @@ str(mort)
 
     
 
- Morning = climate[climate$time=="7:00",c(1,3)] Noon = climate[climate$time=="14:00",c(1,3)] Noon[,2] = replace(Noon$PET, Noon$PET<NOON_LIMIT, NA) Morning[,2] = replace(Morning$PET, Morning$PET<MORNING_LIMIT, NA) names(Noon) = c("Day", "Noon") names(Morning) = c("Day", "Morning") tmp = merge(Noon, mort, by="Day") tmp = merge(tmp, Morning, by="Day") data = melt(tmp, id="Day") data = rbind(data, data.frame(Day=heatwave$Day, variable="Duration", value=heatwave$Duration)) scm = scale_colour_manual("", values = c( "Mortality (%)" = "gray72", "PET (°C)"="red", "Baseline"= "darkolivegreen4", "Gaussian filter 14d" = "darkred")) sfm = scale_fill_manual("Days with Heat Load", values=c("Duration (d)"="darkred")) p = ggplot(data, aes(Day, value)) p = p + geom_rect(subset = .(variable == "Duration"), aes(xmin=Day, xmax=Day-value, ymin=ifelse(min(value)>0, min(value)-1, 0), ymax=value, fill="Duration (d)")) p = p + geom_line(subset = .(variable == "Mortality"), aes(color="Mortality (%)")) p = p + geom_linerange(subset = .(variable == "Noon") , aes(ymin=min(data[data$variable=="Noon",]$value, na.rm=T), color="PET (°C)", ymax=value)) p = p + geom_linerange(subset = .(variable == "Morning"), aes(ymin=min(data[data$variable=="Morning" ,]$value, na.rm=T), color="PET (°C)", ymax=value)) p = p + facet_grid(variable ~ . , scale="free_y") + scale_y_continuous("") + scale_x_date("") p = p + geom_line(aes(x=Day, y=c(rep(NA, length(value[variable=="Mortality"])), # is there a more simple way for this? rep(mean(value[variable=="Mortality"]), length(value[variable=="Mortality"])), rep(NA, length(value[variable=="Mortality"])), rep(NA, length(value[variable=="Duration"]))), colour="Baseline", ymax=value)) p = p + geom_line(aes(x=Day, y=c(rep(NA, length(value[variable=="Mortality"])), gf(value[variable=="Mortality"], 14), rep(NA, length(value[variable=="Mortality"])), rep(NA, length(value[variable=="Duration"]))), colour="Gaussian filter 14d", ymax=value)) p = p + opts(title=TITLE) + opts(panel.margin=unit(0,"lines")) + scm + sfm 
+Morning = climate[climate$time=="7:00",c(1,3)] 
+Noon = climate[climate$time=="14:00",c(1,3)] 
+Noon[,2] = replace(Noon$PET, Noon$PET<NOON_LIMIT, NA) 
+Morning[,2] = replace(Morning$PET, Morning$PET<MORNING_LIMIT, NA) 
+names(Noon) = c("Day", "Noon") 
+names(Morning) = c("Day", "Morning") 
+tmp = merge(Noon, mort, by="Day") 
+tmp = merge(tmp, Morning, by="Day") 
+data = melt(tmp, id="Day") 
+data = rbind(data, data.frame(Day=heatwave$Day, variable="Duration", value=heatwave$Duration)) 
+scm = scale_colour_manual("", values = c( "Mortality (%)" = "gray72", "PET (°C)"="red", "Baseline"= "darkolivegreen4", "Gaussian filter 14d" = "darkred")) 
+sfm = scale_fill_manual("Days with Heat Load", values=c("Duration (d)"="darkred")) 
+p = ggplot(data, aes(Day, value)) 
+p = p + geom_rect(subset = .(variable == "Duration"), aes(xmin=Day, xmax=Day-value, ymin=ifelse(min(value)>0, min(value)-1, 0), ymax=value, fill="Duration (d)")) 
+p = p + geom_line(subset = .(variable == "Mortality"), aes(color="Mortality (%)")) p = p + geom_linerange(subset = .(variable == "Noon") , aes(ymin=min(data[data$variable=="Noon",]$value, na.rm=T), color="PET (°C)", ymax=value)) 
+p = p + geom_linerange(subset = .(variable == "Morning"), aes(ymin=min(data[data$variable=="Morning" ,]$value, na.rm=T), color="PET (°C)", ymax=value)) p = p + facet_grid(variable ~ . , scale="free_y") + scale_y_continuous("") + scale_x_date("") 
+p = p + geom_line(aes(x=Day, y=c(rep(NA, length(value[variable=="Mortality"])), # is there a more simple way for this? rep(mean(value[variable=="Mortality"]), length(value[variable=="Mortality"])), rep(NA, length(value[variable=="Mortality"])), rep(NA, length(value[variable=="Duration"]))), colour="Baseline", ymax=value)) 
+p = p + geom_line(aes(x=Day, y=c(rep(NA, length(value[variable=="Mortality"])), gf(value[variable=="Mortality"], 14), rep(NA, length(value[variable=="Mortality"])), rep(NA, length(value[variable=="Duration"]))), colour="Gaussian filter 14d", ymax=value)) 
+p = p + opts(title=TITLE) + opts(panel.margin=unit(0,"lines")) + scm + sfm 
 </pre>
 
 +Comment:+

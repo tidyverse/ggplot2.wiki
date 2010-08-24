@@ -1,5 +1,4 @@
 
-
 Perhaps useful, perhaps not.
 
 <pre>
@@ -26,6 +25,7 @@ add(last_plot(),
 
 # or
 
-qplot(mpg, wt, data=mtcars, facets = vs ~ am) last_plot() + list( scale_colour_brewer(palette="Set1"), scale_x_continuous("x axis")
+qplot(mpg, wt, data=mtcars, facets = vs ~ am) 
+last_plot() + list( scale_colour_brewer(palette="Set1"), scale_x_continuous("x axis")
 )
 </pre>

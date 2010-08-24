@@ -22,7 +22,7 @@ Once your page is complete, link to it from the case studies page, and send me a
 Judging will be done by three judges from the R community to be announced.
 
 <h3>Prizes</h3> 
-[[Revolution Analytics|http://www.revolutionanalytics.com/]] has donated a 32 GB ipod touch. [[Springer|http://www.springer.com/statistics?SGWID=0-10128-0-0-0]] has donated two free books (of your choice) from the useR series.  The judges will pick a grand prize winner to receive the ipod and two finalists to each receive a free book.
+[[Revolution Analytics|http://www.revolutionanalytics.com/]] has donated a 32 GB ipod touch. [[Springer|http://www.springer.com/statistics?SGWID=0-10128-0-0-0]] has donated two free books (of your choice) from the Use R! series.  The judges will pick a grand prize winner to receive the ipod and two finalists to each receive a free book.
 
 <h3>Deadline</h3>
 Competition closes 1 October 2010.

@@ -6,7 +6,9 @@ Welcome to the ggplot2 wiki.
 
 [[Ways to support ggplot2]]
 
-Case studies
+Announcing the 2010 [[Case study competition]]. Grand prize: 32 GB ipod touch. First and second prizes: Springer Use R! book of your choice.
+
+Example case studies from 2009 competition
 
     * [[Mapping orientation of coral reef fish]], Jean-Olivier Irisson (JiHO)
     * [[Transmission through arrays of gold particles]], Baptiste Auguié

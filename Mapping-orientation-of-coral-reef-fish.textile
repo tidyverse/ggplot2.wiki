@@ -16,8 +16,6 @@ library("ggplot2")
 
 load("ggplot-case-study.Rdata")
 
-Look through this guide and explore how to do research online!
-
 
 head(s)
 # biological data, has columns

@@ -1,1 +1,34 @@
-Welcome to the ggplot2 wiki!
+
+Elegant graphics for data analysis
+
+Welcome to the ggplot2 wiki.
+
+[[Why use ggplot2?]] 
+
+[[Ways to support ggplot2]]
+
+Case studies
+
+    * [[Mapping orientation of coral reef fish]], Jean-Olivier Irisson (JiHO)
+    * [[Transmission through arrays of gold particles]], Baptiste Auguié
+    * [[Reliability of and correlations between attention networks]], Mike Lawrence
+    * [[Climate and Mortality in Vienna (Austria)]], Stefan Muthers
+    * [[Flying over the USA]], Heike Hofmann, Iowa State University
+
+Related sites:
+
+    * Web based ggplot2 gui[[http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 
+    * Learnr[[http://learnr.wordpress.com/]] blog 
+
+Tips and tricks 
+
+    * [[Align two plots on a page]] 
+    * [[alternative notation for multiple additions to a plot]]
+    * [[Mathematical annotations]]
+
+Getting help
+
+    * [[Creating a reproducible example]]
+    * [[Blog posts about ggplot2]]
+
+ [[ggplot-add-ons: experimental package hosted on r-forge]]

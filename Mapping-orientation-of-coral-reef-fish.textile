@@ -96,9 +96,8 @@ ggplot(s) + pLiz + pDrift + pOrient +
 # the data is specified in each layer so I could have used and empty 
 # ggplot call: ggplot() 
 <\pre>
-[[<img src="http://imgur.com/tq7Gi.jpg" alt="" title="Hosted by imgur.com" />|float]]
 
-The attachement section below has a high resolution PNG and a PDF file of the plot.
+[[<img src="http://imgur.com/tq7Gi.jpg" alt="" title="Hosted by imgur.com" />|float]] The attachment section below has a high resolution PNG and a PDF file of the plot.
 
 The curvature of the drift trajectories (red arrows) at the N-E in the case of individuals reveals the existence of eddies in this region. The orientation arrows (black ones) suggest that larvae do not orient in any consistent manner in response to the eddy or in relation to the island.
 
@@ -118,3 +117,43 @@ After these spatial observations, I focused on one possible explanation of the o
 
 As a first step (and this will be the only step presented here) I tried to relate the direction of orientation to the time of the day, which is correlated with the azimuth of the sun in the sky. To do that I plotted the mean angle and coloured it according to the time of the day. The polar coordinates of ggplot came handy to represent those angles:
 
+<pre>
+library("ggplot2")
+
+load("ggplot-case-study.Rdata")
+
+# compute time of the day (hour)
+s$hour = as.numeric(substr(s$timeIn,1,2)) + as.numeric(substr(s$timeIn,4,5))/60
+
+# create a fake y column to visually separate schools from individuals while
+# still keeping them on the same plot. The main purpose of this plot is not
+# to compare schools to individuals so it does not need to oppose them as
+# strongly as the preceding one.
+s$y = ifelse(s$nbFish=="school",0.9,1.1)
+
+# plot angles of orientation, coloured depending on time of the day
+ggplot() + geom_point(aes(x=mean, y=y, colour=hour, shape=nbFish), data=s,
+                      size=3, alpha=0.7) +
+         scale_colour_gradient("Hour of day") +
+         scale_shape("Number of fishes") +
+         coord_polar() +
+         scale_x_continuous("", limits=c(0,360),
+                      breaks=seq(0,360-1,by=45),
+                      labels=c("N","N-E","E","S-E","S","S-W","W","N-W")) +
+         scale_y_continuous("",limits=c(0,1.2), breaks=1)
+# add custom, geographical labels for the angle
+# remove most the grid on Y. Y has no real meaning here
+</pre>
+
+[[http://imgur.com/tq7Gi.jpg|float]] This plots also highlights the South-western direction of schools (triangles), but in a way that is more difficult to relate to reality than the first one.
+
+The fact that colors are mostly mixed everywhere suggests that there is no evident relation with the time of the day. And indeed, a circular regression of orientation angles against either time of day or the computed azimuth of the sun is not significant.
+
+
+So it would seem those baby fish were in fact not using the sun to orient. What they actually use is still a mystery...
+
+ 
+
+-- Jean-Olivier Irisson
+
+Rosenstiel School of Marine and Atmospheric Sciences, University of Miami, Florida, USA. 

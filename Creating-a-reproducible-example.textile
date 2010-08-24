@@ -1,0 +1,8 @@
+It is much easier for others to help you if you provide a reproducible example of your problem. The less time it takes someone to reproduce your problem, the more time they have to help you fix.  The ideal reproducible example should allow the reader to copy and paste from your email in to a clean R session.  This means you should:
+
+ 
+
+* Load all necessary packages with library(), especially library(ggplot2)
+* Either use built in datasets to demonstrate the problem or include your data by pasting in the output of dput(yourdf)
+* Check that wrapping your message to 60 characters wide (as many email clients will do) doesn't break your code.
+* Tested your example by copying and pasting into a new R session

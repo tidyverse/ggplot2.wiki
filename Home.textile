@@ -2,9 +2,9 @@ Elegant graphics for data analysis
 
 Welcome to the ggplot2 wiki.
 
-[[Why use ggplot2]]? 
+* [[Why use ggplot2]]? 
 
-[[Ways to support ggplot2]]
+* [[Ways to support ggplot2]]
 
 Announcing the 2010 [[Case study competition]]. Grand prize: 32 GB ipod touch. First and second prizes: Springer Use R! book of your choice.
 

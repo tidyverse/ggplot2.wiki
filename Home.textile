@@ -1,4 +1,3 @@
-
 Elegant graphics for data analysis
 
 Welcome to the ggplot2 wiki.
@@ -17,8 +16,8 @@ Case studies
 
 Related sites:
 
-    * Web based ggplot2 gui[[http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 
-    * Learnr[[http://learnr.wordpress.com/]] blog 
+    * [[Web based ggplot2 gui|http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 
+    * [[Learnr blog|http://learnr.wordpress.com/]]
 
 Tips and tricks 
 

@@ -1,33 +1,33 @@
 Elegant graphics for data analysis
 
+*Announcing the 2010 [[Case study competition]].* Grand prize: 32 GB ipod touch. First and second prizes: Springer Use R! book of your choice.
+
 Welcome to the ggplot2 wiki.
-
 * [[Why use ggplot2]]? 
-
 * [[Ways to support ggplot2]]
 
-Announcing the 2010 [[Case study competition]]. Grand prize: 32 GB ipod touch. First and second prizes: Springer Use R! book of your choice.
+ggplot2 case studies
 
-Example case studies from 2009 competition
-
+2009
     * [[Mapping orientation of coral reef fish]], Jean-Olivier Irisson (JiHO)
     * [[Transmission through arrays of gold particles]], Baptiste Auguié
     * [[Reliability of and correlations between attention networks]], Mike Lawrence
     * [[Climate and Mortality in Vienna (Austria)]], Stefan Muthers
     * [[Flying over the USA]], Heike Hofmann, Iowa State University
 
-Related sites:
+2010
 
+
+Related sites:
     * [[Web based ggplot2 gui|http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 
     * [[Learnr blog|http://learnr.wordpress.com/]]
 
 Tips and tricks 
-
     * [[Align two plots on a page]] 
     * [[alternative notation for multiple additions to a plot]]
     * [[Mathematical annotations]]
 
-Getting help
+<h3>Getting help</h3>
 
     * [[Creating a reproducible example]]
     * [[Blog posts about ggplot2]]

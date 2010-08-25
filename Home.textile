@@ -1,6 +1,6 @@
 Elegant graphics for data analysis
 
-*Announcing the 2010 [[Case study competition]].* Grand prize: 32 GB ipod touch. First and second prizes: Springer Use R! book of your choice.
+<center>*Announcing the 2010 [[Case study competition]].* Grand prize: 32 GB ipod touch. First and second prizes: Springer Use R! book of your choice</center>
 
 Welcome to the ggplot2 wiki.
 * [[Why use ggplot2]]? 
@@ -27,7 +27,7 @@ Tips and tricks
     * [[alternative notation for multiple additions to a plot]]
     * [[Mathematical annotations]]
 
-<h3>Getting help</h3>
+Getting help
 
     * [[Creating a reproducible example]]
     * [[Blog posts about ggplot2]]

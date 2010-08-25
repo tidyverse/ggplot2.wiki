@@ -14,7 +14,7 @@ If you want to, you might also want to show some other related plots, or some of
     * [[Climate and Mortality in Vienna (Austria)]], Stefan Muthers
     * [[Flying over the USA]], Heike Hofmann, Iowa State University
 
-Once your page is complete, link to it from the case studies page, and send me an email (hadley@rice.edu) with your contact details so that I can get in touch if you win.
+Once your page is complete, link to it from the case studies list on the [[home]] page, and send me an email (hadley@rice.edu) with your contact details so that I can get in touch if you win.
 
 <h3>Judging</h3>
 Judging will be done by three judges from the R community.  Stay tuned for their names.

@@ -1,9 +1,9 @@
 The data is part of the ASA Data Expo 2009. One aspect we are interested in, is the daily pattern of flights across the US, as well as how this pattern is affected by extraordinary events, such as snow storms or hurricanes. In particular, we had a closer look at the following three dates. 
 cv service is great only in case you uncover your career plans and relevant data.
 
-    * January 19, 2006 - Just another day over the USA ([[movie]], [[data]])
-    * March 13, 1993 - The White Hurricane ([[movie]], [[data]])
-    * Attacks of Sep 11 ([[movie]], [[data]]) 
+    * January 19, 2006 - Just another day over the USA ([[data|jan19.csv]])
+    * March 13, 1993 - The White Hurricane ([[data|mar13.csv]])
+    * Attacks of Sep 11 ([[data|sep11.csv]]) 
 
 The movies are strung together from a sequence of ggplot2 stills taken at 2 min intervals throughout the day. 
 

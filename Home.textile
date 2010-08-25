@@ -6,6 +6,7 @@ First and second prizes: Springer Use R! book of your choice</center>
 Welcome to the ggplot2 wiki.
 * [[Why use ggplot2]]? 
 * [[Ways to support ggplot2]]
+* [[How to use this wiki]]
 
 ggplot2 case studies
 

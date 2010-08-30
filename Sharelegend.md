@@ -2,7 +2,7 @@
 
 Goal: align two plots, and place one or two legends on the side.
 
-It is sometimes possible to obtain good results by creating a dummy facetting of the data as in [[alignTwoPlots]]. For greater control, you can also use Grid to place the plots and the legends in an arbitrary layout,
+It is sometimes possible to obtain good results by creating a dummy facetting of the data as in [[Align-two-plots-on-a-page]]. For greater control, you can also use Grid to place the plots and the legends in an arbitrary layout,
 
 Idea:
 

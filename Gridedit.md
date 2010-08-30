@@ -1,4 +1,4 @@
-# Editing raw Grid objects from a ggplot requires a few steps,
+# Editing raw Grid objects from a ggplot
 
 1. save the plot as a grob
 2. locate the particular grob in the gTree

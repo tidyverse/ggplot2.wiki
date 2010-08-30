@@ -27,4 +27,4 @@ A simple example goes like this, (adpated from r-help, http://finzi.psych.upenn.
  
   grid.edit(gPath("texts.gTree", "GRID.text"), grep=TRUE,
              label=expression(alpha^2), gp=gpar(col="red"))
-```
+  ```

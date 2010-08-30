@@ -1,4 +1,4 @@
-# Share a legend with two ggplot2 graphs
+# Share a legend between two ggplot2 graphs
 
 Goal: align two plots, and place one or two legends on the side.
 

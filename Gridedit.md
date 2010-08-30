@@ -6,13 +6,8 @@
 
 A simple example goes like this, (adpated from r-help, http://finzi.psych.upenn.edu/Rhelp08/2009-May/199976.html)
 
-```ruby
-  ··def foo
-  ····puts 'bar'
-  ··end
-  ```
+```r
 
-```r¬
   library(ggplot2)
   p <- # minimal example
   qplot(0,0, geom="blank")+ annotate("text",0,0,label="alpha")
@@ -33,4 +28,5 @@ A simple example goes like this, (adpated from r-help, http://finzi.psych.upenn.
  
   grid.edit(gPath("texts.gTree", "GRID.text"), grep=TRUE,
              label=expression(alpha^2), gp=gpar(col="red"))
-   ```
+
+```

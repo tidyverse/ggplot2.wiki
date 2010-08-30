@@ -5,7 +5,8 @@
 3. call grid.edit() with the gPath constructed from the information of step #2
 
 A simple example goes like this, (adpated from r-help, http://finzi.psych.upenn.edu/Rhelp08/2009-May/199976.html)
-```S
+
+```r
   library(ggplot2)
   p <- # minimal example
   qplot(0,0, geom="blank")+ annotate("text",0,0,label="alpha")

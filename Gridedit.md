@@ -6,12 +6,6 @@
 
 A simple example goes like this, (adpated from r-help, http://finzi.psych.upenn.edu/Rhelp08/2009-May/199976.html)
 
-```ruby
-  ··def foo
-  ····puts 'bar'
-  ··end
-  ```
-
 ```S
   library(ggplot2)
   p <- # minimal example

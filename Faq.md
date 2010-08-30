@@ -17,3 +17,8 @@
 5. How do I pass a variable to ggplot() in a function?
 
 *you can use aes_string() to pass variables as character strings.*
+
+6. Is it possible to place the strip labels on the left side?
+
+*Not currently. See r-help [[http://www.mail-archive.com/r-help@r-project.org/msg105950.html]] for a hack that might work in some cases.*
+

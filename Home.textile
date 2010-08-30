@@ -27,7 +27,7 @@ Related sites:
 Tips and tricks 
     * [[Align two plots on a page]] 
     * [[alternative notation for multiple additions to a plot]]
-    * [[Mathematical annotations]]
+    * [[Mathematical annotations | plotmath]]
 
 Getting help
 

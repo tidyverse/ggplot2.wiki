@@ -1,10 +1,9 @@
 
-
 Goal: two plots with different meaning (y-scale, geom, etc.) need to be aligned for they share a common x-axis.
 
 This is currently difficult to achieve in ggplot2 (the latticeExtra package, base graphics, and raw Grid can be considered as an alternative). However, it is often possible to obtain good results by creating a dummy facetting of the data as in the following example:
 
-<pre>
+```r
 library(ggplot2)
 x <- seq(1992, 2002, by=2)
 
@@ -24,4 +23,4 @@ p <- p + layer(data= d1,  geom = c( "line"), stat = "identity")
 p <- p + layer(data=d2, mapping=aes(colour=z, fill=z),  geom =
 c("tile"), stat = "identity")
 p
-
+```

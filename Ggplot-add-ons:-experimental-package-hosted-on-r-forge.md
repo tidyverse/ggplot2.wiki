@@ -7,10 +7,10 @@ The ggplot-add-ons project currently contains one package, ggExtra, with a few t
 * Some helping functions are provided in the gridExtra package (a required dependency), such as wrappers around grid.layout, etc.
 
 The binaries of the package are [[here|http://r-forge.r-project.org/projects/ggplot-add-ons/]], for subversion access you'll need to join the [[googlecode project|http://code.google.com/p/ggextra/]]. To install it, run,
-<pre>
+```r
 install.packages("ggExtra", repos="http://R-Forge.R-project.org")
 library(ggExtra)
 ?ggExtra
-</pre>
+```
 
  Note that the [[gridExtra|http://code.google.com/p/gridextra/]] package is a required dependency.

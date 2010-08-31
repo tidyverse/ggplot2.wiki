@@ -34,4 +34,4 @@ Getting help
     * [[Creating a reproducible example]]
     * [[Blog posts about ggplot2]]
 
- [[ggplot-add-ons: experimental package hosted on r-forge]]
+ [[ggExtra: experimental package hosted on r forge]]

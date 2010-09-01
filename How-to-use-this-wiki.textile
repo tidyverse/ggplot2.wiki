@@ -1,4 +1,4 @@
-The github wiki uses an API called [[gollum|http://github.com/github/gollum]]. The best description of gollum and the syntax it supports can be found in the gollum readme, [[hereIhttp://github.com/github/gollum/blob/master/README.md]]. Below is a general summary.
+The github wiki uses an API called [[gollum|http://github.com/github/gollum]]. The best description of gollum and the syntax it supports can be found in the gollum readme, [[here|http://github.com/github/gollum/blob/master/README.md]]. Below is a general summary.
 
 <h3>To create a new page </h3>
 
@@ -16,7 +16,7 @@ To make a text link to a page within the wiki, write the name of the page and su
  <pre>
 '[[home]]
 </pre>
-links to the page named "Home." Note: don't leave a space between the double brackets. 
+links to the page named "Home." 
 
 <h3>To link to a html address.</h3>
 Begin with the double brackets, write the text you wish to appear as the link followed by a | and then the web address, and then close the double brackets. For example,

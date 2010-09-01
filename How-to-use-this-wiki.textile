@@ -27,5 +27,9 @@ Begin with the double brackets, write the text you wish to appear as the link fo
 The above will appear on the wiki page as [[google|http://www.google.com]]
 
 <h3>To add video, images, or files</h3>
-Unfortunately, the wiki does not yet host images, movies or files on its own. However, many free file hosting sites exist. To post a video, image, or file, first host it at one of these sites and then link to it at its url just like you would link to a webpage.
+Unfortunately, the wiki does not yet host images, movies or files on its own. However, many free file hosting sites exist. To post a video, image, or file, first host it at one of these sites and then link to it by typing the url between double brackets. The image section of the gollum [[readme|http://github.com/github/gollum/blob/master/README.md]] explains how to control alignment, size, and other features.
+
+For free image hosting, we recommend [[imgur|http://imgur.com/]].
+For free video hosting, we recommend [[vimeo|http://vimeo.com/]].
+
 

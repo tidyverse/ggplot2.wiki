@@ -9,9 +9,7 @@ Go to the page you wish to edit. Click the 'Edit' button at the top right corner
 <h3>To link to a page</h3>
 
 To make a text link to a page within the wiki, write the name of the page and surround it with double brackets. For example,
-<pre>
-[[Home]]
-</pre>
+    [[Link]]
 links to the page named home. 
 
 To link to a html address. Begin with the double brackets, write the text you wish to appear as the link followed by a | and then the web address, and then close the double brackets. For example,

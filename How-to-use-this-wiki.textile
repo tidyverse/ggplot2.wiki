@@ -1,6 +1,10 @@
+The github wiki uses an API called [[gollum|http://github.com/github/gollum]]. The best description of gollum and the syntax it supports can be found in the gollum readme, [[hereIhttp://github.com/github/gollum/blob/master/README.md]]. Below is a general summary.
+
 <h3>To create a new page </h3>
 
 Click the 'New Page' button at the top right corner of the wiki. Github will open a web interface that allows you to create your page. When you are finished, click the create button at the bottom of the page.
+
+The wiki supports a variety of mark up syntaxes including [[MarkdownIhttp://en.wikipedia.org/wiki/Markdown]] and [[Textile|http://en.wikipedia.org/wiki/Textile_(markup_language)]]. Choose the syntax you prefer from the selection box in the top right corner.
 
 <h3>To modify a page</h3>
 
@@ -9,12 +13,15 @@ Go to the page you wish to edit. Click the 'Edit' button at the top right corner
 <h3>To link to a page</h3>
 
 To make a text link to a page within the wiki, write the name of the page and surround it with double brackets. For example,
-    [[Link]]
-links to the page named home. 
+ <pre>
+[ [ home ] ]
+</pre>
+links to the page named "Home." Note: don't leave a space between the double brackets. 
 
-To link to a html address. Begin with the double brackets, write the text you wish to appear as the link followed by a | and then the web address, and then close the double brackets. For example,
+<h3>To link to a html address.</h3>
+Begin with the double brackets, write the text you wish to appear as the link followed by a | and then the web address, and then close the double brackets. For example,
 <pre>
-[[google|http://www.google.com]]
+[ [ google|http://www.google.com ] ]
 </pre>
 
 The above will appear on the wiki page as [[google|http://www.google.com]]

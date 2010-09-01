@@ -10,17 +10,17 @@ Click the 'Edit' button at the top right corner of the wiki. Github will open th
 
 To make text link to a page within the wiki, write the name of the page and surround it with double brackets. For example,
 
-<pre>
-[[Home]]
-</pre>
+
+    [[Home]]
+
 
 links to the page named home. 
 
 To link to a html address. Begin with the double brackets, write the text you wish to appear as the link followed by a | and then the web address, and then close the double brackets. For example,
 
-<pre>
-[[google|http://www.google.com]]
-</pre>
+
+    [[google|http://www.google.com]]
+
 
 The above will appear on the wiki page as [[google|http://www.google.com]]
 

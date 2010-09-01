@@ -31,7 +31,6 @@ relplot_base = ggplot(
 [[http://imgur.com/OwaEc.jpg]]
 
 The question of correlation is addressed in figure 2, containing a modified correlation matrix. The diagonal contains variable labels for the correlation matrix. Right-of-diagonal panels represent the data split by study, organized in an analogous manner as in figure 1. Left-of-diagonal panels contain the weighted mean correlation across the 15 studies, and whether this mean may be considered significantly different from zero is mapped to the color of the text, white for significant, black for non-significant (panels are otherwise filled with a 50% grey to equate contrast across significance).
-Review this post and learn how to do research on the internet!
 
 This graphic describes small but significant correlations amongst the network scores, both with and between measures (RT & ER), suggesting that the networks are not independent, at least as measured by the ANT. Indeed, the true magnitude of these correlations may be greater than that observed by the current data, as the reliability of a measure places an upper limit on the magnitude of its associated correlations and we previously observed less than perfect reliability in these scores. Using Spearman's (1907) correction, for example, the correlation between Alerting and Executive networks measured in error rate is -.97.
 

@@ -41,6 +41,6 @@ Enhancing ggplot2
 
 Getting help
 
-    * [[Faq| Frequently Asked Questions]]
+    * [[Frequently asked questions]]
     * [[Creating a reproducible example]]
     * [[Blog posts about ggplot2]]

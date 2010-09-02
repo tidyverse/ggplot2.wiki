@@ -18,6 +18,7 @@ ggplot2 case studies
     * [[Flying over the USA]], Heike Hofmann, Iowa State University
 
 2010
+    * 
 
 
 Related sites:

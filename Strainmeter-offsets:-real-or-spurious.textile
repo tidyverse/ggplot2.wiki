@@ -56,7 +56,7 @@ fontpar<-par(ps=16)
 
 www <- "http://kook.ucsd.edu/pub/offset.values"
 offsetdf <- read.table(www,h=F)
-data<-"tmpR02"
+data <- "http://kook.ucsd.edu/pub/elmayor.txt"
 thydf=read.table(data,header=TRUE)
 thy<-thydf$theory
 stafact=factor(thydf$sta)
@@ -335,7 +335,7 @@ h3. Case Study: the M7.2 Sierra El Mayor earthquake of April 4th, 2010
 
 The command line to produce this plot (if the R code is in 'radial.R') is
 
-@Rscript radial.R "2009:364 M5.9 BAJA"@
+@Rscript radial.R "2010:094 M7.2 MAYOR"@
 
 Here's the result, after ghostscript conversion (to 32-bit alpha png):
 [[http://kook.ucsd.edu/pub/elmayor.png]]

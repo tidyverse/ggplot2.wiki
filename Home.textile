@@ -35,7 +35,7 @@ Enhancing ggplot2
 
    * [[Creating a new geom]]
    * [[Editing raw Grid objects from a ggplot]]
-   * [[ggExtra: experimental package hosted on r forge]]
+   * [[ggExtra]]
    * [[latticedl|http://crantastic.org/packages/latticedl]]
    * [[GGally|http://crantastic.org/packages/GGally]]
 

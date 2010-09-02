@@ -18,8 +18,9 @@ The only argument to a theme function is the base_size, which is the text size o
 A theme is a list of options (opts()), the full list and its default values can be viewed by typing in the console,
 
 ```r
+library(ggplot2)
 theme_bw
-``` 
+```
 One can copy this definition, modify it, and assign it to a new theme,
 
 ```r

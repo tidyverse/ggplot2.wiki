@@ -6,27 +6,13 @@ _Scripps Institution of Oceanography_
 
 h3. Motivation
 
-As a geophysics graduate student, 
-I study data from instruments that measure strain (ratio of length change to original
-length) in the Earth's crust (where most earthquakes happen); they
-are installed along the Pacific and North American tectonic plate boundary.
+As a geophysics graduate student, I study data from instruments that measure strain (ratio of length change to original length) in the Earth's crust (where most earthquakes happen); they are installed along the Pacific and North American tectonic plate boundary.
 
-Since the installation of these instruments, some large earthquakes (near and far) 
-have caused the raw data to contain static offsets at the time of the quake.  From 
-first-order modeling of the crust, we expect to see an offset, depending
-mainly on earthquake-magnitude and -distance, but often the magnitude of the expected
-signal is well below the instrumental precision (0.1 nano-strain). Our observations of 
-offsets are often orders of magnitude larger than expected, and
-frequently have incorrect sign.
+Since the installation of these instruments, some large earthquakes (near and far) have caused the raw data to contain static offsets at the time of the quake.  From first-order modeling of the crust, we expect to see an offset, depending mainly on earthquake-magnitude and -distance, but often the magnitude of the expected signal is well below the instrumental precision (0.1 nano-strain). Our observations of offsets are often orders of magnitude larger than expected, and frequently have incorrect sign, as the case study below demonstrates.
 
 h3. Code
 
-This code is intended to provide a means to  thoroughly characterize all the observed
-offsets for a single earthquake so I can inter-compare earthquakes, stations, or channels; this facilitates
-identification or similarities, differences, and/or trends in my observations.  The theoretical 
-calculations are not done in R; rather, they are imported. This was my first attempt at 
-using sqldf.  I like the syntax very much and plan to use it frequently.  It made joining 
-datasets tractable and efficient.
+This code is intended to provide a means to  thoroughly characterize all the observed offsets for a single earthquake so I can inter-compare earthquakes, stations, or channels; this facilitates identification or similarities, differences, and/or trends in my observations.  The theoretical calculations are not done in R; rather, they are imported. This was my first attempt at using sqldf.  I like the syntax very much and plan to use it frequently.  It made joining datasets tractable and efficient.
 
 <pre>
 ##

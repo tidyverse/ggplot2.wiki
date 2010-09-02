@@ -17,7 +17,13 @@ If you want to, you might also want to show some other related plots, or some of
 Once your page is complete, link to it from the case studies list on the [[home]] page, and send me an email (hadley@rice.edu) with your contact details so that I can get in touch if you win.
 
 <h3>Judging</h3>
-Judging will be done by three judges from the R community.  Stay tuned for their names.
+Judging will be done by three judges from the R community:
+
+* David Smith, Revolution Analytics
+
+* Heike Hofmann, Iowa State University
+
+* Hadley Wickham, Rice University
 
 <h3>Prizes</h3> 
 

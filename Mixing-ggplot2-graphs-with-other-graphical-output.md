@@ -13,6 +13,9 @@ The Grid graphics system is more flexible and powerful than standard R graphics,
 
 The ```gridExra``` package provides a wrapper function for the most common case, where one wishes to arrange several plots on a rectangular grid,
 
+```r
+test
+```
 
 ## Place a foreign graphical element inside a ggplot
 

@@ -22,6 +22,7 @@ Before generating the plot, a column describing the mitochondrial gene in which 
 ##This code was written and devised by Ben Grady, graduate student at Vanderbilt University September, 8th 2010
 
 library(ggplot2)
+
 mitodata <- read.table("mito_data.txt", header=T)
 
 addgenelabel <- function(snp,gene)

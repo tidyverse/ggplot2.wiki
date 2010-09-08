@@ -4,7 +4,7 @@ While a Manhattan plot makes sense for nuclear DNA, in which the DNA is actually
 
 I have deemed this new plot the Solar Plot.
 
-[[IMG]http://imgur.com/PEToK.png[/IMG]]
+[http://i.imgur.com/PEToK.png]
 
 The data consists of 4 columns:
 

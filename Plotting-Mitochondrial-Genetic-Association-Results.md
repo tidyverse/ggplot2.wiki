@@ -4,29 +4,25 @@ While a Manhattan plot makes sense for nuclear DNA, in which the DNA is actually
 
 I have deemed this new plot the Solar Plot.
 
-Here is the code used to generate such a plot:
 
-##This code was written and devised by Ben Grady, graduate student at Vanderbilt University
-##September, 8th 2010
+The data consists of 4 columns:
+
+snp - The mitochondrial base-pair position of the genetic variant
+
+allele - The allele of the variant which is associated with higher or lower risk of Peripheral Neuropathy
+
+p -> The P-value of the statistical association between the genetic variant and Peripheral Neuropathy (The P-value indicates the probability of finding a test statistic as great or greater than the one found for this test given that the null hypothesis of no association is indeed true and a value of 0.05 is deemed significant)
+
+race -> The race stratum in which this association was tested. Race stratification was used to divide the sample into White, Black and Hispanic individuals.
+
+
+Before generating the plot, a column describing the mitochondrial gene in which the genetic variant is found will be added; addgenelabel is the function which will add this column. Next, I will add on a column for the negative log p-value. Because a smaller P value is better, it is easier to visualize a P-value using a negative log transformation. A set of points to define p = 0.05, the point of significance, will be added. I will also include an extra line to force the y axis to expand because changing the y range is not yet supported for polar plots. A color palette defined by gene will be included to help distinguish neighboring points. A dataframe containing the mitochondrial gene boundaries will be added for reference. A data frame is next generated to define all SNP positions and the genes associated with them. Finally, because there are no significant results for the Hispanic group and in the interest of reducing the room necessary to make the plot appropriately large, I will plot just the results from the White and Black strata.
+
+##This code was written and devised by Ben Grady, graduate student at Vanderbilt University September, 8th 2010
 
 library(ggplot2)
 mitodata <- read.table("mito_data.txt", header=T)
 
-#The data consists of 4 columns
-
-#snp - The mitochondrial base-pair position of the genetic variant
-
-#allele - The allele of the variant which is associated with higher or lower risk of Peripheral Neuropathy
-
-
-#p -> The P-value of the statistical association between the genetic variant and Peripheral Neuropathy (The P-value indicates the probability of finding a test statistic as great or greater than the one found for this test given that the null hypothesis of no association is indeed true and a value of 0.05 is deemed significant)
-
-#race -> The race stratum in which this association was tested. Race stratification was used to divide the sample into White, Black and Hispanic individuals.
-
-
-#Before generating the plot, a column describing the mitochondrial gene in which the genetic variant is found will be added
-
-#addgenelabel is the function which will add this column
 addgenelabel <- function(snp,gene)
 {
 gene <- ifelse(snp < 577,gene <- "Control-Region",
@@ -87,21 +83,15 @@ ifelse(snp < 17000,gene <- "Control-Region")
 mitodata$gene <- addgenelabel(mitodata$snp,mitodata$gene)
 str(mitodata)
 
-
-#Next, I will add on a column for the negative log p-value. Because a smaller P value is better, it is easier to visualize a P-value using a negative log transformation.
 mitodata$neglogp <- -1*log10(mitodata$p)
 
-#A set of points to define p = 0.05, the point of significance, will be added
 mitodata$neglogpline <- -1*log10(0.05)
 
-#I will add on an extra line to force the y axis to expand because changing the y range is not yet supported for polar plots.
 mitodata$extraline <- -3
 
-#A more descriptive race column is added to make the subplots easier to interpret
 mitodata$race2 <- ifelse(mitodata$race == 1, mitodata$race2 <-
 "White", ifelse(mitodata$race == 2, mitodata$race2 <- "Black", mitodata$race2 <- "Hispanic"))
 
-#A color palette defined by gene will be included to help distinguish neighboring points
 colours <- c("Control-Region" <- "lightblue4", "tRNA" <- "magenta4",
 "rRNA" <- "mediumaquamarine", "Non-Coding" <- "sienna4", "ND1" <-
 "magenta", "ND2" <- "mediumblue", "CO1" <- "olivedrab", "CO2" <-
@@ -110,16 +100,14 @@ colours <- c("Control-Region" <- "lightblue4", "tRNA" <- "magenta4",
 "pink4", "ND5" <- "yellow4", "ND6" <- "steelblue4", "CYB" <-
 "tan","red")
 
-#A dataframe containing the mitochondrial gene boundaries will be added for reference
+
 visibleboundaries <- c(1,576,1601,3229,4262,5511,7445,8269,9207,9990,10404,10766,12137,14148,14673,15887)
 bdries <- data.frame(x = visibleboundaries,y=-.5)
 bdries$gene <- addgenelabel(bdries$x,bdries$gene)
 
-#This is a data frame to define all SNP positions and the genes associated with them
 lines <- data.frame(x = seq(0,16567,by=1),y = 0)
 lines$gene <- addgenelabel(lines$x,lines$gene)
 
-#Because there are no significant results for the Hispanic group and in the interest of reducing the room necessary to make the plot appropriately large, I will plot just the results from the White and Black strata.
 whiteblack <- subset(mitodata, race != 3)
 
 p <- ggplot(whiteblack, aes(x = snp,y = neglogp,color = gene)) + 

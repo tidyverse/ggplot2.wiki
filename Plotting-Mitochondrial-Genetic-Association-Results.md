@@ -16,22 +16,15 @@ mitodata <- read.table("mito_data.txt", header=T)
 
 #snp - The mitochondrial base-pair position of the genetic variant
 
-#allele - The allele of the variant which is associated with
-#higher or lower risk of Peripheral Neuropathy
-
-#p -> The P-value of the statistical association between the genetic
-#variant and Peripheral Neuropathy (The P-value indicates the probability
-#of finding a test statistic as great or greater than the one found for this
-#test given that the null hypothesis of no association is indeed true and a 
-#value of 0.05 is deemed significant)
-
-#race -> The race stratum in which this association was tested.
-#Race stratification was used to divide the sample into White, Black and Hispanic
-#individuals.
+#allele - The allele of the variant which is associated with higher or lower risk of Peripheral Neuropathy
 
 
-#Before generating the plot, a column describing the mitochondrial gene in which
-#the genetic variant is found will be added
+#p -> The P-value of the statistical association between the genetic variant and Peripheral Neuropathy (The P-value indicates the probability of finding a test statistic as great or greater than the one found for this test given that the null hypothesis of no association is indeed true and a value of 0.05 is deemed significant)
+
+#race -> The race stratum in which this association was tested. Race stratification was used to divide the sample into White, Black and Hispanic individuals.
+
+
+#Before generating the plot, a column describing the mitochondrial gene in which the genetic variant is found will be added
 
 #addgenelabel is the function which will add this column
 addgenelabel <- function(snp,gene)
@@ -95,17 +88,13 @@ mitodata$gene <- addgenelabel(mitodata$snp,mitodata$gene)
 str(mitodata)
 
 
-#Next, I will add on a column for the negative log p-value
-#Because a smaller P value is better, it is easier to visualize
-#a P-value using a negative log transformation.
+#Next, I will add on a column for the negative log p-value. Because a smaller P value is better, it is easier to visualize a P-value using a negative log transformation.
 mitodata$neglogp <- -1*log10(mitodata$p)
 
-#A set of points to define p = 0.05, the point
-#of significance, will be added
+#A set of points to define p = 0.05, the point of significance, will be added
 mitodata$neglogpline <- -1*log10(0.05)
 
-#I will add on an extra line to force the y axis to expand because
-#changing the y range is not yet supported for polar plots.
+#I will add on an extra line to force the y axis to expand because changing the y range is not yet supported for polar plots.
 mitodata$extraline <- -3
 
 #A more descriptive race column is added to make the subplots easier to interpret
@@ -126,14 +115,11 @@ visibleboundaries <- c(1,576,1601,3229,4262,5511,7445,8269,9207,9990,10404,10766
 bdries <- data.frame(x = visibleboundaries,y=-.5)
 bdries$gene <- addgenelabel(bdries$x,bdries$gene)
 
-#This is a data frame to define all SNP positions and the
-#genes associated with them
+#This is a data frame to define all SNP positions and the genes associated with them
 lines <- data.frame(x = seq(0,16567,by=1),y = 0)
 lines$gene <- addgenelabel(lines$x,lines$gene)
 
-#Because there are no significant results for the Hispanic group and in the interest of 
-#reducing the room necessary to make the plot appropriately large, I will plot just the
-#results from the White and Black strata.
+#Because there are no significant results for the Hispanic group and in the interest of reducing the room necessary to make the plot appropriately large, I will plot just the results from the White and Black strata.
 whiteblack <- subset(mitodata, race != 3)
 
 p <- ggplot(whiteblack, aes(x = snp,y = neglogp,color = gene)) + 

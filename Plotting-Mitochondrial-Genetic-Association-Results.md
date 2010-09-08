@@ -83,6 +83,7 @@ ifelse(snp < 17000,gene <- "Control-Region")
 }
 
 mitodata$gene <- addgenelabel(mitodata$snp,mitodata$gene)
+
 str(mitodata)
 
 mitodata$neglogp <- -1*log10(mitodata$p)
@@ -104,10 +105,13 @@ colours <- c("Control-Region" <- "lightblue4", "tRNA" <- "magenta4",
 
 
 visibleboundaries <- c(1,576,1601,3229,4262,5511,7445,8269,9207,9990,10404,10766,12137,14148,14673,15887)
+
 bdries <- data.frame(x = visibleboundaries,y=-.5)
+
 bdries$gene <- addgenelabel(bdries$x,bdries$gene)
 
 lines <- data.frame(x = seq(0,16567,by=1),y = 0)
+
 lines$gene <- addgenelabel(lines$x,lines$gene)
 
 whiteblack <- subset(mitodata, race != 3)
@@ -118,4 +122,5 @@ geom_line(aes(y=extraline)) + geom_point(aes(x,y,color = gene),data=lines)  +
 scale_colour_manual(values = colours,"Genes",breaks = c("Control-Region","tRNA","rRNA","Non-Coding","ND1","ND2","CO1","CO2","ATP8","ATP6","CO3","ND3","ND4L","ND4","ND5","ND6","CYB"),labels = c("Control Region","tRNA","rRNA","Non-Coding","ND1","ND2","CO1","CO2","ATP8","ATP6","CO3","ND3","ND4L","ND4","ND5","ND6","CYB"))+
 opts(title = "Negative Log P-value of Mitochondrial Hits", axis.text.x = theme_blank(), axis.title.y = theme_blank(), axis.title.x=theme_blank()) +
 layer(geom="text",mapping =aes(x,y,label = x),data = bdries,size=2.5) 
+
 p

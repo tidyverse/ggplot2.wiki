@@ -2,9 +2,7 @@ In the field of genetic epidemiology, we use genetic association studies to dete
 
 While a Manhattan plot makes sense for nuclear DNA, in which the DNA is actually linear, the genome of the Human mitochondria is circular and it would therefore be more intuitive to plot the association results as such so that they can be overlaid on the actual mitochondrial genome. The results which are plotted in this example come from a genetic association study looking at the affect of genetic variation in the mitochondrial genome on the probability of experiencing Peripheral Neuropathy while taking antiretroviral drugs as therapy for HIV infection. Instead of plotting the P-values as is, they are negative log transformed to better visualize and take advantage of the fact that smaller P-values are more significant. A polar plot is used to visualize the association P-values in which the theta value of each point is the base-pair location in the mitochondrial genome of the genetic variant being tested and the r value of each point is the negative log P-value of the test of association for that variant. Subplots are used to view the results of associations separately for each race strata for which analysis was conducted.
 
-I have deemed this new plot the Solar Plot.
 
-[[http://imgur.com/xHDFS.png]]
 
 The data consists of 4 columns:
 
@@ -18,6 +16,10 @@ race -> The race stratum in which this association was tested. Race stratificati
 
 
 Before generating the plot, a column describing the mitochondrial gene in which the genetic variant is found will be added; addgenelabel is the function which will add this column. Next, I will add on a column for the negative log p-value. Because a smaller P value is better, it is easier to visualize a P-value using a negative log transformation. A set of points to define p = 0.05, the point of significance, will be added. I will also include an extra line to force the y axis to expand because changing the y range is not yet supported for polar plots. A color palette defined by gene will be included to help distinguish neighboring points. A dataframe containing the mitochondrial gene boundaries will be added for reference. A data frame is next generated to define all SNP positions and the genes associated with them. Finally, because there are no significant results for the Hispanic group and in the interest of reducing the room necessary to make the plot appropriately large, I will plot just the results from the White and Black strata.
+
+I have deemed this new plot the Solar Plot.
+
+[[http://imgur.com/xHDFS.png]]
 
 ##This code was written and devised by Ben Grady, graduate student at Vanderbilt University September, 8th 2010
 

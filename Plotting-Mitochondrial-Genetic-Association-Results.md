@@ -21,6 +21,8 @@ I have deemed this new plot the Solar Plot.
 
 [[http://imgur.com/xHDFS.png]]
 
+The interpretation from this plot is that there are many genetic variants which appear to be associated with risk for Peripheral Neuropathy. In particular, it seems like there are several associations with variants in genes composing the NADH Dehydrogenase protein. Although the implications of this are not readily apparent with respect to biology, the use of the Solar Plot does assist in the visualization of the results of genetic association studies performed on mitochondrial sequence. In particular for those scientists accustomed to mitochondria but not to genetics, this would be a more intuitive visualization of the data.
+
 ##This code was written and devised by Ben Grady, graduate student at Vanderbilt University September, 8th 2010
 
 library(ggplot2)
@@ -127,7 +129,3 @@ layer(geom="text",mapping =aes(x,y,label = x),data = bdries,size=2.5)
 
 p
 
-
-#
-
-The interpretation from this plot is that there are many genetic variants which appear to be associated with risk for Peripheral Neuropathy. In particular, it seems like there are several associations with variants in genes composing the NADH Dehydrogenase protein. Although the implications of this are not readily apparent with respect to biology, the use of the Solar Plot does assist in the visualization of the results of genetic association studies performed on mitochondrial sequence. In particular for those scientists accustomed to mitochondria but not to genetics, this would be a more intuitive visualization of the data.

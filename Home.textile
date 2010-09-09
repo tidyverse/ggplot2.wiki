@@ -20,7 +20,7 @@ ggplot2 case studies
 2010
     * [[Strainmeter offsets: real or spurious?|Strainmeter-offsets:-real-or-spurious]], Andrew Barbour, Scripps Institution of Oceanography
     * [[Bach-2-Part-Invention-in-F-Major-BWV779 | Bach 2 Part Invention in F Major BWV779]], Casimir Saternos, [[http://www.r-chart.com|http://www.r-chart.com]]
-    * [[http://github.com/hadley/ggplot2/wiki/Plotting-Mitochondrial-Genetic-Association-Results | Plotting Mitochondrial Genetic Association Results]], Ben Grady, Vanderbilt University
+    * [[Plotting Mitochondrial Genetic Association Results | http://github.com/hadley/ggplot2/wiki/Plotting-Mitochondrial-Genetic-Association-Results]], Ben Grady, Vanderbilt University
 
 Related sites:
     * [[Web based ggplot2 gui|http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 

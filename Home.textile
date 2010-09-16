@@ -1,4 +1,4 @@
-Elegant graphics for data analysis
+h1. ggplot2: Elegant graphics for data analysis
 
 <center>*Announcing the 2010 [[Case study competition]].* Grand prize: 32 GB ipod touch. 
 First and second prizes: Springer Use R! book of your choice</center>
@@ -8,32 +8,31 @@ Welcome to the ggplot2 wiki.
 * [[Ways to support ggplot2]]
 * [[How to use this wiki]]
 
-ggplot2 case studies
+h2. ggplot2 case studies
 
-2009
+h3. 2010
+    * [[Strainmeter offsets: real or spurious?|Strainmeter-offsets:-real-or-spurious]], Andrew Barbour, Scripps Institution of Oceanography
+    * [[Bach-2-Part-Invention-in-F-Major-BWV779 | Bach 2 Part Invention in F Major BWV779]], Casimir Saternos, [[http://www.r-chart.com|http://www.r-chart.com]]
+    * [[Plotting Mitochondrial Genetic Association Results | http://github.com/hadley/ggplot2/wiki/Plotting-Mitochondrial-Genetic-Association-Results]], Ben Grady, Vanderbilt University
+
+h3. 2009
     * [[Mapping orientation of coral reef fish]], Jean-Olivier Irisson (JiHO)
     * [[Transmission through arrays of gold particles]], Baptiste Auguié
     * [[Reliability of and correlations between attention networks]], Mike Lawrence
     * [[Climate and Mortality in Vienna (Austria)]], Stefan Muthers
     * [[Flying over the USA]], Heike Hofmann, Iowa State University
 
-2010
-    * [[Strainmeter offsets: real or spurious?|Strainmeter-offsets:-real-or-spurious]], Andrew Barbour, Scripps Institution of Oceanography
-    * [[Bach-2-Part-Invention-in-F-Major-BWV779 | Bach 2 Part Invention in F Major BWV779]], Casimir Saternos, [[http://www.r-chart.com|http://www.r-chart.com]]
-    * [[Plotting Mitochondrial Genetic Association Results | http://github.com/hadley/ggplot2/wiki/Plotting-Mitochondrial-Genetic-Association-Results]], Ben Grady, Vanderbilt University
-
-Related sites:
+h2. Related sites:
     * [[Web based ggplot2 gui|http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 
     * [[Learnr blog|http://learnr.wordpress.com/]]
 
-Tips and tricks 
+h2. Tips and tricks 
     * [[Align two plots on a page]] 
     * [[Mathematical annotations | plotmath]]
     * [[Share a legend between two ggplot2 graphs]]
     * [[alternative notation for multiple additions to a plot]]
 
-
-Enhancing ggplot2
+h2. Enhancing ggplot2
 
    * [[Creating a new geom]]
    * [[Editing raw Grid objects from a ggplot]]
@@ -41,7 +40,7 @@ Enhancing ggplot2
    * [[latticedl|http://crantastic.org/packages/latticedl]]
    * [[GGally|http://crantastic.org/packages/GGally]]
 
-Getting help
+h2. Getting help
 
     * [[Frequently asked questions]]
     * [[Creating a reproducible example]]

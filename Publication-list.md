@@ -1,6 +1,6 @@
 ## Statistics
 
-## Psycholgy
+## Psychology
 
 Dubois, M., Kyllingsbæk, S., Prado, C., Musca, S. C., Peiffer, E., Lassus-Sangosse, D., et al. (2010). <a href="www.cortexjournal.net/article/S0010-9452(09)00311-6">Fractionating the multi-character processing deficit in developmental dyslexia: Evidence from two case studies</a>. *Cortex, 46*, 717-38.
 
@@ -9,7 +9,11 @@ JW MacLeod, MA Lawrence, MM McConnell, GA Eskes, RM Klein, DI Shore (2010). <a h
 MA Lawrence (In Press). <a href="http://www.thinkingaboutthinking.org/wp-content/uploads/2010/05/Lawrence_BRM_in_press.pdf">Estimating the probability and fidelity of memory.</a> Behavior Research Methods.</p>
 
 ## Physics
-B. Auguié (2009). *[[Optical properties of gold nanostructures|http://www.lulu.com/product/file-download/optical-properties-of-gold-nanostructures/5228871?productTrackingContext=search_results/search_shelf/center/2]]*. PhD thesis. School of Physics, University of Exeter, UK.
+
+C. Charrier, L. T. Maloney, H. Cherifi, and K. Knoblauch. Maximum likelihood difference scaling of image quality in compression-degraded images. Journal of the Optical Society of America, 24 (11):3418–3426, 2007.
+
+B. Auguié. *[[Optical properties of gold nanostructures|http://www.lulu.com/product/file-download/optical-properties-of-gold-nanostructures/5228871?productTrackingContext=search_results/search_shelf/center/2]]*. PhD thesis. School of Physics, University of Exeter, UK (2009).
+
 
 ## Other
 
@@ -30,8 +34,6 @@ R. W. Stahlhut, W. V. Welshons, and S. H. Swan. Bisphenol a data in NHANES su
 S. Suchindran, A. M. Vana, R. A. Shaffer, J. E. Alcaraz, and J. J. McCarthy. Racial differences in the interaction between family history and risk factors associated with diabetes in the national health and nutritional examination survey, 1999–2004. Genetics in Medicine, 11(7), 2009.
 
 S. Suchindran, D. Rivedal, J. R. Guyton, T. Milledge, X. Gao, A. Benjamin, J. Rowell, G. S. Ginsburg, and J. J. McCarthy. Genome-wide association study of lp-pla 2 activity and mass in the framingham heart study. PLoS Genet, 6(4), 04 2010. 10.1371/journal.pgen.1000928.
-
-C. Charrier, L. T. Maloney, H. Cherifi, and K. Knoblauch. Maximum likelihood difference scaling of image quality in compression-degraded images. Journal of the Optical Society of America, 24 (11):3418–3426, 2007.
 
 E. Tubau and J. López-Moliner. Knowing what to respond in the future does not cancel the influence of past events. PLoS ONE, 4(5), 05 2009. 10.1371/journal.pone.0005607.
 

@@ -2,7 +2,7 @@
 
 ## Psycholgy
 
-Dubois, M., Kyllingsbæk, S., Prado, C., Musca, S. C., Peiffer, E., Lassus-Sangosse, D., et al. (2010). Fractionating the multi-character processing deficit in developmental dyslexia: Evidence from two case studies. *Cortex, 46*, 717-38.
+Dubois, M., Kyllingsbæk, S., Prado, C., Musca, S. C., Peiffer, E., Lassus-Sangosse, D., et al. (2010). <a href="www.cortexjournal.net/article/S0010-9452(09)00311-6">Fractionating the multi-character processing deficit in developmental dyslexia: Evidence from two case studies</a>. *Cortex, 46*, 717-38.
 
 JW MacLeod, MA Lawrence, MM McConnell, GA Eskes, RM Klein, DI Shore (2010). <a href="http://www.thinkingaboutthinking.org/wp-content/uploads/2010/09/MacLeod_2010_p637.pdf">Appraising the ANT: Psychometric and theoretical considerations of the Attention Network Test.</a> Neuropsychology, 24, 637-651.</p>
 
@@ -17,7 +17,7 @@ O. Chiba-Falek, M. Nichols, S. Suchindran, J. R. Guyton, G. S. Ginsburg, E.
 
 E. Gellenbeck and A. Stefik. Evaluating prosodic cues as a means to disambiguate algebraic expressions: An empirical study. In ASSETS 2009, 2009.
 
-J. J. Horton. The condition of the turking class: Are online employers fair and honest?  2010.
+J. J. Horton. [The condition of the turking class: Are online employers fair and honest?](http://arxiv.org/abs/1001.1172)  2010.
 
 J.-O. Irisson, C. Guigand, and C. B. Paris. Detection and quantification of marine larvae orientation in the pelagic environment. Limnology and Oceanography: Methods, In press.
 

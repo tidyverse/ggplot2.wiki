@@ -1,4 +1,3 @@
-
 ## Statistics
 
 ## Psycholgy
@@ -9,7 +8,7 @@ JW MacLeod, MA Lawrence, MM McConnell, GA Eskes, RM Klein, DI Shore (2010). <a h
 MA Lawrence (In Press). <a href="http://www.thinkingaboutthinking.org/wp-content/uploads/2010/05/Lawrence_BRM_in_press.pdf">Estimating the probability and fidelity of memory.</a> Behavior Research Methods.</p>
 
 ## Physics
-B. Auguié (2009). *Optical properties of gold nanostructures*. PhD thesis. School of Physics, University of Exeter, UK.
+B. Auguié (2009). *[[Optical properties of gold nanostructures|http://www.lulu.com/product/file-download/optical-properties-of-gold-nanostructures/5228871?productTrackingContext=search_results/search_shelf/center/2]]*. PhD thesis. School of Physics, University of Exeter, UK.
 
 <!-- commented until needed 
 ## Journalism

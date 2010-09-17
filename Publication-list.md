@@ -1,4 +1,5 @@
-## Statistics
+This page lists publications using `ggplot2` in their graphics.
+
 
 ## Psychology
 
@@ -39,14 +40,10 @@ E. Tubau and J. López-Moliner. Knowing what to respond in the future does not
 
 <!-- commented until needed 
 ## Journalism
-
 ## Biology
-
 ## Chemistry
-
-
+## Statistics
 ## Economics
-
 ## Political science
 
 ### Articles

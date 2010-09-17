@@ -9,6 +9,11 @@ JW MacLeod, MA Lawrence, MM McConnell, GA Eskes, RM Klein, DI Shore (2010). <a h
 
 MA Lawrence (In Press). <a href="http://www.thinkingaboutthinking.org/wp-content/uploads/2010/05/Lawrence_BRM_in_press.pdf">Estimating the probability and fidelity of memory.</a> Behavior Research Methods.</p>
 
+R. Kliegl, M. Rolfs, J. Laubrock, and R. Engbert. Microsaccadic modulation of response times in spatial attention tasks. Psychological Research, 2009.
+
+E. Tubau and J. López-Moliner. Knowing what to respond in the future does not cancel the influence of past events. PLoS ONE, 4(5), 05 2009. 10.1371/journal.pone.0005607.
+
+
 ## Physics
 
 C. Charrier, L. T. Maloney, H. Cherifi, and K. Knoblauch. Maximum likelihood difference scaling of image quality in compression-degraded images. Journal of the Optical Society of America, 24 (11):3418–3426, 2007.
@@ -16,17 +21,11 @@ C. Charrier, L. T. Maloney, H. Cherifi, and K. Knoblauch. Maximum likelihood
 B. Auguié. *[[Optical properties of gold nanostructures|http://www.lulu.com/product/file-download/optical-properties-of-gold-nanostructures/5228871?productTrackingContext=search_results/search_shelf/center/2]]*. PhD thesis. School of Physics, University of Exeter, UK (2009).
 
 
-## Other
+## Biology
 
 O. Chiba-Falek, M. Nichols, S. Suchindran, J. R. Guyton, G. S. Ginsburg, E. Barrett-Connor, and J. J. McCarthy. Sex-specific effects of scavenger receptor class b type 1 (sr-bi) gene variants on serum lipid levels and hepatic gene expression. BMC Medical Genetics, 11(9), 2010.
 
-E. Gellenbeck and A. Stefik. Evaluating prosodic cues as a means to disambiguate algebraic expressions: An empirical study. In ASSETS 2009, 2009.
-
-J. J. Horton. [The condition of the turking class: Are online employers fair and honest?](http://arxiv.org/abs/1001.1172)  2010.
-
 J.-O. Irisson, C. Guigand, and C. B. Paris. Detection and quantification of marine larvae orientation in the pelagic environment. Limnology and Oceanography: Methods, In press.
-
-R. Kliegl, M. Rolfs, J. Laubrock, and R. Engbert. Microsaccadic modulation of response times in spatial attention tasks. Psychological Research, 2009.
 
 K. Middleton, M. Conners, and S. Swartz. Variation in rachis cross-sectional geometry within and among feather in the barn owl (tyto alba). In Integrative and Comparative Biology 49 (supplement 1): e273, 2009. Poster presentation.
 
@@ -36,14 +35,20 @@ S. Suchindran, A. M. Vana, R. A. Shaffer, J. E. Alcaraz, and J. J. McCarthy
 
 S. Suchindran, D. Rivedal, J. R. Guyton, T. Milledge, X. Gao, A. Benjamin, J. Rowell, G. S. Ginsburg, and J. J. McCarthy. Genome-wide association study of lp-pla 2 activity and mass in the framingham heart study. PLoS Genet, 6(4), 04 2010. 10.1371/journal.pgen.1000928.
 
-E. Tubau and J. López-Moliner. Knowing what to respond in the future does not cancel the influence of past events. PLoS ONE, 4(5), 05 2009. 10.1371/journal.pone.0005607.
+
+## Economics
+J. J. Horton. [The condition of the turking class: Are online employers fair and honest?](http://arxiv.org/abs/1001.1172)  2010.
+
+
+## Other
+
+E. Gellenbeck and A. Stefik. Evaluating prosodic cues as a means to disambiguate algebraic expressions: An empirical study. In ASSETS 2009, 2009.
+
 
 <!-- commented until needed 
 ## Journalism
-## Biology
 ## Chemistry
 ## Statistics
-## Economics
 ## Political science
 
 ### Articles

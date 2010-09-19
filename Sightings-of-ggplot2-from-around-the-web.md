@@ -1,0 +1,6 @@
+
+* 2010-09: [Birth weight & maternal weight gain during pregnancy](http://www.matthewmaenner.com/blog/?p=94)
+
+* [Posts at Learning R](http://en.wordpress.com/tag/ggplot2/)
+* [Basic Intro at I'm a chordata, urochordata!](http://www.imachordata.com/?p=154)
+* [Barplots at I'm a chordata, urochordata!](|http://www.imachordata.com/?p=199])

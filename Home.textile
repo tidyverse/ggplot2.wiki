@@ -7,6 +7,7 @@ Welcome to the ggplot2 wiki.
 * [[Why use ggplot2]]? 
 * [[Ways to support ggplot2]]
 * [[How to use this wiki]]
+* [[Around the web|ggplot2 around the web]]
 
 h2. ggplot2 case studies
 
@@ -45,4 +46,3 @@ h2. Getting help
 
     * [[Frequently asked questions]]
     * [[Creating a reproducible example]]
-    * [[Blog posts about ggplot2]]

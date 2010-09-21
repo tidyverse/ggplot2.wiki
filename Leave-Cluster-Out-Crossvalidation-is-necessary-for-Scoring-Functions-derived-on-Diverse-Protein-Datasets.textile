@@ -13,7 +13,7 @@ h3. Study
 
 In the present study it is shown that the prediction performance decreases drastically when the scoring function is built without any samples from the same family in the training set. In the first plot predicted versus measured values for each protein family with at least ten members(A-W) and the families with 4-9(X), 2&3(Y) and 1(Z) member after leave-cluster-out crossvalidation (i.e. leave-family-out crossvalidation) is shown.
 
-[[http://imgur.com/1qSoX.png|width=500px|float|align=center]]
+[[http://imgur.com/1qSoX.png|width=500px|align=center]]
 
 The distribution of measured and predicted values shows that the spread of the predicted values is much narrower than the measured values, and the averages do not always agree. This illustrates that in most cases the samples inside each cluster are not well differentiated. Additionally the overall spread of activities is much larger than the spread within the cluster.
 

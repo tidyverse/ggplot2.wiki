@@ -2,7 +2,7 @@ h1. Leave-Cluster-Out Crossvalidation is necessary for Scoring Functions derived
 
 h2. Christian Kramer, Peter Gedeck
 
-_Novartis Institutes for BioMedical Research_
+_NIBR_
 
 h3. Idea
 

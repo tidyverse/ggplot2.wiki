@@ -1,0 +1,47 @@
+== opts list
+= Axis Attributes
+* axis.line (segment)
+* axis.text.x (text)
+* axis.text.y (text)
+* axis.ticks (segment)
+* axis.title.x (text)
+* axis.title.y (text)
+
+= Legend Attributes
+* legend.background (rect)
+* legend.key (rect)
+* legend.text (text)
+* legend.title (text)
+* legend.position (?)
+* legend.justification (?)
+
+= Graph/Panel Attributes
+* panel.background (rect)
+* panel.border (rect)
+* panel.grid.major (line)
+* panel.grid.minor (line)
+* plot.background (rect)
+* plot.title (text)
+
+= Faceting Attributes
+* strip.background (rect)
+* strip.text.x (text)
+* strip.text.y (text)
+
+== theme_text() attributes:
+* color
+* size
+* angle
+* hjust
+* vjust
+* face = 'bold' 'ital'
+
+== theme_segment()
+* color
+* size
+* linetype
+
+== theme_rect()
+* color
+* size
+* linetype

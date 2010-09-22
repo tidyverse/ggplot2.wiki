@@ -16,32 +16,32 @@ geom_point(aes(x=x, y=y))
 plot
 ```
 * axis.line (segment)
-```S
+```s
 #color doesn't work, need colour
 plot+ opts(axis.line = theme_segment(colour='red', size=3, linetype='dashed'))
 ```
 * axis.text.x (text)
-```S
+```s
 #color doesn't work, need colour
 plot+ opts(axis.text.x = theme_text(colour='red', angle= 45, size=10, hjust=-3, vjust=7, face='italic'))
 ```
 * axis.text.y (text)
-```S
+```s
 #color doesn't work, need colour
 plot+ opts(axis.text.y = theme_text(colour='red', angle= 45, size=10, hjust=-3, vjust=7, face='italic'))
 ```
 * axis.title.x (text)
-```S
+```s
 #color doesn't work, need colour
 plot+ opts(axis.title.x = theme_text(colour='red', angle= 45, size=10, hjust=-3, vjust=7, face='italic'))
 ```
 * axis.title.y (text)
-```S
+```s
 #color doesn't work, need colour
 plot+ opts(axis.title.y = theme_text(colour='red', angle= 45, size=10, hjust=-3, vjust=7, face='italic'))
 ```
 * axis.ticks (segment)
-```S
+```s
 #color doesn't work, need colour
 plot+ opts(axis.ticks = theme_segment(colour='red', size=3, linetype='dashed'))
 ```

@@ -1,6 +1,6 @@
 == opts list
 = Axis Attributes
-[[usage examples|Axis-Attributes]]
+** [[usage examples|Axis-Attributes]]
 * axis.line (segment)
 * axis.text.x (text)
 * axis.text.y (text)

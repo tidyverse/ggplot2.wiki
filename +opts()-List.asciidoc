@@ -41,6 +41,11 @@
 * size
 * linetype
 
+== theme_line()
+* color
+* size
+* linetype
+
 == theme_rect()
 * color
 * size

@@ -28,7 +28,7 @@
 * strip.text.x (text)
 * strip.text.y (text)
 
-== theme_text() attributes:
+== theme_text()
 * color
 * size
 * angle

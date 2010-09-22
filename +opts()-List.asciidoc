@@ -48,5 +48,6 @@
 
 == theme_rect()
 * color
+* fill
 * size
 * linetype

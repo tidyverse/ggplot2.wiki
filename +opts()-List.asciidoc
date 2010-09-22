@@ -12,8 +12,10 @@
 * legend.key (rect)
 * legend.text (text)
 * legend.title (text)
-* legend.position (?) (x,y vector between 0-1)
-* legend.justification (?) (0-1)
+* legend.position (?) 
+** (x,y vector between 0-1)
+* legend.justification (?)
+** (0-1)
 
 = Graph/Panel Attributes
 * panel.background (rect)

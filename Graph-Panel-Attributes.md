@@ -1,4 +1,4 @@
-## # Graph/Panel Attributes
+## Graph/Panel Attributes
 [[Return to opts() list|+opts()-List]]
 
 ## Base Plot
@@ -54,3 +54,4 @@ plot + opts(title = 'Graph Title', plot.title  = theme_text(colour = 'red', angl
 ```s
 #creates white space around plot (Must define all 4 sides in vector)
 plot + opts(plot.margin = unit(c(5, 5, 5, 5), "cm"))
+```

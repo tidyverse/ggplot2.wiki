@@ -25,23 +25,6 @@ plot + opts(panel.background = theme_rect(colour = 'purple', fill = 'pink', size
 #color doesn't work, need colour
 plot + opts(panel.border = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
 ```
-## plot.background (rect)
-```s
-#color doesn't work, need colour
-plot + opts(plot.background = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
-```
-## panel.margin (unit)
-```s
-#for facets
-plot + opts(panel.margin = unit(2, "cm"))
-```
-## plot.title (text)
-```s
-#Give the plot a title first
-plot + opts(title = 'Graph Title')
-# Play with title appearance
-plot + opts(title = 'Graph Title', plot.title  = theme_text(colour = 'red', angle = 45, size = 10,hjust = 0.5, vjust = 0.5, face = 'bold'))
-```
 ## panel.grid.minor (line)
 ```s
 plot + opts(panel.grid.minor = theme_line(colour = 'red', size = 3, linetype = 'dashed'))
@@ -50,3 +33,24 @@ plot + opts(panel.grid.minor = theme_line(colour = 'red', size = 3, linetype = '
 ```s
 plot + opts(panel.grid.major = theme_line(colour = 'red', size = 3, linetype = 'dashed'))
 ```
+## panel.margin (unit)
+```s
+#for facets
+plot + opts(panel.margin = unit(2, "cm"))
+```
+## plot.background (rect)
+```s
+#color doesn't work, need colour
+plot + opts(plot.background = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
+```
+## plot.title (text)
+```s
+#Give the plot a title first
+plot + opts(title = 'Graph Title')
+# Play with title appearance
+plot + opts(title = 'Graph Title', plot.title  = theme_text(colour = 'red', angle = 45, size = 10,hjust = 0.5, vjust = 0.5, face = 'bold'))
+```
+## plot.margin (unit)
+```s
+#creates white space around plot (Must define all 4 sides in vector)
+plot + opts(plot.margin = unit(c(5, 5, 5, 5), "cm"))

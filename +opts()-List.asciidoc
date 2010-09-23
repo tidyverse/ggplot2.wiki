@@ -33,6 +33,7 @@ This page presents the list of available options for fine tuning a ggplot2 graph
 * panel.grid.major (line)
 * panel.grid.minor (line)
 * plot.background (rect)
+* title (see plot.title)
 * plot.title (text)
 * plot.margin (unit)
 

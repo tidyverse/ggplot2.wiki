@@ -4,14 +4,7 @@
 ## Base Plot
 ```s
 #create simple dataframe for plotting
-x <- 1:10
-y <- 10:1
-xy <- as.data.frame(cbind(x,y))
-xy[[3]] <- c("A","A","A","A","A","B","B","B","B","B")
-colnames(xy)[3] <- "type"
-
-## or simply
-## xy <- data.frame(x=1:10, y=10:1, type = rep(LETTERS[1:2], each=5))
+xy <- data.frame(x=1:10, y=10:1, type = rep(LETTERS[1:2], each=5))
 
 #create base plot
 plot <- ggplot(data = xy)+

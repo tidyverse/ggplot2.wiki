@@ -1,1 +1,52 @@
-examples go here
+## # Graph/Panel Attributes
+[[Return to opts() list|+opts()-List]]
+
+## Base Plot
+```s
+#create simple dataframe for plotting
+x <- 1:10
+y <- 10:1
+xy <- as.data.frame(cbind(x,y))
+
+#create base plot
+plot <- ggplot(data = xy)+
+geom_point(aes(x = x, y = y))
+
+#plot base plot
+plot
+```
+## panel.background (rect)
+```s
+#color doesn't work, need colour
+plot + opts(panel.background = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
+```
+## panel.border (rect)
+```s
+#color doesn't work, need colour
+plot + opts(panel.border = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
+```
+## plot.background (rect)
+```s
+#color doesn't work, need colour
+plot + opts(plot.background = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
+```
+## panel.margin (unit)
+```s
+#for facets
+plot + opts(panel.margin = unit(2, "cm"))
+```
+## plot.title (text)
+```s
+#Give the plot a title first
+plot + opts(title = 'Graph Title')
+# Play with title appearance
+plot + opts(title = 'Graph Title', plot.title  = theme_text(colour = 'red', angle = 45, size = 10,hjust = 0.5, vjust = 0.5, face = 'bold'))
+```
+## panel.grid.minor (line)
+```s
+plot + opts(panel.grid.minor = theme_line(colour = 'red', size = 3, linetype = 'dashed'))
+```
+## panel.grid.major (line)
+```s
+plot + opts(panel.grid.major = theme_line(colour = 'red', size = 3, linetype = 'dashed'))
+```

@@ -1,1 +1,36 @@
-Stuff here go!
+# Faceting Attributes
+[[Return to opts() list|+opts()-List]]
+
+## Base Plot
+```s
+#create simple dataframe for plotting
+xy <- data.frame(x = rep(1:10, times=3), y = rep(10:1, times=3), type = rep(LETTERS[1:2], each=5), type2 = rep(LETTERS[3:5], each=10))
+
+#create base plot
+plot <- ggplot(data = xy)+
+geom_point(aes(x = x, y = y)+
+facet_grid(type ~ type2)
+
+#plot base plot
+plot
+```
+## strip.background (rect)
+```s
+#
+plot + opts(strip.background = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
+```
+## strip.text.x (text)
+```s
+#
+plot + opts(strip.text.x = theme_text(colour = 'red', angle = 45, size = 10, hjust = 0.5, vjust = 0.5, face = 'bold'))
+```
+## strip.text.y (text)
+```s
+#color doesn't work, need colour
+plot + opts(strip.text.y = theme_text(colour = 'red', angle = 45, size = 10, hjust = 0.5, vjust = 0.75, face = 'italic'))
+```
+
+#panel.margin ()
+```s
+plot + opts(panel.margin=unit(5 , "lines"))
+```

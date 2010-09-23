@@ -36,7 +36,7 @@ plot + opts(legend.key.size = unit(2, "cm"))
 #color doesn't work, need colour
 plot + opts(legend.text = theme_text(colour = 'red', angle = 45, size = 10, hjust = 3, vjust = 3, face = 'bold'))
 ```
-## legend.title (text
+## legend.title (text)
 ```s
 #color doesn't work, need colour
 plot + opts(legend.title = theme_text(colour = 'red', angle = 45, size = 10, hjust = 3, vjust = 7, face = 'italic'))

@@ -44,7 +44,7 @@ This page presents the list of available options for fine tuning a ggplot2 graph
 * strip.text.y (text)
 
 == theme_text()
-* color
+* colour
 * size
 * angle
 * hjust
@@ -52,17 +52,17 @@ This page presents the list of available options for fine tuning a ggplot2 graph
 * face = 'bold' 'ital'
 
 == theme_segment()
-* color
+* colour
 * size
 * linetype
 
 == theme_line()
-* color
+* colour
 * size
 * linetype
 
 == theme_rect()
-* color
+* colour
 * fill
 * size
 * linetype

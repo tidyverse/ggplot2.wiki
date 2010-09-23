@@ -3,10 +3,10 @@
 
 ## Base Plot
 ```s
-#make up data
+#create simple dataframe for plotting
 x<- 1:10
 y<- 10:1
-  xy<-as.data.frame(cbind(x,y))
+xy<-as.data.frame(cbind(x,y))
 
 #create base plot
 plot<- ggplot(data=xy)+
@@ -15,32 +15,32 @@ geom_point(aes(x=x, y=y))
 #plot base plot
 plot
 ```
-* axis.line (segment)
+## axis.line (segment)
 ```s
 #color doesn't work, need colour
 plot+ opts(axis.line = theme_segment(colour='red', size=3, linetype='dashed'))
 ```
-* axis.text.x (text)
+## axis.text.x (text)
 ```s
 #color doesn't work, need colour
 plot+ opts(axis.text.x = theme_text(colour='red', angle= 45, size=10, hjust=-3, vjust=7, face='italic'))
 ```
-* axis.text.y (text)
+## axis.text.y (text)
 ```s
 #color doesn't work, need colour
 plot+ opts(axis.text.y = theme_text(colour='red', angle= 45, size=10, hjust=-3, vjust=7, face='italic'))
 ```
-* axis.title.x (text)
+## axis.title.x (text)
 ```s
 #color doesn't work, need colour
 plot+ opts(axis.title.x = theme_text(colour='red', angle= 45, size=10, hjust=-3, vjust=7, face='italic'))
 ```
-* axis.title.y (text)
+## axis.title.y (text)
 ```s
 #color doesn't work, need colour
 plot+ opts(axis.title.y = theme_text(colour='red', angle= 45, size=10, hjust=-3, vjust=7, face='italic'))
 ```
-* axis.ticks (segment)
+## axis.ticks (segment)
 ```s
 #color doesn't work, need colour
 plot+ opts(axis.ticks = theme_segment(colour='red', size=3, linetype='dashed'))

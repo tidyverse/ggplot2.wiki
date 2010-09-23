@@ -1,4 +1,4 @@
-# Legend(ary) Attributes
+# Legend Attributes
 [[Return to opts() list|+opts()-List]]
 
 ## Base Plot

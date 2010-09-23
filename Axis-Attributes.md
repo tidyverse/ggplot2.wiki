@@ -4,9 +4,7 @@
 ## Base Plot
 ```s
 #create simple dataframe for plotting
-x <- 1:10
-y <- 10:1
-xy <- as.data.frame(cbind(x,y))
+xy <- data.frame(x=1:10, y=10:1)
 
 #create base plot
 plot <- ggplot(data = xy)+

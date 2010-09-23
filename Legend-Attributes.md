@@ -56,4 +56,3 @@ plot + opts(legend.position = c(0.5, 0.5))
 plot + opts(legend.justification = 'right', legend.position=c(0.25,0.3))
 #can use left, right, centre or numeric value (0 ≤ x ≤ 1)
 ```
-(0-1)

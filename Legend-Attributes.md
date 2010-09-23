@@ -48,7 +48,7 @@ plot + opts(legend.position = c(0.5, 0.5))
 ```
 ## legend.justification (?)
 ```s
-#Justification define which side of the legend that the legend.position coordinates refer to
+#Justification defines which side of the legend that the legend.position coordinates refer to
 plot + opts(legend.justification = 'right', legend.position=c(0.25,0.3))
 #can use left, right, centre or numeric value (0 ≤ x ≤ 1)
 ```

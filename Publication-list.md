@@ -25,6 +25,8 @@ B. Auguié. *[[Optical properties of gold nanostructures|http://www.lulu.com/pro
 
 O. Chiba-Falek, M. Nichols, S. Suchindran, J. R. Guyton, G. S. Ginsburg, E. Barrett-Connor, and J. J. McCarthy. Sex-specific effects of scavenger receptor class b type 1 (sr-bi) gene variants on serum lipid levels and hepatic gene expression. BMC Medical Genetics, 11(9), 2010.
 
+S. Escobar, and J.P. Kelley. Neighbor-stranger song discrimination in male song wrens (Cyphorhinus phaeocephalus). 25th International Ornithological Congress, 2010; Campos do Jordão, Brasil. Poster presentation.
+
 J.-O. Irisson, C. Guigand, and C. B. Paris. Detection and quantification of marine larvae orientation in the pelagic environment. Limnology and Oceanography: Methods, In press.
 
 K. Middleton, M. Conners, and S. Swartz. Variation in rachis cross-sectional geometry within and among feather in the barn owl (tyto alba). In Integrative and Comparative Biology 49 (supplement 1): e273, 2009. Poster presentation.

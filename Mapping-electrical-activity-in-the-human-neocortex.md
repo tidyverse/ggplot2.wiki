@@ -51,9 +51,9 @@ y-coordinate so it wouldn't obscure the data.  The plot begins with geom="blank"
 some default values for subsequent layers.  We mapped color to time, with
 scale_color_gradientn, so we can match times between this plot and the next.
 
-p1 <- ( qplot ( time, value, geom = "blank",
-                data = subset ( p4.535.m, region %in% 1:4  &  time <= 100 ) )
-      + geom_polygon ( data = data.frame ( x = c ( 20.72, 20.72, 24.67, 24.67 ),
+ p1 <- ( qplot ( time, value, geom = "blank",
+                     data = subset ( p4.535.m, region %in% 1:4  &  time <= 100 ) )
+        + geom_polygon ( data = data.frame ( x = c ( 20.72, 20.72, 24.67, 24.67 ),
                                            y = c ( -15, 15, 15, -15 )
                                          ),
                               mapping = aes ( x = x, y = y ),

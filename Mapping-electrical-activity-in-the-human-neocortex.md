@@ -35,6 +35,7 @@ ImIOS can help if the underlying signal has different characteristics according 
 
 [[http://www.math.umass.edu/~lavine/ggcontest/rainbow2.jpg]]
 
+```r
 The code for the first several plots is straightforward, so we show the code just for the last two.
 Data are in three data frames.
 
@@ -47,7 +48,7 @@ rectangle.  It has to come first so the others will plot over it.  Second is geo
 plots the raw ImIOS data.  Third is geom_line which adds the smooth curve estimated by the
 model.  Fourth is another geom_line to add the eeg trace.  The eeg trace begins 18.78 seconds after
 the ImIOS data, so 18.78 is added to its x-coordinate.  We displaced it upward by adding 7 to its
-y-coordinate so it wouldn't obscure the data.  The plot begins with geom="blank", to set up
+y-coordinate so it does not obscure the data.  The plot begins with geom="blank", to set up
 some default values for subsequent layers.  We mapped color to time, with
 scale_color_gradientn, so we can match times between this plot and the next.
 
@@ -87,7 +88,7 @@ jpeg ( "rainbow2.jpg", quality=100 )
   + theme_bw()
   + scale_color_gradientn ( colours = rainbow(12) )
 )
-`
+```
 
 <p>
 <address style= "padding-right:50px; float:left">

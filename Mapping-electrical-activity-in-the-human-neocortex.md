@@ -75,8 +75,8 @@ scale_color_gradientn, so we can match times between this plot and the next.
            + scale_color_gradientn ( colours = rainbow(12) )
 )
 
-The second plot has two points of interest.  First, we recast fitted.simple.p4.535.m 
-in a form more convenient for this plot.  And second, we mapped color to time, with a 
+For the second plot, first we recast fitted.simple.p4.535.m 
+in a form more convenient for the plot.  And second, we mapped color to time, with a 
 scale identical to the first plot, so we can see which parts of the phase portraits
 correspond to which parts of the time series.
 
@@ -90,16 +90,12 @@ jpeg ( "rainbow2.jpg", quality=100 )
 )
 ```
 
-<p>
-<address style= "padding-right:50px; float:left">
 web page created by<br>
 Michael Lavine<br>
 Department of Mathematics and Statistics<br>
 UMass Amherst<br>
 Amherst, MA, USA
-</address>
 
-<address style= "padding-right:50px; float:left">
 data acquired by<br>
 Michael Haglund and Daryl Hochman<br>
 Department of Neurosurgery<br>
@@ -107,7 +103,6 @@ Duke University<br>
 Durham, NC, USA
 </address>
 
-Data were acquired under an IRB protocol that, to protect the privacy and rights of the human subjects, does not permit posting on a web site.
-<br style="clear:left"/>
+Data were acquired under an IRB protocol which, to protect the privacy and rights of human subjects, does not permit posting on a web site.
 
 

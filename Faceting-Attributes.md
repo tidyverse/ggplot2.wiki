@@ -8,7 +8,7 @@ xy <- data.frame(x = rep(1:10, times=3), y = rep(10:1, times=3), type = rep(LETT
 
 #create base plot
 plot <- ggplot(data = xy)+
-geom_point(aes(x = x, y = y)+
+geom_point(aes(x = x, y = y))+
 facet_grid(type ~ type2)
 
 #plot base plot

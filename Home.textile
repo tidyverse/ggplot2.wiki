@@ -13,6 +13,7 @@ Welcome to the ggplot2 wiki.
 h2. ggplot2 case studies
 
 h3. 2010
+    * [[Interrogation of underage victims with audio-visual aids: time evolution between examination by the police and actual interrogation]], Ann Frederix, Federal Police Belgium
     * [[Mapping electrical activity in the human neocortex]], Michael Lavine, UMass Amherst
    * [[Strainmeter offsets: real or spurious?|Strainmeter-offsets:-real-or-spurious]], Andrew Barbour, Scripps Institution of Oceanography
     * [[Bach 2 Part Invention in F Major BWV779 | Bach 2 Part Invention in F Major BWV779]], Casimir Saternos, [[http://www.r-chart.com|http://www.r-chart.com]]

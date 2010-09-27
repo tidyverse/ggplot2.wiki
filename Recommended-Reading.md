@@ -104,6 +104,10 @@ This is meant to provided references to high quality works on visualizing data. 
 
 ## Websites
 
+* Stephen Few. *Perceptual Edge*.  There is a link to his website and a direct link to his library page (which contains a wealth of references) <br />
+[[Website|http://www.perceptualedge.com/]]<br />
+[[Library|http://www.perceptualedge.com/library.php]]
+
 * Kaiser Fung. *junkcharts* (a blog that discusses charts and graphs).  
 [[Link|http://junkcharts.typepad.com/]]
 

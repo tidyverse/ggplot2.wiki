@@ -132,7 +132,7 @@ print(legend(0.79,1.1,bty="n",legend= c("type1","type2","type3"),text.col=c("dar
 cex=0.7,y.intersp=1.5),vp=vp2)
 dev.off()
 
-[[/G:\time.png]]
+[[http://imgur.com/OSbG7.png]]
 
 Note: this is a temporary plot. The final plot will include cases untill the 15th of October.
 

@@ -19,3 +19,16 @@ p2 + xlab(expression(beta)) + opts(title = expression(gamma))
 qplot(x,y, data=data.frame(x=1:2,y=1:2, f = factor(c("alpha","beta"))), geom="point") +
 facet_grid(.~f, labeller= label_parsed)
 ```
+
+## Legend labels
+
+```r
+d <- data.frame(x=1:10,y=1:10,f=rep(c("alpha","beta"),each=5), stringsAsFactors=FALSE)
+
+value <- 3.1415
+my.labs <- list(bquote(alpha==.(value)),bquote(beta==.(value)))
+
+qplot(x,y,data=d,colour=f) +
+  scale_colour_manual(values=1:2,breaks=c("alpha","beta"),
+                      labels=my.labs)
+```

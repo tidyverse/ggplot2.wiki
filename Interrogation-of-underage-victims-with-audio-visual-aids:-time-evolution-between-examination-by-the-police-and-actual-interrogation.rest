@@ -29,6 +29,7 @@ The variable names are abbreviations derived from Dutch words. Therefore a short
 -	letter: charge number of the audio-visual interrogation (fictitiously)
 -	delict: type of case
 -	tijdstip (‘point of time’): variable name to combine all time variables
+-	weekend: for the Belgian police, a weekend is from Friday 22:00 pm till Monday 6:00 am 
 -	kleur (‘color’): variable name of vector of colors
 
 

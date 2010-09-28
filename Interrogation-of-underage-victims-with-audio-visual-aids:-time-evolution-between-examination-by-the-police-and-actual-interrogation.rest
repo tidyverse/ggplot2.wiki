@@ -21,15 +21,25 @@ Ggplot gives a solution for this objective, combined with ‘legend’ (graphics
 **Explanation of variable names**
 
 The variable names are abbreviations derived from Dutch words. Therefore a short list of explanation:
+
 -	AVV input (input audio-visual interrogation): original data (from SPSS)
+
 -	feiten (‘facts’): name of dataframe of original data
+
 -	dat_pol: the time the police has knowledge of a case involving an underaged victim
+
 -	dat_verh:  the time the special interrogator is contacted
+
 -	dat_avv_start: the time the actual interrogation starts
+
 -	letter: charge number of the audio-visual interrogation (fictitiously)
+
 -	delict: type of case
+
 -	tijdstip (‘point of time’): variable name to combine all time variables
+
 -	weekend: for the Belgian police, a weekend is from Friday 22:00 pm till Monday 6:00 am 
+
 -	kleur (‘color’): variable name of vector of colors
 
 

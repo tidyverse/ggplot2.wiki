@@ -1,0 +1,40 @@
+* Case Study: Raman Spectroscopic Grading of Gliomas
+
+The background of this work is the classification of tumour tissues using their [[Raman-Spectra|http://en.wikipedia.org/wiki/Raman_spectroscopy]]. 
+[[Gliomas|http://en.wikipedia.org/wiki/Glioma]] are the most frequent brain tumours, and [[astrocytomas|http://en.wikipedia.org/wiki/Astroytoma]] are their largest subgroup. These tumours are treated by surgery. However, the exact borders of the tumour are hardly visible. Thus the need for new tools that help the surgeon to find the tumour border. A grading scheme is given by the World Health Organization (WHO).
+
+From a surgical point of view, three classes are of interest:
+- normal tissue, class *N*: every tissue that is not tumour tissue (normal tissue + a small amount of gliotic (scar) tissue.
+  These tissues must be preserved during surgery.
+- low grade tissue, class *A°II*: morphologically like astrocytoma WHO grade II tissue. 
+  These tissues should ideally be removed, as the patient's prognosis depends on the complete removal. However, they are often preserved in order to be sure not to remove any normal tissue.
+- high grade tumour tissue, class *A°III+*: morphologically like astrocytoma WHO grade III or glioblastoma or necrotic tissue.
+  These tissues must be removed.
+
+Raman spectra were measured for each section on a grid, and reference diagnosis was obtained. The tumours tend to de-differentiate and are polymorphous (spatially heterogeneous). In addition, astrocytomas do grow particularly infiltratively. Therefore one may encounter tissues that are between the classes defined above.In addition, it is sometimes not possible to properly transfer the reference diagnosis onto the measurement grid (due to deformation of reference section and/or measured section). 
+
+Spectra, that belong completely and exactly to one of the classes are called *hard*, *soft* spectra have membership values somewhere between 0 and 1 that express a degree of belonging to the different classes. E.g. a spectrum of a tissue that is at the transition from °II to °III would be labelled 50% for each of the two classes.
+
+** Overview of the Data Set:
+| Class              | Patients | Spectra | Patients | Spektra |
+|--------------------+----------+---------+----------+---------|
+| Membership                   |    crisp |   crisp |     soft |    soft |
+|--------------------+----------+---------+----------+---------|
+| Normal             |       15 |    7290 |       34 |   15401 |
+|   thereof Controls |        9 |    4902 |        9 |    4902 |
+| Low grade tumour   |       16 |    4168 |       45 |   18670 |
+| High grade tumour  |       27 |    8279 |       52 |   21342 |
+| Total              |       52 |   19737 |       78 |   36391 |
+
+I have the data as a [[hyperSpec|http://hyperSpec.r-forge.r-project.org]]-object, but I cannot yet make it available to the public. 
+```
+   library (ggplot2)
+   library (hyperSpec)
+   load ("astro.RData")
+
+The first interesting plots are the 
+
+** The Spectra
+Spectral intensities at a certain wavelength (or here, rather, Raman shift) are often not normally distributed. Instead of looking at the mean ± standard deviation, I plot the 16^th, 50^th (median), and 84^th percentile. As the data 
+
+

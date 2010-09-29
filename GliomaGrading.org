@@ -1,5 +1,14 @@
 * Case Study: Raman Spectroscopic Grading of Gliomas
 
+** ggplot2 and this Case Study
+With more than 35000 spectra (= rows in wide format), the data set is too large to be handled conveniently inside the ggplot2 plotting functions. This case study therefore shows different examples of pre-calculating the actual data that is to be plotted, and then using ggplot2 to produce the plot. 
+
+The provided range of statistics that can easily be calculated by ggplot2 is an advantage that is basically lost due to practical issues (mainly RAM consumption, but also calculation time) for this data set. 
+
+However, a second advantage of ggplot2 is that it is actually also easy to plot pre-calculated data. Besides allowing to handle large data more efficiently (by taking into account the particular data structure), this also means that the plotted statistics can easily be extended. This possibility should not be under-rated: e.g. producing 3-class 2d-histograms below in lattice requires hacking library hexbin's hexagon drawing function.
+
+** Background of the Work
+
 The background of this work is the classification of tumour tissues using their [[Raman-Spectra|http://en.wikipedia.org/wiki/Raman_spectroscopy]]. 
 [[Gliomas|http://en.wikipedia.org/wiki/Glioma]] are the most frequent brain tumours, and [[astrocytomas|http://en.wikipedia.org/wiki/Astroytoma]] are their largest subgroup. These tumours are treated by surgery. However, the exact borders of the tumour are hardly visible. Thus the need for new tools that help the surgeon to find the tumour border. A grading scheme is given by the World Health Organization (WHO).
 
@@ -11,35 +20,19 @@ From a surgical point of view, three classes are of interest:
 - high grade tumour tissue, class *A°III+*: morphologically like astrocytoma WHO grade III or glioblastoma or necrotic tissue.
   These tissues must be removed.
 
-I visualize the classes constistently with the following colours:
-- (dark)green for *N*
+I visualize the classes with the following colours:
+- green for *N*
 - blue for *A°II*
 - red for *A°III+*
 ```r
 cols <- c (N = "#008000", `A°II` = "#0000A0", `A°III+` = "#FF0000", all = "black")
 dimcols <- c (N = "#00800080", `A°II` = "#0000A080", `A°III+` = "#FF000080")
 ```
-
-** =ggplot2= and this Case Study
-With more than 35000 spectra (= rows in wide format), the data set is too large to be handled conveniently inside the =ggplot2= plotting functions. This case study therefore shows different examples of pre-calculating the actual data that is to be plotted, and then using =ggplot2= to produce the plot. 
-
-The provided range of statistics that can easily be calculated by =ggplot2= is an advantage that is basically lost due to practical issues (mainly RAM consumption, but also calculation time) for this data set. However, a second advantage of =ggplot2= is that it is actually also easy to plot pre-calculated data. Besides allowing to handle large data more efficiently (by taking into account the particular data structure), this also means that the plotted statistics can easily be extended. This is often not as easy e.g. with =lattice= (e.g. the example below of the 3-class 2d-histograms in =lattice= requires a customized hexagon drawing function).
-
-
-** =ggplot2= and this Case Study
-With more than 35000 spectra (= rows in wide format), the data set is too large to be handled conveniently inside the =ggplot2= plotting functions. This case study therefore shows different examples of pre-calculating the actual data that is to be plotted, and then using =ggplot2= to produce the plot. 
-
-The provided range of statistics that can easily be calculated by ggplot2 is an advantage that is basically lost due to practical issues (mainly RAM consumption, but also calculation time) for this data set. However, a second advantage of ggplot2 is that it is actually also easy to plot pre-calculated data. Besides allowing to handle large data more efficiently (by taking into account the particular data structure), this also means that the plotted statistics can easily be extended. This flexibility should not be underrated: e.g. the example below of the 3-class 2d-histograms in lattice requires a customized hexagon drawing function.
+The colours were chosen mainly for printed publication on a white background with light gray grid. For most on screen purposes, however, ggplot's standard choice of white grid lines on light gray background looks much better, and I therefore do not apply my version of =theme_bw ()=. For that, ggplot's colour choice is also nicer, but I opt here for consistency in the colours for all plots (and also regardless whether printed, viewed here on a computer monitor, or via beamer in a presentation).
 
 Raman spectra were measured for each section on a grid, and reference diagnosis was obtained. The tumours tend to de-differentiate and are polymorphous (spatially heterogeneous). In addition, astrocytomas do grow particularly infiltratively. Therefore one may encounter tissues that are between the classes defined above.In addition, it is sometimes not possible to properly transfer the reference diagnosis onto the measurement grid (due to deformation of reference section and/or measured section). 
 
 Spectra, that belong completely and exactly to one of the classes are called *hard*, *soft* spectra have membership values somewhere between 0 and 1 that express a degree of belonging to the different classes. E.g. a spectrum of a tissue that is at the transition from °II to °III would be labelled 50% for each of the two classes.
-
-*** ggplot2 and this Case Study
-With more than 35000 spectra (= rows in wide format), the data set is too large to be handled conveniently inside the =ggplot2= plotting functions. This case study therefore shows different examples of pre-calculating the actual data that is to be plotted, and then using =ggplot2= to produce the plot. 
-
-The provided range of statistics that can easily be calculated by =ggplot2= is an advantage that is basically lost due to practical issues (mainly RAM consumption, but also calculation time) for this data set. However, a second advantage of =ggplot2= is that it is actually also easy to plot pre-calculated data. Besides allowing to handle large data more efficiently (by taking into account the particular data structure), this also means that the plotted statistics can easily be extended. This is often not as easy e.g. with =lattice= (e.g. the example below of the 3-class 2d-histograms in =lattice= requires a customized hexagon drawing function).
-
 
 ** Overview of the Data Set:
 | Class              | Patients | Spectra | Patients | Spektra |
@@ -122,16 +115,14 @@ memberships <- do.call (rbind, memberships)
 ```
 Now the data is reduced about a factor of 750, and is ready for plotting:
 ```r
-p <- ggplot (data = memberships, aes(x = x, y = y, colour = class)) +
+ggplot (data = memberships, aes(x = x, y = y, colour = class)) +
   geom_step () +
   scale_colour_manual ("class", value = cols) +
   scale_x_continuous (name = "Fraction of Spectra", expand = c (0, 0), limits = c (0, 1.005)) +
   scale_y_continuous (name = "Class Membership", expand = c (0, 0), limits = c (0, 1.005)) 
-  
-p
+
 ggsave ("membership.png")
 ```
-
 
 
 ** The Spectra
@@ -139,5 +130,3 @@ Spectral intensities at a certain wavelength (or here, rather, Raman shift) are 
 
 
 
-
-[[/path/to/image.png]]

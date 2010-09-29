@@ -37,28 +37,28 @@ I have the data as a [[hyperSpec|http://hyperSpec.r-forge.r-project.org]]-object
 ```r
 library (ggplot2)
 library (hyperSpec)
-load ("astro.RData")
+load ("astrocytomas.RData")
 astro
 ```
 ```rout
 hyperSpec object
    36391 spectra
-   11 data columns
+   9 data columns
    256 data points / spectrum
 wavelength: Delta * tilde(nu)/cm^-1 [numeric] 755 760 ... 3025 
-data:  (36391 rows x 11 columns)
-   1. Patient: Patient [numeric] 46 46 ... 1630 
-   2. Probe:  [numeric] 46 46 ... 1630 
-   3. Schnitt: Schnitt [numeric] 6 6 ... 3 
-   4. Messung: Messung [factor] 46.6 46.6 ... 1630.3 
+data:  (36391 rows x 9 columns)
+   1. patient:  [numeric] 46 46 ... 1630 
+   2. sample:  [numeric] 46 46 ... 1630 
+   3. section:  [numeric] 6 6 ... 3 
+   4. measurement:  [factor] 46.6 46.6 ... 1630.3 
    5. x: x/(mu * m) [numeric] 7659 7992 ... 9800 
    6. y: x/(mu * m) [numeric] -12654 -12654 ... -7400 
    7. spc: I/"a.u." [matrix256] -0.1722 -0.2330 ... 0.06374 
-   8. n: n [integer] 24 25 ... 57872 
-   9. ieb: ieb [numeric] 0 0 ... 0 
-   10. label: label [AsIs matrix x 3] 1 1 ... 1 
-   11. label.factor: label.factor [factor] N N ... A°III+ 
+   8. label: label [AsIs matrix x 3] 1 1 ... 1 
+   9. label.factor: label.factor [factor] N N ... A°III+ 
 ```
+Columns patient, sample, and sectionare pretty self-explanatory. The patient number is always the number of the first sample of that patient. The measurement number is (here) simply a concatenation of the sample and section number.
+x and y are the coordinates (in μm) where the spectrum was taken, and spc holds the spectra matrix (with 256 columns). label holds the reference class memberships (in the range between 0 and 1, with all rowSums 1). label.factor divides the spectra in four groups: one for each class (holding the respective crisp spectra) and one with all soft (ambiguous) spectra.
 
 The first interesting plots are the 
 

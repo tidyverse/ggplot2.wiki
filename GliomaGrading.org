@@ -77,7 +77,7 @@ x and y are the coordinates (in μm) where the spectrum was taken, and spc holds
 About half of the spectra belong (partially) to more than one class. 
 This can be visualized by plotting the fraction of all spectra that do belong with at least the given value to the respective class. 
 
-Basically, I want to plot the sorted membership values against the number of the spectrum. However, waiting for a plot with close to 100000 points is not going to be fun. Besides, only few points are really needed, if =geom_step= is used instead of =geom_point= or =geom_line=. 
+Basically, I want to plot the sorted membership values against the number of the spectrum. However, waiting for a plot with close to 100000 points is not going to be fun. Besides, only few points are really needed, if =geom_step ()= is used instead of =geom_point ()= or =geom_line ()=. 
 
 So I first extract for all three classes the memberships that are larger than 0, plus the maximum class membership for each spectrum:
 ```r
@@ -126,7 +126,17 @@ ggsave ("membership.png")
 
 
 ** The Spectra
-Spectral intensities at a certain wavelength (or here, rather, Raman shift) are often not normally distributed. Instead of looking at the mean ± standard deviation, I plot the 16^th^, 50^th (median), and 84^th percentile. As the data 
+Spectral intensities at a certain wavelength (or here, rather, Raman shift) are often not normally distributed. Instead of looking at the mean ± standard deviation, I plot the 16th, 50th (median), and 84th percentile. 
 
+Weighted quantiles take into account the partial class memberships of almost half of the spectra. Library hmisc provides the function. As spectra can belong to more than one class, =aggregate ()= (which is provided for hyperSpec objects) does not help, and I loop over the classes instead. 
+```r
+library (Hmisc)
+weighted <- spc [1 : 9, "spc"] # prepare a new object to hold the weighted spectra
+weighted [[]] <- NA
+```
 
+The spectra were "centered" by subtracting the mean spectrum of normal gray matter as part of the pre-processing (=graunorm=). While this gives a good data origin for the classification, the spectra are better displayed uncentered. 
+```r
+spc <- sweep (astro, 2, graunorm, `+`)
+```
 

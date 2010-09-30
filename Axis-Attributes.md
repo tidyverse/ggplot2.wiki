@@ -25,18 +25,19 @@ plot + opts(axis.text.x = theme_text(colour = 'red', angle = 45, size = 10, hjus
 #color doesn't work, need colour
 plot + opts(axis.text.y = theme_text(colour = 'red', angle = 45, size = 10, hjust = -3, vjust = 7, face = 'italic'))
 ```
-
+[[http://imgur.com/4PIdH.png]]
 ## axis.title.x (text)
 ```s
 #color doesn't work, need colour
-plot + opts(axis.title.x = theme_text(colour = 'red', angle = 45, size = 10, hjust = -3, vjust = 7, face = 'italic'))
+plot + opts(axis.title.x = theme_text(colour = 'red', angle = 45, size = 10, hjust = 0.5, vjust = 0, face = 'italic'))
 ```
-
+[[http://imgur.com/nOiwb.png]]
 ## axis.title.y (text)
 ```s
 #color doesn't work, need colour
-plot + opts(axis.text.y = theme_text(colour = 'red', angle = 45, size = 10, hjust=1, vjust=1, face='bold'))
+plot + opts(axis.title.y = theme_text(colour = 'red', angle = 45, size = 10, hjust = -0.2, vjust = 0.5, face = 'italic'))
 ```
+[[http://imgur.com/olMTJ.png]]
 ## axis.line (segment)
 ```s
 #color doesn't work, need colour
@@ -53,6 +54,7 @@ plot + opts(axis.ticks = theme_segment(colour = 'red', size = 3, linetype = 'das
 ```s
 plot + opts(axis.ticks.length = unit(1, "cm"))
 ```
+[[http://imgur.com/S4d4P.png]]
 ## axis.ticks.margin (unit)
 ```s
 plot + opts(axis.ticks.margin = unit(1, "cm"))

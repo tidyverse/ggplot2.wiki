@@ -72,7 +72,7 @@ utah.points = fortify.SpatialPolygonsDataFrame(utah, region="id")
 <p>region selects the feature attribute name to tag each row in the new data frame.  Each geometry feature offset gets the value from the feature attribute at the same offset.  In this case, it is utah@data$id.  The attribute utah.points$id contains the mapped value.  If a different attribute were used (region="LEVEL3"), utah.points$id would contain the corresponding value of utah@data$LEVEL3.
 </p>
 <p>utah.points attributes include spatial coordinates (long and lat), group (coordinates having the same group belongs to the same polygon), and id (each id identifies a feature attribute tuple). </p>
-<p>Another of the remaining attributes is hole.  Each polygon in utah@polygons is defined by one or more polygons.  When defined by multiple polygons, the sub-polygons may be disjunct islands or holes.  A hole part should remove geometry from its utah@polgons instance.  When utah.points is created and individual polygons are melted, the hole state is retained, but this information is not used by ggplot2.  Depending on the rendering sequence of the polygons, holes may overlay and obscure other polygons.  That is, holes are treated as non-hole polygons.</p>
+<p>Another of the remaining attributes is hole.  Each polygon in utah@polygons is defined by one or more polygons.  When defined by multiple polygons, the sub-polygons may be disjunct islands or holes.  A hole part should remove geometry from its utah@polgons instance.  When utah.points is created and individual polygons are melted, the hole state is retained, but this information is not used by ggplot2.  Depending on the rendering sequence of the polygons, holes may overlay and obscure other polygons, or, more likely and more problematic, polygons are rendered without their fill removed from the hole, which obscures what should be seen through the hole.  That is, holes are treated as non-hole polygons.</p>
 <pre>
 utah.df = join(utah.points, utah@data, by="id")
 </pre>
@@ -98,10 +98,10 @@ ggplot(utah.df) +
   coord_equal() +
   scale_fill_brewer("Utah Ecoregion")
 </pre>
-<p>In this plot, one of the polygons in the ecoregion Wasatch and Uinta Mountains is obscured by a hole polygon from ecoregion Colorado Plateaus.  In the original SpatialFramesDataFrame, we got lucky in that Wasatch and Uinta Mountains were defined as three separate polygon instances in utah@polygons rather than as a single instance of multiple polygons.  We also were lucky that the Wasatch and Uinta Mountains polygon inside Colorado Plateaus appears after the Colorado Plateaus polygon.  Using id as the region identifier maintained this order, and the plot was properly rendered.  If the shapefile had been produced in another way, we might not have been so lucky and have ended up with an obscuring hole.  The bottom line is plots need to be checked for correctness and some work-around might be needed.
+<p>In this plot, one of the polygons in the ecoregion Wasatch and Uinta Mountains is obscured by a the polygon of ecoregion Colorado Plateaus because the hole is not used to remove fill from the Colorado Plateaus polygon.  In the original SpatialFramesDataFrame, we got lucky in that Wasatch and Uinta Mountains were defined as three separate polygon instances in utah@polygons rather than as a single instance of multiple polygons.  We also were lucky that the Wasatch and Uinta Mountains polygon inside Colorado Plateaus appears after the Colorado Plateaus polygon.  Using id as the region identifier maintained this order, and the plot was properly rendered.  If the shapefile had been produced in another way, we might not have been so lucky and have ended up with the Wasatch and Uinta Mountains polygon obscured.  The bottom line is plots need to be checked for correctness and some work-around might be needed.
 </p>
 <h2>Workaround: forced layering of geom_plot</h2>
-Force-order the plot to insure obscured polygons are moved above their obscurer.
+Force-order the plot to insure obscured polygons are moved above their obscurers.
 <pre>
 utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
 names(utah.points)[which(names(utah.points)=="id")] = "LEVEL3"

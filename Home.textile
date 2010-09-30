@@ -20,6 +20,7 @@ h3. 2010
     * [[Plotting Mitochondrial Genetic Association Results | http://github.com/hadley/ggplot2/wiki/Plotting-Mitochondrial-Genetic-Association-Results]], Ben Grady, Vanderbilt University
     * [[Seperating exogenous and endogenous mechanisms of temporal attention | http://github.com/hadley/ggplot2/wiki/Separating-exogenous-and-endogenous-temporal-attention]], Mike Lawrence, Dalhousie University
     * [[Leave-Cluster-Out Crossvalidation is necessary for Scoring Functions derived on Diverse Protein Datasets|http://github.com/hadley/ggplot2/wiki/Leave-Cluster-Out-Crossvalidation-is-necessary-for-Scoring-Functions-derived-on-Diverse-Protein-Datasets]], Christian Kramer, NIBR Basel
+    * [[Raman Spectroscopic Grading of Gliomas|http://github.com/hadley/ggplot2/wiki/Case-Study:-Raman-Spectroscopic-Grading-of-Gliomas]], Claudia Beleites, TU Dresden & Uni. Trieste
 
 h3. 2009
     * [[Mapping orientation of coral reef fish]], Jean-Olivier Irisson (JiHO)

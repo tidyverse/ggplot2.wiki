@@ -41,6 +41,7 @@ plot + opts(panel.grid.major = theme_line(colour = 'red', size = 3, linetype = '
 #for facets
 plot + opts(panel.margin = unit(2, "cm"))
 ```
+See example on [[Facet Attributes Page|Facet-Attributes]]
 ## plot.background (rect)
 ```s
 #color doesn't work, need colour

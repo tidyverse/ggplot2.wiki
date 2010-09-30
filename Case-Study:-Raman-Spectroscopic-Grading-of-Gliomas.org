@@ -143,6 +143,7 @@ ggplot (data = memberships, aes(x = x, y = y, colour = class)) +
 dev.off ()
 ```
 [[http://hyperspec.r-forge.r-project.org/membership.png]]
+
 Almost half of all spectra do not belong exclusively to one of the three classes. The situation for the low grade tissues is most difficult: not only is this class biochemically "between" the normal and high grade tumours (and will thus probably suffer from confusion with both other classes), but only a small fraction (about 1/4) of the spectra with low grade tissue membership belong completely to this class.
 
 ** The Spectra

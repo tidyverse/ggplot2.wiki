@@ -16,7 +16,7 @@ I present here three different plots demonstrating:
 
   [[http://hyperspec.r-forge.r-project.org/hist2d.png|width=250px]].
 
-The code is available in two .R files: [[http://hyperspec.r-forge.r-project.org/ggplotgliomas-functions.R|function definitions]] and [[http://hyperspec.r-forge.r-project.org/ggplotgliomas-plots.R|the source of the actual plots]]. The remainder of this page is a mix of explanations and the respective function definitions and commands, following my lines of thought for producing the plots. However, if you plan to use the examples in order to produce similar graphs yourself, the two source files are probably easier to start with: source the -functions file, and then you'll hopefully only need to change the code in -plots.
+The code is available in two .R files: [[http://hyperspec.r-forge.r-project.org/ggplot-gliomas-functions.R|function definitions]] and [[http://hyperspec.r-forge.r-project.org/ggplot-gliomas-plots.R|the source of the actual plots]]. The remainder of this page is a mix of explanations and the respective function definitions and commands, following my lines of thought for producing the plots. However, if you plan to use the examples in order to produce similar graphs yourself, the two source files are probably easier to start with: source the -functions file, and then you'll hopefully only need to change the code in -plots.
 
 The Case Study is very much focused on the why and how of producing the plots, and contains just few hints about the application behind.  A paper dealing with the analysis of these data was recently submitted, and I'll put a link in here once it is available. You may also ask me by email for the manuscript of the paper.
 

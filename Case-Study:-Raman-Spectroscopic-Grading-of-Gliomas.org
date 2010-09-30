@@ -9,7 +9,7 @@ I present here three different plots demonstrating:
 - tabulating and geom_hstep () 
   
   [[http://hyperspec.r-forge.r-project.org/membership.png|height=150px]],
-- plotting of spectra 
+- plotting of weighted quantile spectra 
 
   [[http://hyperspec.r-forge.r-project.org/spc.png|height=150px]], and 
 - plotting of 2d histogram with colours according to different classes 

@@ -149,11 +149,21 @@ ggsave ("membership.png")
 ** The Spectra
 Spectral intensities at a certain wavelength (or here, rather, Raman shift) are often not normally distributed. Instead of looking at the mean ± standard deviation, I plot the 16th, 50th (median), and 84th percentile. 
 
-Weighted quantiles take into account the partial class memberships of almost half of the spectra. Library hmisc provides the function. As spectra can belong to more than one class, =aggregate ()= (which is provided for hyperSpec objects) does not help, and I loop over the classes instead. 
+Weighted quantiles take into account the partial class memberships of almost half of the spectra. Library hmisc provides the function. Again =lapply ()= and =rbind.w.name ()= are used.
 ```r
 library (Hmisc)
-weighted <- spc [1 : 9, "spc"] # prepare a new object to hold the weighted spectra
-weighted [[]] <- NA
+wtd.percentilespc <- function (weights, spc, probs = c (.16, .5, .84)){
+  spc <- spc [weights > 0]              # reduce calculation time by removing unrelated spectra
+  weights <- weights [weights > 0]
+
+  spc <- apply (spc, 2, wtd.quantile, weights = weights, probs = probs, normwt = FALSE)
+  spc$percentile <- probs
+
+  spc
+}
+
+spc <- apply (astro$label, 2, wtd.percentilespc, spc = astro [, "spc"])
+spc <- rbind.w.name (spc)
 ```
 
 The spectra were "centered" by subtracting the mean spectrum of normal gray matter as part of the pre-processing (=graunorm=). While this gives a good data origin for the classification, the spectra are better displayed uncentered. 
@@ -161,3 +171,33 @@ The spectra were "centered" by subtracting the mean spectrum of normal gray matt
 spc <- sweep (astro, 2, graunorm, `+`)
 ```
 
+The conversion from hyperSpec object to a long-format data.frame is done by =as.long.df ()=. The Raman spectra consist of two spectral ranges (less than 1800 1/cm and above 2800 1/cm). The unnecessary part of the x-axis is usually cut, and I use faceting (grouping variable =wlrange=) to achieve the effect. 
+I want to have the 16th and 84th percentile spectra as band around the median. This is easiest achieved by casting the data.frame again, so that each percentile is in its own column.
+```r
+df <- rbind (cbind (as.long.df (spc [,, min ~ 1800]), wlrange = "low"),
+             cbind (as.long.df (spc [,, 2800 ~ max]), wlrange = "high"))
+
+df <- cast (df, .wavelength + class + wlrange ~ percentile, value = "spc")
+```
+
+Now everything is ready for plotting
+```r
+p <- ggplot (data = df) +
+  geom_ribbon (aes (x = .wavelength, ymin = `0.16`, ymax = `0.84`, fill = class), col = "black", size = 0.15)  +
+  scale_fill_manual ("class", value = dimcols) + 
+  geom_line (aes (x = .wavelength, y = `0.5`), size = 0.25)
+```
+
+The spectra are faceted according to the spectral range and the class. However, the spectral range is redundant as description, so I set the labeller to leave it out (I didn't find out how to suppress the column facet labels only, while still having the row labels). Also, the axes get their proper labels (which are stored as expressions in the hyperSpec object). The colour legend is not necessary, as colours are only in addition to the row labels and is therefore suppressed, too.
+```r
+p <- p + facet_grid (class ~ wlrange, scales = "free_x", space = "free",
+                     labeller = function (variable, value){
+                       if (variable == "wlrange") "" else value
+                     }) + 
+  ylab (labels (spc, "spc"))  +
+  scale_x_continuous (name = labels (spc, ".wavelength"), breaks = seq (800, 3000, 200), expand = c (0, 50))  +
+    opts (legend.position = "none")
+
+p
+ggsave ("spc.png")
+```

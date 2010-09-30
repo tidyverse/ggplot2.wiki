@@ -136,16 +136,14 @@ Tabulating reduced the number of points per line about 2 - 3 orders of magnitude
 
 Now, here's the plot:
 ```r
+png ("membership.png", width = 400, height = 250)
 ggplot (data = memberships, aes(x = x, y = y, colour = class)) +
   geom_step () +
   scale_colour_manual ("class", value = cols) +
   scale_x_continuous (name = "Fraction of Spectra", expand = c (0, 0), limits = c (0, 1.005)) +
   scale_y_continuous (name = "Class Membership", expand = c (0, 0), limits = c (0, 1.005)) 
-
-ggsave ("membership.png")
+dev.off ()
 ```
-
-
 ** The Spectra
 Spectral intensities at a certain wavelength (or here, rather, Raman shift) are often not normally distributed. Instead of looking at the mean ± standard deviation, I plot the 16th, 50th (median), and 84th percentile. 
 
@@ -199,11 +197,17 @@ p <- p + facet_grid (class ~ wlrange, scales = "free_x", space = "free",
     opts (legend.position = "none")
 
 p
-ggsave ("spc.png")
+png ("spc.png", width = 750, height = 300)
+p
+dev.off ()
 ```
+[[http://hyperspec.r-forge.r-project.org/spc.png]]
+
+The spectra of the three classes show differences mainly in the "high wavenumber region" above 2800 1/cm. This is were C-H stretching vibrations give signals. As lipids contain lots of C-H bonds, lipids are a main contributor to these signals (other biomolecules such as proteins have C-H bonds, too, but much less. In addition, the lipid content of brain tissues is high). Lower Raman intensities with increasing malignancy of the tissue in this region are attributed to lower lipid contents of the tissue - which is in fact reported in the literature. 
+However, the distributions of the spectra overlap heavily. This is of course partly due to the fact that almost half of the spectra do belong to a mixture of the classes. On the other hand, it certainly means that sepation of the classes is difficult.  Classifiers will need to pick up small differences over larger spectral regions. Subtracting the mean spectrum of gray tissue as a reference spectrum, the differences are already more pronounced (not shown, but that data is in fact used for the classification).
 
 ** Decriptive LDA
-As the last example graphic I want to show how to create a projection of the spectra into linear discriminant space. As this is a 3 class classification, the LD space has two dimensions. 36000 points are even with the "transparency trick" not going to give much insight. Therefore, I create a 2d histogram, coloured according to the classes (or class mixtures).
+As the last example graphic I show how to create a projection of the spectra into linear discriminant space. This is a 3 class classification, so the LD space has two dimensions which can be nicely displayed. 36000 points are even with the "transparency trick" not going to give much insight. I thus create a 2d histogram, coloured according to the classes (or class mixtures).
 
 ```r
 library (MASS)
@@ -392,9 +396,16 @@ plot.with.legend.right <- function (graph, legend, legend.width = 8, legend.unit
   popViewport ()
 }
 
+png ("hist2d.png", width = 750, height = 450) # ggsave would save only the legend
 plot.with.legend.right (p, l)
-ggsave ("hist2d.png")
+dev.off ()
 ```
-The comparison with the same histogram, but the hard spectra only shows how much borderline samples the data set actually contains.
+[[http://hyperspec.r-forge.r-project.org/hist2d.png]]
 
-While LDA cannot make use of the borderline cases, other classification methods such as logistic regression can. This is important as the borderline cases are actually the most important samples here: they are examples of the cases where surgeons would use 
+The comparison with the same histogram, but the spectra with hard reference only shows impressively how much borderline samples the data set actually contains:
+
+[[http://hyperspec.r-forge.r-project.org/hist2dhard.png]]
+
+However, even if only the spectra with hard reference are considered, the classes are quite overlapping. This is most pronunced between the low grade tumours (blue) and the normal tissue. 
+ 
+A paper dealing actually with the classification of these data was recently submitted. I'll put a link in here once it is available. 

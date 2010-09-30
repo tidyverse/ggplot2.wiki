@@ -213,9 +213,8 @@ p <- p + facet_grid (class ~ wlrange, scales = "free_x", space = "free",
                      }) + 
   ylab (labels (spc, "spc"))  +
   scale_x_continuous (name = labels (spc, ".wavelength"), breaks = seq (800, 3000, 200), expand = c (0, 50))  +
-    opts (legend.position = "none")
+  opts (legend.position = "none")
 
-p
 png ("spc.png", width = 750, height = 300)
 p
 dev.off ()

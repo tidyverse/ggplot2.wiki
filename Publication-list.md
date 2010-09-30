@@ -13,6 +13,7 @@ R. Kliegl, M. Rolfs, J. Laubrock, and R. Engbert. Microsaccadic modulation o
 
 E. Tubau and J. López-Moliner. Knowing what to respond in the future does not cancel the influence of past events. PLoS ONE, 4(5), 05 2009. 10.1371/journal.pone.0005607.
 
+R. Kliegl, M. Masson, and E Richter (2009). A linear mixed model analysis of masked repetition priming. Visual Cognition, 18(5), 655–681.
 
 ## Physics
 

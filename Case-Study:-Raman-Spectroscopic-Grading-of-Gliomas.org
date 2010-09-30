@@ -225,7 +225,7 @@ The spectra of the three classes show differences mainly in the "high wavenumber
 However, the distributions of the spectra overlap heavily. This is of course partly due to the fact that almost half of the spectra do belong to a mixture of the classes. On the other hand, it certainly means that sepation of the classes is difficult.  Classifiers will need to pick up small differences over larger spectral regions. Subtracting the mean spectrum of gray tissue as a reference spectrum, the differences are already more pronounced (not shown, but that data is in fact used for the classification).
 
 ** Decriptive LDA
-As the last example graphic I show how to create a projection of the spectra into linear discriminant space. This is a 3 class classification, so the LD space has two dimensions which can be nicely displayed. 36000 points are even with the "transparency trick" not going to give much insight. I thus create a 2d histogram, coloured according to the classes (or class mixtures).
+As third plot I show how to create a projection of the spectra into linear discriminant space. For 3 class classification, the LD space has two dimensions which can be nicely displayed. But 36000 points are even with the "transparency trick" not going to give much insight. I thus create a 2d histogram, coloured according to the classes (or class mixtures).
 
 ```r
 library (MASS)
@@ -295,64 +295,22 @@ p <- ggplot (data = h, aes (x = x, y = y, fill = colour, colour = colour, group 
 ```
 The default background and grid options do not go nicely with the hexagons, and are removed via =opts ()=. Plot and calculation need to take into account the aspect ratio of the axes. The hexagons were calculated using the same ranges for x and y and are plotted with =coord_equal ()= so that the hexagons do not get squeezed. This calls for manual setting of the axis limits.  
 
-In addition to this histogram, I want to draw contours into the plot that include 50% of the hard spectra of each class. I construct these contours by using hull polygons (=conv and peeling of shells, until only half of the spectra are left inside the hull polygon. I think of this as 2d quantiles, and the 50% contour is something like the interquartile range in 2d. Going on with the peeling, I arrive at the "2d median":
+In addition to this histogram, I want to draw contours into the plot that include 50% of the hard spectra of each class. I construct these contours by using hull polygons (=conv and peeling of shells, until only half of the spectra are left inside the hull polygon. I think of this as 2d quantiles, and the 50% contour is something like the interquartile range in 2d. Going on with the peeling, I arrive at the "2d median". As the peeling is a bit longer and not of immediate concern for the graph, I do not display the code here (it is available nicely commented in [[function definitions|http://hyperspec.r-forge.r-project.org/ggplot-gliomas-functions.R]]). I add each contour immediately to the plot as a data.frame holding all three contours and a grouping variable needs much longer to display.
 ```r
 library (sp)
 
-peel <- function (x, y, probs = NA){
-  if (missing (y) && ncol (x) == 2){
-    y <- x [, 2]
-    x <- x [, 1]
-  }
-
-  if  (length (x) != length (y))
-    stop ("x and y need to have the same length.")
-
-  weights <- rep (weights, length.out = length (x))
-  
-  ## start with all points
-  pts.in <- seq_along (x)
-  step <- 1
-  hulls <- list ()
-
-  ## peel off the hull polygons until nothing is left
-  while (length (pts.in) > 1){
-    hull <- chull (x [pts.in], y [pts.in])
-    hulls [[step]] <- pts.in [hull]
-    pts.in <- pts.in [-hull]
-    step <- step + 1
-  }
-
-  # now count the number of point-equivalents in each hull
-  n <- sapply (hulls, function (i) sum (weights [i]))
-
-  ## and convert to percentiles
-  n <- cumsum (n)
-  qtl <- c(1, 1 - head (n, -1) / tail (n, 1))
-  
-  names (hulls) <- qtl
-  
-  if (! all (is.na (probs))){
-    i <- round (approx (qtl, seq_along (hulls), probs, rule = 2)$y)
-    hulls <- hulls [i]
-  }
-  
-  hulls
-}
-
 desc <- desc [astro$label.factor != "soft", ]
 median <- data.frame ()
-for (class in seq_along (colnames (labels))){
-  contours <- peel (desc, probs = c (0, .5), threshold=.5) # get the innermost hull and the polygon containing 50% of the spectra
-  tmp <- apply (desc [contours [[1]],], 2, median) # reduce the innermost hull to the "median" 
-  median <- rbind (median, data.frame (x = tmp [1], y = tmp [2], class = class)) # the "median" points are collected in one data.frame
+for (class in seq_along (colnames (astro$label))){
+  contours <- peel (desc, weights = astro$label [, class] > 1-1e-5, probs = c (0, .5))
+  tmp <- apply (desc [contours [[1]],], 2, median)
+  median <- rbind (median, data.frame (x = tmp [1], y = tmp [2], class = class))
 
-  # contours are added immediately to the plot as grouping takes very long.
   tmp <- data.frame (desc [contours [[2]],], class = class)
   colnames (tmp) <- c ("x", "y")
-  p <- p + geom_polygon (data = tmp, aes (x = x, y = y), fill = NA, col = col [class])  
+  p <- p + geom_polygon (data = tmp, aes (x = x, y = y), fill = NA, col = cols [class])  
 }
-p + geom_point (data = median, aes (x = x, y = y), fill = "white", col = "black", shape = 21, size = 3)
+p <- p + geom_point (data = median, aes (x = x, y = y), fill = "white", col = "black", shape = 21, size = 3)
 ```
 As the second last step, I produce a legend for the histogram colours. It shows a colour scale for each of the classes, which is calculated from rectangles. As =geom_rect ()= is spectified with continuous x and y axes, I reconstruct the x axis to appear like a discrete one though it is in fact continuous:
 ```r

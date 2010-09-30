@@ -79,14 +79,9 @@ This can be visualized by plotting the fraction of all spectra that do belong wi
 
 Basically, I want to plot the sorted membership values against the number of the spectrum. However, waiting for a plot with close to 100000 points is not going to be fun. Besides, only few points are really needed, if =geom_step ()= is used instead of =geom_point ()= or =geom_line ()=. 
 
-So I first extract for all three classes the memberships that are larger than 0, plus the maximum class membership for each spectrum:
+Function =fraction ()= does the sorting and tabulating, and prepends the correct start point:
 ```r
-memberships <- c (apply (astro$label, 2, function (x) x [x > 0])),
-                  list (all = apply (astro$label, 1, max))
-```
-Next, the vectors are rounded and tabulated, and a starting point is prepended. The class name is also recorded, and the data.frames for the classes are bound together into one data.frame.
-```r
-fraction <- function (max.membership, class){
+fraction <- function (max.membership){
   max.membership <- round (max.membership, digits = 3)
   y <- sort (unique (max.membership), decreasing = TRUE)
   x <- tabulate (factor (max.membership, levels = y))
@@ -95,11 +90,32 @@ fraction <- function (max.membership, class){
   x <- c (0, x)
   y <- c (y [1], y)
 
-  data.frame (x = x, y = y, class = class)
+  data.frame (x = x, y = y)
 }
+```
 
-memberships <- mapply (fraction, memberships, names (memberships), SIMPLIFY = FALSE)
-memberships <- do.call (rbind, memberships)
+A helper function that is used also further below is =rbind.w.name ()= which =rbind=s the elements of a list and uses their names as grouping variable (factor) in column class:
+```r
+rbind.w.name <- function (l){
+  n <- names (l)
+  for (i in n)
+    l [[i]]$class <- i
+
+  l <- do.call (rbind, l)
+  l$class <- factor (l$class, levels = n)
+
+  l
+} 
+```
+
+Now everything needed to calculate the memberships is at hand: I first extract for all three classes the memberships that are larger than 0, plus the maximum class membership for each spectrum. Then they are tabulated and combined into a single data.frame for plotting. 
+```r
+memberships <- c (list (all = apply (astro$label, 1, max)),
+                  apply (astro$label, 2, function (x) x [x > 0]))
+before <- sapply (memberships, length)  # curiosity: how much does this approach reduce the data to plot?
+memberships <- lapply (memberships, fraction)
+after <- sapply  (memberships, nrow)
+memberships <- rbind.w.name (memberships)
 ```
 ```rconsole
 > summary (memberships)
@@ -112,8 +128,13 @@ memberships <- do.call (rbind, memberships)
  Max.   :1.000   Max.   :1.000   
 > dim (memberships)
 [1] 117   3
+> before / after
+   all      N   A°II A°III+ 
+1173.9  641.7  565.8  735.9 
 ```
-Now the data is reduced about a factor of 750, and is ready for plotting:
+Tabulating reduced the number of points per line about 2 - 3 orders of magnitude.
+
+Now, here's the plot:
 ```r
 ggplot (data = memberships, aes(x = x, y = y, colour = class)) +
   geom_step () +

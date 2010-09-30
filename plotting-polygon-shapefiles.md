@@ -86,6 +86,7 @@ ggplot(utah.df) +
   coord_equal() +
   scale_fill_brewer("Utah Ecoregion")
 </pre>
+<img src="http://imgur.com/OhUpw.png" alt="" title="Utah Ecoregions" />
 <h2>Problems</h2>
 <pre>
 utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
@@ -98,6 +99,7 @@ ggplot(utah.df) +
   coord_equal() +
   scale_fill_brewer("Utah Ecoregion")
 </pre>
+<img src="http://imgur.com/kf3o4.png" alt="" title="Obscured polygon" />
 <p>In this plot, one of the polygons in the ecoregion Wasatch and Uinta Mountains is obscured by a the polygon of ecoregion Colorado Plateaus because the hole is not used to remove fill from the Colorado Plateaus polygon.  In the original SpatialFramesDataFrame, we got lucky in that Wasatch and Uinta Mountains were defined as three separate polygon instances in utah@polygons rather than as a single instance of multiple polygons.  We also were lucky that the Wasatch and Uinta Mountains polygon inside Colorado Plateaus appears after the Colorado Plateaus polygon.  Using id as the region identifier maintained this order, and the plot was properly rendered.  If the shapefile had been produced in another way, we might not have been so lucky and have ended up with the Wasatch and Uinta Mountains polygon obscured.  The bottom line is plots need to be checked for correctness and some work-around might be needed.
 </p>
 <h2>Workaround: forced layering of geom_plot</h2>
@@ -114,3 +116,4 @@ ggplot(utah.df) +
   coord_equal() +
   scale_fill_brewer("Utah Ecoregion")
 </pre>
+<img src="http://imgur.com/M6iIR.png" alt="" title="Force-order correction" />

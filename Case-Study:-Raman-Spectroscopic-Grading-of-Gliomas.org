@@ -6,9 +6,9 @@ The provided range of statistics that can easily be calculated by ggplot2 is an 
 However, a second advantage of ggplot2 is that it is actually also easy to plot pre-calculated data. Besides allowing to handle large data more efficiently (by taking into account the particular data structure), this also means that the plotted statistics can easily be extended. This possibility should not be under-rated: e.g. producing 3-class 2d-histograms below in lattice requires hacking package hexbin's hexagon drawing function.
 
 I present here three different plots demonstrating:
-- tabulating and geom_hstep () [[http://hyperspec.r-forge.r-project.org/membership.png|width=10%]],
-- plotting of spectra [[http://hyperspec.r-forge.r-project.org/spc.png|width=10%]], and 
-- plotting of 2d histogram with colours according to different classes [[http://hyperspec.r-forge.r-project.org/hist2d.png|width=10%]].
+- tabulating and geom_hstep () [[http://hyperspec.r-forge.r-project.org/membership.png|width=100px]],
+- plotting of spectra [[http://hyperspec.r-forge.r-project.org/spc.png|width=100px]], and 
+- plotting of 2d histogram with colours according to different classes [[http://hyperspec.r-forge.r-project.org/hist2d.png|width=100px]].
 
 ** Background of the Work
 

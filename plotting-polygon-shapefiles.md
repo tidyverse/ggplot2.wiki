@@ -1,4 +1,8 @@
-<h1>Plotting polygon shapefiles</h1> <h2>Goal</h2> <p>Use ggplot2 to plot polygons contained in a shapefile.</p> <h2>Packages</h2>  
+<h1>Plotting polygon shapefiles</h1> 
+
+<h2>Goal</h2> 
+
+<p>Use ggplot2 to plot polygons contained in a shapefile.</p> <h2>Packages</h2>  
 
 <pre>
 require("rgdal") # requires sp, will use proj.4 if installed
@@ -7,6 +11,9 @@ require("ggplot2")
 gpclibPermit() # required for fortify method
 </pre> 
 
+<h2>Data</h2>
+The shapefile can be extracted from
+[[http://www.epa.gov/nheerl/arm/documents/design_doc/ecoregion_design.zip]]
 <h2>Introduction</h2> 
 
 <p>A shapefile is a group of files containing feature geometry and feature attribute data, as specified by Environmental Systems Research Institute, Inc. (ESRI).  In this example, we are interested in a shapefile that contains the geometry type polygons.  The example shapefile is eco_l3_ut, which contains the ecoregions of Utah.  The group files comprises

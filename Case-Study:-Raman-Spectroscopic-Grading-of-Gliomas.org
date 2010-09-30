@@ -5,6 +5,11 @@ The provided range of statistics that can easily be calculated by ggplot2 is an 
 
 However, a second advantage of ggplot2 is that it is actually also easy to plot pre-calculated data. Besides allowing to handle large data more efficiently (by taking into account the particular data structure), this also means that the plotted statistics can easily be extended. This possibility should not be under-rated: e.g. producing 3-class 2d-histograms below in lattice requires hacking package hexbin's hexagon drawing function.
 
+I present here three different plots demonstrating:
+- tabulating and geom_hstep () [[http://hyperspec.r-forge.r-project.org/membership.png|width=30%]],
+- plotting of spectra [[http://hyperspec.r-forge.r-project.org/spc.png|width=30%]], and 
+- plotting of 2d histogram with colours according to different classes [[http://hyperspec.r-forge.r-project.org/hist2d.png|width=30%]].
+
 ** Background of the Work
 
 The background of this work is the classification of tumour tissues using their [[Raman-Spectra|http://en.wikipedia.org/wiki/Raman_spectroscopy]]. 
@@ -68,7 +73,7 @@ data:  (36391 rows x 9 columns)
    8. label: label [AsIs matrix x 3] 1 1 ... 1 
    9. label.factor: label.factor [factor] N N ... A°III+ 
 ```
-Columns patient, sample, and sectionare pretty self-explanatory. The patient number is always the number of the first sample of that patient. The measurement number is (here) simply a concatenation of the sample and section number.
+Columns patient, sample, and section are pretty self-explanatory. The patient number is always the number of the first sample of that patient. The measurement number is (here) simply a concatenation of the sample and section number.
 x and y are the coordinates (in μm) where the spectrum was taken, and spc holds the spectra matrix (with 256 columns). label holds the reference class memberships (in the range between 0 and 1, with all rowSums 1). label.factor divides the spectra in four groups: one for each class (holding the respective crisp spectra) and one with all soft (ambiguous) spectra.
 
 ** The Reference Class Memberships

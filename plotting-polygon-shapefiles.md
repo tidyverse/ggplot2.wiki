@@ -1,4 +1,4 @@
-<h1>Plot shapefiles</h1> <h2>Goal</h2> <p>Use ggplot2 to plot polygons contained in a shapefile.</p> <h2>Packages</h2>  
+<h1>Plotting polygon shapefiles</h1> <h2>Goal</h2> <p>Use ggplot2 to plot polygons contained in a shapefile.</p> <h2>Packages</h2>  
 
 <pre>
 require("rgdal") # requires sp, will use proj.4 if installed

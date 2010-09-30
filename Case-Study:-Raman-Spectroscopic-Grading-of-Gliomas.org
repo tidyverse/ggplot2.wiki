@@ -6,9 +6,9 @@ The provided range of statistics that can easily be calculated by ggplot2 is an 
 However, a second advantage of ggplot2 is that it is actually also easy to plot pre-calculated data. Besides allowing to handle large data more efficiently (by taking into account the particular data structure), this also means that the plotted statistics can easily be extended. This possibility should not be under-rated: e.g. producing 3-class 2d-histograms below in lattice requires hacking package hexbin's hexagon drawing function.
 
 I present here three different plots demonstrating:
-- tabulating and geom_hstep () [[http://hyperspec.r-forge.r-project.org/membership.png|width=100px]],
-- plotting of spectra [[http://hyperspec.r-forge.r-project.org/spc.png|width=100px]], and 
-- plotting of 2d histogram with colours according to different classes [[http://hyperspec.r-forge.r-project.org/hist2d.png|width=100px]].
+- tabulating and geom_hstep () [[http://hyperspec.r-forge.r-project.org/membership.png|width=250px]],
+- plotting of spectra [[http://hyperspec.r-forge.r-project.org/spc.png|width=250px]], and 
+- plotting of 2d histogram with colours according to different classes [[http://hyperspec.r-forge.r-project.org/hist2d.png|width=250px]].
 
 ** Background of the Work
 
@@ -407,31 +407,20 @@ png ("hist2d.png", width = 750, height = 450) # ggsave would save only the legen
 plot.with.legend.right (p, l)
 dev.off ()
 ```
-[[http://hyperspec.r-forge.r-project.org/hist2d.png]]
+[[http://hyperspec.r-forge.r-project.org/hist2d.png]][[http://hyperspec.r-forge.r-project.org/hist2dhard.png]]
 
-The comparison with the same histogram, but the spectra with hard reference only shows impressively how much borderline samples the data set actually contains:
-
-[[http://hyperspec.r-forge.r-project.org/hist2dhard.png]]
-
+The comparison with the same histogram, but the spectra with hard reference only shows impressively how much borderline samples the data set actually contains (right).
 However, even if only the spectra with hard reference are considered, the classes are quite overlapping. This is most pronunced between the low grade tumours (blue) and the normal tissue. 
  
 A paper dealing actually with the classification of these data was recently submitted. I'll put a link in here once it is available. The data itself cannot yet be made publicly available.
 
 
-Claudia Beleites
-
-Bioanalytische Chemie 
-
-Technische Universität Dresden
-
-Dresden/Germany
-
-
+Claudia Beleites<br/>
+Bioanalytische Chemie,
+Technische Universität Dresden,
+Dresden/Germany, 
 and
 
-
-Dipartimento dei Materiali e delle Risorse Naturali 
-
-Università degli Studi di Trieste 
-
+Dipartimento dei Materiali e delle Risorse Naturali,
+Università degli Studi di Trieste,
 Trieste/Italy

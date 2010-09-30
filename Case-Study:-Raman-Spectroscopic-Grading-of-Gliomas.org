@@ -6,9 +6,21 @@ The provided range of statistics that can easily be calculated by ggplot2 is an 
 However, a second advantage of ggplot2 is that it is actually also easy to plot pre-calculated data. Besides allowing to handle large data more efficiently (by taking into account the particular data structure), this also means that the plotted statistics can easily be extended. This possibility should not be under-rated: e.g. producing 3-class 2d-histograms below in lattice requires hacking package hexbin's hexagon drawing function.
 
 I present here three different plots demonstrating:
-- tabulating and geom_hstep () [[http://hyperspec.r-forge.r-project.org/membership.png|width=250px]],
-- plotting of spectra [[http://hyperspec.r-forge.r-project.org/spc.png|width=250px]], and 
-- plotting of 2d histogram with colours according to different classes [[http://hyperspec.r-forge.r-project.org/hist2d.png|width=250px]].
+- tabulating and geom_hstep () 
+  
+  [[http://hyperspec.r-forge.r-project.org/membership.png|width=250px]],
+- plotting of spectra 
+
+  [[http://hyperspec.r-forge.r-project.org/spc.png|width=250px]], and 
+- plotting of 2d histogram with colours according to different classes 
+
+  [[http://hyperspec.r-forge.r-project.org/hist2d.png|width=250px]].
+
+The code is available in two .R files: [[http://hyperspec.r-forge.r-project.org/ggplotgliomas-functions.R|function definitions]] and [[http://hyperspec.r-forge.r-project.org/ggplotgliomas-plots.R|the source of the actual plots]]. The remainder of this page is a mix of explanations and the respective function definitions and commands, following my lines of thought for producing the plots. However, if you plan to use the examples in order to produce similar graphs yourself, the two source files are probably easier to start with: source the -functions file, and then you'll hopefully only need to change the code in -plots.
+
+The Case Study is very much focused on the why and how of producing the plots, and contains just few hints about the application behind.  A paper dealing with the analysis of these data was recently submitted, and I'll put a link in here once it is available. You may also ask me by email for the manuscript of the paper.
+
+The data itself cannot yet be made publicly available. 
 
 ** Background of the Work
 
@@ -332,10 +344,11 @@ peel <- function (x, y, probs = NA){
 desc <- desc [astro$label.factor != "soft", ]
 median <- data.frame ()
 for (class in seq_along (colnames (labels))){
-  contours <- peel (desc, probs = c (0, .5), threshold=.5)
-  tmp <- apply (desc [contours [[1]],], 2, median)
-  median <- rbind (median, data.frame (x = tmp [1], y = tmp [2], class = class))
+  contours <- peel (desc, probs = c (0, .5), threshold=.5) # get the innermost hull and the polygon containing 50% of the spectra
+  tmp <- apply (desc [contours [[1]],], 2, median) # reduce the innermost hull to the "median" 
+  median <- rbind (median, data.frame (x = tmp [1], y = tmp [2], class = class)) # the "median" points are collected in one data.frame
 
+  # contours are added immediately to the plot as grouping takes very long.
   tmp <- data.frame (desc [contours [[2]],], class = class)
   colnames (tmp) <- c ("x", "y")
   p <- p + geom_polygon (data = tmp, aes (x = x, y = y), fill = NA, col = col [class])  
@@ -407,15 +420,13 @@ png ("hist2d.png", width = 750, height = 450) # ggsave would save only the legen
 plot.with.legend.right (p, l)
 dev.off ()
 ```
-[[http://hyperspec.r-forge.r-project.org/hist2d.png]][[http://hyperspec.r-forge.r-project.org/hist2dhard.png]]
+[[http://hyperspec.r-forge.r-project.org/hist2d.png]]
+The data set is quite dominated by the borderline samples - particularly normal and low grade tissues are frequently mixed. But also the 50% contours of the classes practically touch each other.
 
-The comparison with the same histogram, but the spectra with hard reference only shows impressively how much borderline samples the data set actually contains (right).
-However, even if only the spectra with hard reference are considered, the classes are quite overlapping. This is most pronunced between the low grade tumours (blue) and the normal tissue. 
- 
-A paper dealing actually with the classification of these data was recently submitted. I'll put a link in here once it is available. The data itself cannot yet be made publicly available.
+However, even if only the spectra with hard reference are considered, the classes are quite overlapping. This is most pronounced between the low grade tumours (blue) and the normal tissue, as a histogram with the same hexagon areas and colour scales as above reveals:
+[[http://hyperspec.r-forge.r-project.org/hist2dhard.png]]
 
-
-Claudia Beleites<br/>
+ *Claudia Beleites*, 
 Bioanalytische Chemie,
 Technische Universität Dresden,
 Dresden/Germany, 

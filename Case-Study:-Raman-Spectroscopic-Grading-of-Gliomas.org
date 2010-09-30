@@ -423,7 +423,7 @@ dev.off ()
 
 The data set is quite dominated by the borderline samples - particularly normal and low grade tissues are frequently mixed. But also the 50% contours of the classes practically touch each other.
 
-However, even if only the spectra with hard reference are considered, the classes are quite overlapping. This is most pronounced between the low grade tumours (blue) and the normal tissue, as a histogram with the same hexagon areas and colour scales as above reveals:
+However,  the classes are quite overlapping even if only the spectra with hard reference are considered (same hexagon areas and colour scales as above):
 
 [[http://hyperspec.r-forge.r-project.org/hist2dhard.png]]
 

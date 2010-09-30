@@ -1,4 +1,3 @@
-
 ** ggplot2 and this Case Study
 With more than 35000 spectra (= rows in wide format), the data set is too large to be handled conveniently inside the ggplot2 plotting functions. This case study therefore shows different examples of pre-calculating the actual data that is to be plotted, and then using ggplot2 to produce the plot. 
 
@@ -144,8 +143,7 @@ ggplot (data = memberships, aes(x = x, y = y, colour = class)) +
 dev.off ()
 ```
 [[http://hyperspec.r-forge.r-project.org/membership.png]]
-
-
+Almost half of all spectra do not belong exclusively to one of the three classes. The situation for the low grade tissues is most difficult: not only is this class biochemically "between" the normal and high grade tumours (and will thus probably suffer from confusion with both other classes), but only a small fraction (about 1/4) of the spectra with low grade tissue membership belong completely to this class.
 
 ** The Spectra
 Spectral intensities at a certain wavelength (or here, rather, Raman shift) are often not normally distributed. Instead of looking at the mean ± standard deviation, I plot the 16th, 50th (median), and 84th percentile. 
@@ -411,4 +409,13 @@ The comparison with the same histogram, but the spectra with hard reference only
 
 However, even if only the spectra with hard reference are considered, the classes are quite overlapping. This is most pronunced between the low grade tumours (blue) and the normal tissue. 
  
-A paper dealing actually with the classification of these data was recently submitted. I'll put a link in here once it is available. 
+A paper dealing actually with the classification of these data was recently submitted. I'll put a link in here once it is available. The data itself cannot yet be made publicly available.
+
+Claudia Beleites
+Bioanalytische Chemie 
+Technische Universität Dresden
+Dresden/Germany
+and
+Dipartimento dei Materiali e delle Risorse Naturali 
+Università degli Studi di Trieste 
+Trieste/Italy

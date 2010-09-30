@@ -8,15 +8,15 @@ However, a second advantage of ggplot2 is that it is actually also easy to plot 
 I present here three different plots demonstrating:
 - tabulating and geom_hstep () 
   
-  [[http://hyperspec.r-forge.r-project.org/membership.png|width=250px]],
+  [[http://hyperspec.r-forge.r-project.org/membership.png|height=100px]],
 - plotting of spectra 
 
-  [[http://hyperspec.r-forge.r-project.org/spc.png|width=250px]], and 
+  [[http://hyperspec.r-forge.r-project.org/spc.png|height=100px]], and 
 - plotting of 2d histogram with colours according to different classes 
 
-  [[http://hyperspec.r-forge.r-project.org/hist2d.png|width=250px]].
+  [[http://hyperspec.r-forge.r-project.org/hist2d.png|height=100px]].
 
-The code is available in two .R files: [[http://hyperspec.r-forge.r-project.org/ggplot-gliomas-functions.R|function definitions]] and [[http://hyperspec.r-forge.r-project.org/ggplot-gliomas-plots.R|the source of the actual plots]]. The remainder of this page is a mix of explanations and the respective function definitions and commands, following my lines of thought for producing the plots. However, if you plan to use the examples in order to produce similar graphs yourself, the two source files are probably easier to start with: source the -functions file, and then you'll hopefully only need to change the code in -plots.
+The code is available in two .R files: [[function definitions|http://hyperspec.r-forge.r-project.org/ggplot-gliomas-functions.R]] and [[the source of the actual plots|http://hyperspec.r-forge.r-project.org/ggplot-gliomas-plots.R]]. The remainder of this page is a mix of explanations and the respective function definitions and commands, following my lines of thought for producing the plots. However, if you plan to use the examples in order to produce similar graphs yourself, the two .R files are probably easier to start with: source the -functions file, and then you'll hopefully only need to change the code in -plots.
 
 The Case Study is very much focused on the why and how of producing the plots, and contains just few hints about the application behind.  A paper dealing with the analysis of these data was recently submitted, and I'll put a link in here once it is available. You may also ask me by email for the manuscript of the paper.
 
@@ -421,9 +421,11 @@ plot.with.legend.right (p, l)
 dev.off ()
 ```
 [[http://hyperspec.r-forge.r-project.org/hist2d.png]]
+
 The data set is quite dominated by the borderline samples - particularly normal and low grade tissues are frequently mixed. But also the 50% contours of the classes practically touch each other.
 
 However, even if only the spectra with hard reference are considered, the classes are quite overlapping. This is most pronounced between the low grade tumours (blue) and the normal tissue, as a histogram with the same hexagon areas and colour scales as above reveals:
+
 [[http://hyperspec.r-forge.r-project.org/hist2dhard.png]]
 
  *Claudia Beleites*, 

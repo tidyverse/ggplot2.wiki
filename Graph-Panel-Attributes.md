@@ -13,24 +13,29 @@ geom_point(aes(x = x, y = y))
 #plot base plot
 plot
 ```
+[[http://imgur.com/7y9Dr.png]]
 ## panel.background (rect)
 ```s
 #color doesn't work, need colour
 plot + opts(panel.background = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
 ```
+[[http://imgur.com/zHpoh.png]]
 ## panel.border (rect)
 ```s
 #color doesn't work, need colour
 plot + opts(panel.border = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
 ```
+[[http://imgur.com/WBx9r.png]]
 ## panel.grid.minor (line)
 ```s
 plot + opts(panel.grid.minor = theme_line(colour = 'red', size = 3, linetype = 'dashed'))
 ```
+[[http://imgur.com/5RX9H.png]]
 ## panel.grid.major (line)
 ```s
 plot + opts(panel.grid.major = theme_line(colour = 'red', size = 3, linetype = 'dashed'))
 ```
+[[http://imgur.com/w7EKT.png]]
 ## panel.margin (unit)
 ```s
 #for facets
@@ -41,6 +46,7 @@ plot + opts(panel.margin = unit(2, "cm"))
 #color doesn't work, need colour
 plot + opts(plot.background = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
 ```
+[[http://imgur.com/PJXWE.png]]
 ## plot.title (text)
 ```s
 #Give the plot a title first
@@ -48,8 +54,10 @@ plot + opts(title = 'Graph Title')
 # Play with title appearance
 plot + opts(title = 'Graph Title', plot.title  = theme_text(colour = 'red', angle = 45, size = 10,hjust = 0.5, vjust = 0.5, face = 'bold'))
 ```
+[[http://imgur.com/18NJW.png]]
 ## plot.margin (unit)
 ```s
 #creates white space around plot (Must define all 4 sides in vector)
 plot + opts(plot.margin = unit(c(5, 5, 5, 5), "cm"))
 ```
+[[http://imgur.com/yWCVv.png]]

@@ -201,3 +201,67 @@ p <- p + facet_grid (class ~ wlrange, scales = "free_x", space = "free",
 p
 ggsave ("spc.png")
 ```
+
+** Decriptive LDA
+As the last example graphic I want to show how to create a projection of the spectra into linear discriminant space. As this is a 3 class classification, the LD space has two dimensions. 36000 points are even with the "transparency trick" not going to give much insight. Therefore, I create a 2d histogram, coloured according to the classes (or class mixtures).
+
+```r
+library (MASS)
+lda <- lda (label.factor ~ spc, subset (astro$., label.factor != "soft"))
+desc <- predict (lda, astro [astro$label.factor != "soft"]$.)$x
+```
+
+The classes should be indicated by their usual colours. The underlying histogram is easily computed by =hexbin ()=. Package hexbin's function =hexTapply ()= allows to apply a function to each of the hexagons calculated by =hexbin ()=. I count the class memberships for each class separately and store the result in a matrix inside a data.frame together with the hexagons' x and y coordinates.
+```r
+hist2d <- function (labels, desc, xbins, rng = range (desc)){
+  h <- hexbin (desc, xbins = xbins, xbnds = rng, ybnds = rng,IDs = TRUE)
+  
+  counts <- hexTapply (h, 1 : nrow (labels),
+                       function (i, labels){
+                         colSums (labels [i,, drop = FALSE])
+                       },
+                       labels = labels)
+  counts <- t (matrix (unlist (counts), nrow = length (counts [[1]])))
+  colnames (counts) <- colnames (labels)
+
+  data.frame (hcell2xy (h),  counts = I(counts))
+}
+
+h <- hist2d (astro$label, desc, 80)
+```
+
+Next, the counts need to be translated into colours for filling the hexagons. As I do not yet know how I can do a multi-colour mix in a perceptive space, I stick to a brute rgb mix. I prefer mixing against white:
+```r
+colmix.rgb <- function (x, purecol, against = 1, min = 0, max = 1, sub = TRUE){
+  if (is.character (purecol))
+    purecol <- t (col2rgb (purecol)) / 255
+
+  if (sub)
+    x <- against - x %*% (against - purecol)
+  else
+    x <- x %*% purecol
+  
+  x [x < min] <- min
+  x [x > max] <- max
+
+  cols <- rep (NA, nrow (x))
+  cols [! is.na (x [,1])] <-   rgb (x [!is.na (x [, 1]),])
+
+  cols
+}
+``` 
+The colour mixing function expects the input matrix to have values between 0 and 1, thus I divide each column of the counts by its maximum. As the classes are quite different in sample size, I find this much better. The legend will give the translation to the counts.
+```r
+h$colour <- I (sweep (h$counts, 2, apply (h$count, 2, max), `/`))
+h$colour <- colmix.rgb (h$colour, purecol = cols [1:3])
+```
+Now the data is ready for plotting. The only thing to remeber is that =geom_stat ()= by default does binning, which must be overwritten by =StatIdentity= here as the binning is done already. Besides, for some reason [[there must be a grouping variable or the size of the hexagons will be completely wrong|http://groups.google.com/group/ggplot2/browse_thread/thread/e777a98125223dcd/aedb9ceea5cff0fc?q=ggplot2+group+geom_hex#aedb9ceea5cff0fc]]
+```r
+p <- ggplot (data = h, aes (x = x, y = y, fill = colour, colour = colour, group = 1)) + geom_hex (stat = StatIdentity) +
+   coord_equal () + scale_fill_identity() + scale_colour_identity()
+ p <- p + theme_cbbw ()
+ p <- p + opts (panel.grid.major = theme_line(colour = NA), 
+                panel.grid.minor = theme_line(colour = NA),
+                plot.margin = unit(c(0.5, 0, 0 ,0), "lines")
+                )
+ p

@@ -1,11 +1,5 @@
-[[http://hyperspec.r-forge.r-project.org/icc-gr-rot.jpg|float|align=left]]
-[[Interstitial Cells of Cajal (ICC)|http://en.wikipedia.org/wiki/Interstitial_cells_of_Cajal]] are
-located e.g. between the layers of smooth muscle in the human intestinal tube. They act as
-intermediate between nerves and muscle cells and are pacemakers for peristalsis. These cells can be
-stained [[immunohistochemically|http://en.wikipedia.org/wiki/Immunohistochemistry]] using the
-Alkaline-Phosphatase-Anti-Alkaline-Phosphatase (APAAP) technique.  Usually the sections are stained
-immediately after defrosting, as the quality of the staining degrades rapidly when the sections are
-stored at room temperature.
+[[http://hyperspec.r-forge.r-project.org/icc-gr-rot.jpg|float|align=left]][[Interstitial Cells of Cajal (ICC)|http://en.wikipedia.org/wiki/Interstitial_cells_of_Cajal]] are located e.g. between the layers of smooth muscle in the human intestinal tube. They act as intermediate between nerves and muscle cells and are pacemakers for peristalsis. These cells can be stained [[immunohistochemically|http://en.wikipedia.org/wiki/Immunohistochemistry]] using the Alkaline-Phosphatase-Anti-Alkaline-Phosphatase (APAAP) technique.  Usually the sections are stained
+immediately after defrosting, as the quality of the staining degrades rapidly when the sections are stored at room temperature.
 
 [[Vibrational (micro-)spectroscopies|http://en.wikipedia.org/wiki/Vibrational_spectroscopy]] are non-destructive techniques that yield spatially resolved information (at the μm level) of the biochemistry of the sections (see e.g. [[chemical imaging|http://en.wikipedia.org/wiki/Chemical_imaging]]. As the vibrational spectra are sensitive to the chemical composition of a sample, they are (to a certain degree) altered by fixation. While certain fixatives such as [[formalin|http://en.wikipedia.org/wiki/Formalin#Tissue_fixative_and_embalming_agent]] hardly change the specta, the staining needs acetone fixation. Unfortunately, acetone fixation alters the spectra much more as it dissolves lipids.
 

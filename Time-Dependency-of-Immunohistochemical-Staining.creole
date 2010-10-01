@@ -133,9 +133,7 @@ day less. Other influencing factors such as temperature and humidity are probabl
 anyways (the experiments were partially paired by running some experiments with or without immediate
 fixation parallel).
 
-Friederike Schlemmer, 
-Pediatric Surgery, University Hospital Leipzig, Germany,
-Pediatric Surgery, IRCCS Burlo Garofolo, Trieste, Italy, and
+Friederike Schlemmer,\\ 
+Pediatric Surgery, University Hospital Leipzig, Germany,\\
+Pediatric Surgery, IRCCS Burlo Garofolo, Trieste, Italy, and\\
 University of Trieste, Italy
-
- 

@@ -151,13 +151,12 @@ Tabulating reduced the number of points per line about 2 - 3 orders of magnitude
 
 Now, here's the plot:
 ```r
-png ("membership.png", width = 400, height = 250)
+
 ggplot (data = memberships, aes(x = x, y = y, colour = class)) +
   geom_step () +
   scale_colour_manual ("class", value = cols) +
   scale_x_continuous (name = "Fraction of Spectra", expand = c (0, 0), limits = c (0, 1.005)) +
   scale_y_continuous (name = "Class Membership", expand = c (0, 0), limits = c (0, 1.005)) 
-dev.off ()
 ```
 [[http://hyperspec.r-forge.r-project.org/membership.png]]
 
@@ -215,9 +214,7 @@ p <- p + facet_grid (class ~ wlrange, scales = "free_x", space = "free",
   scale_x_continuous (name = labels (spc, ".wavelength"), breaks = seq (800, 3000, 200), expand = c (0, 50))  +
   opts (legend.position = "none")
 
-png ("spc.png", width = 750, height = 300)
 p
-dev.off ()
 ```
 [[http://hyperspec.r-forge.r-project.org/spc.png]]
 
@@ -373,9 +370,7 @@ plot.with.legend.right <- function (graph, legend, legend.width = 8, legend.unit
   popViewport ()
 }
 
-png ("hist2d.png", width = 750, height = 450) # ggsave would save only the legend
-plot.with.legend.right (p, l)
-dev.off ()
+plot.with.legend.right (p, l)  # save this one with png () or pdf (): ggsave () would save only the legend
 ```
 [[http://hyperspec.r-forge.r-project.org/hist2d.png]]
 

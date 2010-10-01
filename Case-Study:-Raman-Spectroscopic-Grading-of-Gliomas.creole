@@ -51,8 +51,7 @@ Spectra, that belong completely and exactly to one of the classes are called **h
 
 == Overview of the Data Set:
 |= Class              |= Patients |= Spectra |= Patients |= Spectra |
-|= Membership                   | =   crisp |=  crisp | =    soft | =   soft |
-|--------------------+----------+---------+----------+---------|
+|= Membership                   |=   crisp |=  crisp |=    soft |=   soft |
 | Normal             |       15 |    7290 |       34 |   15401 |
 |   thereof Controls |        9 |    4902 |        9 |    4902 |
 | Low grade tumour   |       16 |    4168 |       45 |   18670 |

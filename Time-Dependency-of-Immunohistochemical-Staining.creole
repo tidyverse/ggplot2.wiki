@@ -1,5 +1,4 @@
-== Background
-
+[[http://hyperspec.r-forge.r-project.org/icc-gr-rot.jpg|float|align=left]]
 [[Interstitial Cells of Cajal (ICC)|http://en.wikipedia.org/wiki/Interstitial_cells_of_Cajal]] are
 located e.g. between the layers of smooth muscle in the human intestinal tube. They act as
 intermediate between nerves and muscle cells and are pacemakers for peristalsis. These cells can be

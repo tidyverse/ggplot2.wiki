@@ -5,22 +5,16 @@ immediately after defrosting, as the quality of the staining degrades rapidly wh
 
 = Time Dependence of the Staining Quality
 
-Ultimately, we use Raman microspectroscopy followed by
-immunohistochemical staining for the study of the ICCs biochemistry.  Here, we present a pre-study
-aiming at two questions:
+Ultimately, we use Raman microspectroscopy followed by immunohistochemical staining for the study of the ICCs biochemistry.  Here, we present a pre-study aiming at two questions:
 
 * How long can non-destructive measurements last before staining without compromising the staining?
-* Is this influenced by fixing the tissue either immediately after thawing and before spectroscopy
-  (red, "**thawing**") or just before staining (blue, "**staining**") which is spectroscopically preferrable?
+* Is this influenced by fixing the tissue either immediately after thawing and before spectroscopy   (red, "**thawing**") or just before staining (blue, "**staining**") which is spectroscopically preferrable?
 
 == Data Set 
-A total of 108 sections were stained and their quality graded with marks 1 (exceptionally good) to 5
-(bad). 1 and 2 are good for publication. One may learn something from grade 3 samples but the
-staining is already weak. In grade 4 samples some parts were not stained any longer, and grade five
+A total of 108 sections were stained and their quality graded with marks 1 (exceptionally good) to 5 (bad). 1 and 2 are good for publication. One may learn something from grade 3 samples but the staining is already weak. In grade 4 samples some parts were not stained any longer, and grade five
 means the staining did not work at all. 
 
-25 samples were stained immediately. They are fixed directly after thawing which is in this case just
-before staining. These samples were randomly assigned to the fixation groups. 
+25 samples were stained immediately. They are fixed directly after thawing which is in this case just before staining. These samples were randomly assigned to the fixation groups. 
 
 ```rconsole
 > summary (data)
@@ -69,9 +63,7 @@ dev.off ()
 
 == Modeling the Quality dependent of Time at Room Temperature and Fixation Protocol 
 
-As we are only interested in staining that reach quality 1 or 2, we can dichotomize as indicated by
-the gray dashed line. We model the probability to obtain a good staining by logistic regression,
-e.g. by {{{glm}}} with {{{family = binomial}}} and the default {{{link = "logit"}}}. The observed data is
+As we are only interested in staining that reach quality 1 or 2, we can dichotomize as indicated by the gray dashed line. We model the probability to obtain a good staining by logistic regression, e.g. by {{{glm}}} with {{{family = binomial}}} and the default {{{link = "logit"}}}. The observed data is
 included in the graph at 1 for successful and 0 for bad staining:
 
 ```r
@@ -114,18 +106,9 @@ AIC: 73.95
 Number of Fisher Scoring iterations: 6
 ```
 
-As the data is originally ordinal, an ordinal logistic regression may be more appropriate. But more
-than three quarters of the stainings were observed to have quality two or three while the other
-quality and Fixation levels are populated with less then 10 samples. Thus, our results cannot be too
-much influenced by the dichotomization. Moreover, the sparse observations for the other quality
-levels must lead to high uncertainty in estimating the additional parameters.
-A more practical alternative may be a dichotomous model that evaluates only categories two and three. 
+As the data is originally ordinal, an ordinal logistic regression may be more appropriate. But more than three quarters of the stainings were observed to have quality two or three while the other quality and Fixation levels are populated with less then 10 samples. Thus, our results cannot be too much influenced by the dichotomization. Moreover, the sparse observations for the other quality levels must lead to high uncertainty in estimating the additional parameters. A more practical alternative may be a dichotomous model that evaluates only categories two and three. 
 
-From a laboratory-practical point of view, however, a decision can be taken: The samples should not
-be at room temperature for more than 2 days. If the samples are to be measured unfixed, better half a
-day less. Other influencing factors such as temperature and humidity are probably of more importance
-anyways (the experiments were partially paired by running some experiments with or without immediate
-fixation parallel).
+From a laboratory-practical point of view, however, a decision can be taken: The samples should not be at room temperature for more than 2 days. If the samples are to be measured unfixed, better half a day less. Other influencing factors such as temperature and humidity are probably of more importance anyways (the experiments were partially paired by running some experiments with or without immediate fixation parallel).
 
 Friederike Schlemmer,\\ 
 Pediatric Surgery, University Hospital Leipzig, Germany,\\

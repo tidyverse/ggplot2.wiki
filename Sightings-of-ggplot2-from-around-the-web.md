@@ -1,4 +1,4 @@
-
+* 2010-10: [Trends in Operas performed by the Met](http://messymatters.com/2010/10/01/metopera/)
 * 2010-09: [Birth weight & maternal weight gain during pregnancy](http://www.matthewmaenner.com/blog/?p=94)
 
 * [Posts at Learning R](http://en.wordpress.com/tag/ggplot2/)

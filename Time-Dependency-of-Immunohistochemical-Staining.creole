@@ -1,4 +1,4 @@
-= Background =
+== Background
 
 [[Interstitial Cells of Cajal (ICC)|http://en.wikipedia.org/wiki/Interstitial_cells_of_Cajal]] are
 located e.g. between the layers of smooth muscle in the human intestinal tube. They act as

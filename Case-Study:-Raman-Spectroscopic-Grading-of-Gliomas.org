@@ -380,8 +380,8 @@ However,  the classes are quite overlapping even if only the spectra with hard r
 
 [[http://hyperspec.r-forge.r-project.org/hist2dhard.png]]
 
- *Claudia Beleites*, \\
-Bioanalytische Chemie,\\
+ *Claudia Beleites*, \n
+Bioanalytische Chemie,\\n
 Technische Universität Dresden,\\
 Dresden/Germany, \\
 and

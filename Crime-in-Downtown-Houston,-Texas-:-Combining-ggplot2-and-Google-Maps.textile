@@ -64,8 +64,8 @@ h4. Acknowledgements
 
 I would like to thank Markus Loecher of Sense Networks and Hadley Wickham of Rice University each for a series of emails over a year ago which helped me to understand how the RgoogleMaps package works and the independent training of scales used to make the weather maps possible (respectively).  While the scale trick (i.e., rigging two different fill scales a priori and then forcing them onto the plot) completely violates the grammar, it is nevertheless very useful and far superior to the geom_point based alternative I had been using.
 
-# david kahle
 
+```r
 library(ggplot2)
 library(ReadImages)
 library(RgoogleMaps)
@@ -387,7 +387,7 @@ print(little_plot, vp = vplayout(4, 4))
 grid.newpage()
 pushViewport(viewport(layout = grid.layout(1000,1000))) 
 print(big_plot, vp = vplayout(1:1000, 1:1000))
-print(little_plot, vp = vplayout(697:897, 740:940))
+print(little_plot, vp = vplayout(697:897, 740:940))```
 
 
 

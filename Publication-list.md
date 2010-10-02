@@ -28,6 +28,8 @@ O. Chiba-Falek, M. Nichols, S. Suchindran, J. R. Guyton, G. S. Ginsburg, E.
 
 S. Escobar, and J.P. Kelley. Neighbor-stranger song discrimination in male song wrens (Cyphorhinus phaeocephalus). 25th International Ornithological Congress, 2010; Campos do Jordão, Brasil. Poster presentation.
 
+L. Gatto and K.S. Lilley. Towards reproducible MSMS data preprocessing, quality control and quantification. BSPR/EBI Proteomics Meeting, 13-15 July 2010; Hinxton, United Kingdom. Poster presentation.
+
 J.-O. Irisson, C. Guigand, and C. B. Paris. Detection and quantification of marine larvae orientation in the pelagic environment. Limnology and Oceanography: Methods, In press.
 
 K. Middleton, M. Conners, and S. Swartz. Variation in rachis cross-sectional geometry within and among feather in the barn owl (tyto alba). In Integrative and Comparative Biology 49 (supplement 1): e273, 2009. Poster presentation.

@@ -1,4 +1,3 @@
-[[home]]
 **Introduction**
 
 The current work details some new methods for the visualization of spatial data in R using ggplot2 and applies the new methods to the analysis of violent crimes in downtown Houston, Texas.  In particular, this article combines the power of ggplot2 and Google Maps to provide a nice exploratory analysis of hotspots of criminal activity in and around downtown Houston.
@@ -59,3 +58,5 @@ One last point might be helpful.  In making these kinds of plots, one might temp
 **Acknowledgements**
 
 I would like to thank Markus Loecher of Sense Networks and Hadley Wickham of Rice University each for a series of emails over a year ago which helped me to understand how the RgoogleMaps package works and the independent training of scales used to make the weather maps possible (respectively).  While the scale trick (i.e., rigging two different fill scales a priori and then forcing them onto the plot) completely violates the grammar, it is nevertheless very useful and far superior to the geom_point based alternative I had been using.
+
+[[home]]

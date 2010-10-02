@@ -130,6 +130,6 @@ Force-order the plot to insure obscured polygons are moved above their obscurers
 ##References
 ESRI Shapefile Technical Description [[http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf]]
 
-Detailed discussion of package sp classes (and many other spatial topics) can be found in Bivand, R.S., Pebesma, E.J. & Gómez-Rubio, V., 2008. Applied Spatial Data Analysis with R 1st ed., Springer.
+Detailed discussion of package sp classes (and many other spatial topics) can be found in the excellent Bivand, R.S., Pebesma, E.J. & Gómez-Rubio, V., 2008. Applied Spatial Data Analysis with R 1st ed., Springer.
 
 See [[http://cran.r-project.org/web/views/Spatial.html]] for a complete list of spatial packages in context.

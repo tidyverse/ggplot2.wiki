@@ -1,23 +1,26 @@
-<h1>Plotting polygon shapefiles</h1> 
+#Plotting polygon shapefiles
 
-<h2>Goal</h2> 
+##Goal
 
-<p>Use ggplot2 to plot polygons contained in a shapefile.</p> <h2>Packages</h2>  
+Use ggplot2 to plot polygons contained in a shapefile.
 
-<pre>
+##Packages
+
+```
 require("rgdal") # requires sp, will use proj.4 if installed
 require("maptools")
 require("ggplot2")
 gpclibPermit() # required for fortify method
-</pre> 
+```
 
-<h2>Data</h2>
+##Data
 The shapefile can be extracted from
 [[http://www.epa.gov/nheerl/arm/documents/design_doc/ecoregion_design.zip]]
-<h2>Introduction</h2> 
 
-<p>A shapefile is a group of files containing feature geometry and feature attribute data, as specified by Environmental Systems Research Institute, Inc. (ESRI).  In this example, we are interested in a shapefile that contains the geometry type polygons.  The example shapefile is eco_l3_ut, which contains the ecoregions of Utah.  The group files comprises
-</p> 
+##Introduction
+
+A shapefile is a group of files containing feature geometry and feature attribute data, as specified by Environmental Systems Research Institute, Inc. (ESRI).  In this example, we are interested in a shapefile that contains the geometry type polygons.  The example shapefile is eco_l3_ut, which contains the ecoregions of Utah.  The group files comprises
+
 <ul>
      <li>eco_l3_ut.shp</li>
      <li>eco_l3_ut.dbf</li>
@@ -29,12 +32,11 @@ The shapefile can be extracted from
      <li>eco_l3_ut.sbx</li> 
 </ul> 
 
-<p>The .shp is the main file and contains feature geometry.  The .dbf file contains the attributes of the feature.  The elements of the two files are linked by their offsets in the file: the first geometric feature (offset 0 in the shp) has its attributes in the first attribute tuple (offset 0 in the dbf file).  There is a one-to-one relationship between geometry tuples and attribute tuples.  This structure will be key when preparing shapefile contents for ggplot2.
-</p> 
+The .shp is the main file and contains feature geometry.  The .dbf file contains the attributes of the feature.  The elements of the two files are linked by their offsets in the file: the first geometric feature (offset 0 in the shp) has its attributes in the first attribute tuple (offset 0 in the dbf file).  There is a one-to-one relationship between geometry tuples and attribute tuples.  This structure will be key when preparing shapefile contents for ggplot2.
 
-<p>The .prj file is the projection of the geometry components.  Using the projection file is often critical when dealing with multiple shapefiles having different projections.  rgdal will use this file to set projection information when creating a spatial object from a shapefile (assuming the .prj file exists or the CRS string is given).  The information can be used to re-project spatial objects as needed.  See the rgdal and sp documentation for details.</p> 
+The .prj file is the projection of the geometry components.  Using the projection file is often critical when dealing with multiple shapefiles having different projections.  rgdal will use this file to set projection information when creating a spatial object from a shapefile (assuming the .prj file exists or the CRS string is given).  The information can be used to re-project spatial objects as needed.  See the rgdal and sp documentation for details.
 
-<h2>Preparation</h2> 
+##Preparation
 
 <p>The shapefile contents are loaded as a spatial object and transformed for presentation by ggplot2.</p> 
 <pre>
@@ -77,7 +79,7 @@ utah.points = fortify.SpatialPolygonsDataFrame(utah, region="id")
 utah.df = join(utah.points, utah@data, by="id")
 </pre>
 <p>joins the points to their corresponding attributes and finalizes the data preparation.</p>
-<h2>Plotting</h2>
+##Plotting
 <pre>
 ggplot(utah.df) + 
   aes(long,lat,group=group,fill=LEVEL3_NAM) + 
@@ -87,7 +89,8 @@ ggplot(utah.df) +
   scale_fill_brewer("Utah Ecoregion")
 </pre>
 <img src="http://imgur.com/OhUpw.png" alt="" title="Utah Ecoregions" />
-<h2>Problems</h2>
+
+##Problems
 <pre>
 utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
 names(utah.points)[which(names(utah.points)=="id")] = "LEVEL3"
@@ -100,9 +103,10 @@ ggplot(utah.df) +
   scale_fill_brewer("Utah Ecoregion")
 </pre>
 <img src="http://imgur.com/kf3o4.png" alt="" title="Obscured polygon" />
-<p>In this plot, one of the polygons in the ecoregion Wasatch and Uinta Mountains is obscured by a the polygon of ecoregion Colorado Plateaus because the hole is not used to remove fill from the Colorado Plateaus polygon.  In the original SpatialFramesDataFrame, we got lucky in that Wasatch and Uinta Mountains were defined as three separate polygon instances in utah@polygons rather than as a single instance of multiple polygons.  We also were lucky that the Wasatch and Uinta Mountains polygon inside Colorado Plateaus appears after the Colorado Plateaus polygon.  Using id as the region identifier maintained this order, and the plot was properly rendered.  If the shapefile had been produced in another way, we might not have been so lucky and have ended up with the Wasatch and Uinta Mountains polygon obscured.  The bottom line is plots need to be checked for correctness and some work-around might be needed.
+<p>In this plot, one of the polygons in the ecoregion Wasatch and Uinta Mountains is obscured by a the polygon of ecoregion Colorado Plateaus because the hole is not used to remove fill from the Colorado Plateaus polygon.  In the original SpatialFramesDataFrame, we got lucky in that Wasatch and Uinta Mountains were defined as three separate polygon instances in utah@polygons rather than as a single instance of multiple polygons.  We also were lucky that the Wasatch and Uinta Mountains polygon inside Colorado Plateaus appears after the Colorado Plateaus polygon.  Using id as the region identifier maintained this order, and the plot was properly rendered.  If the shapefile had been produced in another way, we might not have been so lucky and have ended up with the Wasatch and Uinta Mountains polygon obscured.  Bottom line: plots need to be checked for correctness.
 </p>
-<h2>Workaround: forced layering of geom_plot</h2>
+
+##Workaround: forced layering of geom_plot
 Force-order the plot to insure obscured polygons are moved above their obscurers.
 <pre>
 utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
@@ -117,3 +121,8 @@ ggplot(utah.df) +
   scale_fill_brewer("Utah Ecoregion")
 </pre>
 <img src="http://imgur.com/M6iIR.png" alt="" title="Force-order correction" />
+
+##References
+<p>ESRI Shapefile Technical Description [[http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf]]</p>
+<p>Detailed discussion of package sp classes (and many other spatial topics) can be found in Bivand, R.S., Pebesma, E.J. & Gómez-Rubio, V., 2008. Applied Spatial Data Analysis with R 1st ed., Springer.</p>
+<p>See [[http://cran.r-project.org/web/views/Spatial.html]] for a complete list of spatial packages in context.</p>

@@ -53,7 +53,7 @@ The map is by no means perfect.  For instance, regions of high activity are obsc
 
 h2. Conclusions
 
-In this case study we have used the power of ggplot2 combined with the detailed spatial information of Google Maps to provide a useful analysis of violent crime hotspots in downtown Houston, Texas.    Using Google Maps in R with ggplot2 is beneficial in myriad ways.  First and foremost, it allows analysts to visualize their data on a familiar geographic scale which is kept consistent by the ggplot2 framework.  It is far easier to interpret spatial information when referenced by common landmarks than by political boundaries such as county lines or census tracts (which is oftentimes how we would view this data in R otherwise).  Second, it allows us to better understand and check spatial data from different sources.  Although not a topic in this case study, it is an easy exercise to extract data from shape files for use with the above framework, an example of which is below (code not provided).  Third, it allows the analyst to make graphics which are must more readily interpretable by third parties.    Finally, it just looks good.
+In this case study we have used the power of ggplot2 combined with the detailed spatial information of Google Maps to provide a useful analysis of violent crime hotspots in downtown Houston, Texas.    Using Google Maps in R with ggplot2 is beneficial in myriad ways.  First and foremost, it allows analysts to visualize their data on a familiar geographic scale which is kept consistent by the ggplot2 framework.  It is far easier to interpret spatial information when referenced by common landmarks than by political boundaries such as county lines or census tracts (which is oftentimes how we would view this data in R otherwise).  Second, it allows us to better understand and check spatial data from different sources.  Although not a topic in this case study, it is an easy exercise to extract data from shape files for use with the above framework, an example of which is below (code not provided).  Third, it allows the analyst to make graphics which are much more readily interpretable by third parties.    And finally, it just looks good.
 
 [[http://imgur.com/de4Bx.png]]
 
@@ -64,6 +64,8 @@ h4. Acknowledgements
 
 I would like to thank Markus Loecher of Sense Networks and Hadley Wickham of Rice University each for a series of emails over a year ago which helped me to understand how the RgoogleMaps package works and the independent training of scales used to make the weather maps possible (respectively).  While the scale trick (i.e., rigging two different fill scales a priori and then forcing them onto the plot) completely violates the grammar, it is nevertheless very useful and far superior to the geom_point based alternative I had been using.
 
+
+h2. Code
 
 ```r
 library(ggplot2)
@@ -387,7 +389,8 @@ print(little_plot, vp = vplayout(4, 4))
 grid.newpage()
 pushViewport(viewport(layout = grid.layout(1000,1000))) 
 print(big_plot, vp = vplayout(1:1000, 1:1000))
-print(little_plot, vp = vplayout(697:897, 740:940))```
+print(little_plot, vp = vplayout(697:897, 740:940))
+```
 
 
 

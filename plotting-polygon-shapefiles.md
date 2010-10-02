@@ -6,12 +6,12 @@ Use ggplot2 to plot polygons contained in a shapefile.
 
 ##Packages
 
-```S
+```s
   require("rgdal") # requires sp, will use proj.4 if installed
   require("maptools")
   require("ggplot2")
   gpclibPermit() # required for fortify method
-  ```
+```
 
 ##Data
 The shapefile can be extracted from
@@ -39,12 +39,12 @@ The .prj file is the projection of the geometry components.  Using the projecti
 ##Preparation
 
 The shapefile contents are loaded as a spatial object and transformed for presentation by ggplot2.
-```S
+```s
   utah = readOGR(dsn=".", layer="eco_l3_ut")
   utah@data$id = rownames(utah@data)
   utah.points = fortify.SpatialPolygonsDataFrame(utah, region="id")
   utah.df = join(utah.points, utah@data, by="id")
-  ```
+```
 
 ###Notes
 
@@ -63,13 +63,13 @@ utah slots are
 
 The slots of primary interest are utah@data (the geometry attributes) and utah@polygons (the geometry features).  The attributes and features are related to each other by order, so the relationship is implicit.  Relationship attributes need to be explicit so that the geometry attributes can be joined with the geometry features.
 
-```S
-utah@data$id = rownames(utah@data)
+```s
+  utah@data$id = rownames(utah@data)
 ```
 explicitly identifies attribute rows by the .dbf offset.
 
-```S
-utah.points = fortify.SpatialPolygonsDataFrame(utah, region="id")
+```s
+  utah.points = fortify.SpatialPolygonsDataFrame(utah, region="id")
 ```
 melts the polygons into points, tags each point with the id value of the corresponding attribute row, and tags each point with values from the polygon from which the point was derived.
 
@@ -79,14 +79,14 @@ utah.points attributes include spatial coordinates (long and lat), group (coordi
 
 One of the remaining attributes is hole.  Each polygon in utah@polygons is defined by one or more polygons.  When defined by multiple polygons, the sub-polygons may be disjunct islands or holes.  A hole part should remove geometry from its utah@polgons instance.  When utah.points is created and individual polygons are melted, the hole state is retained, but this information is not used by ggplot2.  Depending on the rendering sequence of the polygons, holes may overlay and obscure other polygons, or, more likely and more problematic, polygons are rendered without their fill removed from the hole, which obscures what should be seen through the hole.
 
-```S
-utah.df = join(utah.points, utah@data, by="id")
+```s
+  utah.df = join(utah.points, utah@data, by="id")
 ```
 joins the points to their corresponding attributes and finalizes the data preparation.
 
 ##Plotting
-```S
-ggplot(utah.df) + 
+```s
+  ggplot(utah.df) + 
   aes(long,lat,group=group,fill=LEVEL3_NAM) + 
   geom_polygon() +
   geom_path(color="white") +
@@ -96,16 +96,16 @@ ggplot(utah.df) +
 <img src="http://imgur.com/OhUpw.png" alt="" title="Utah Ecoregions" />
 
 ##Problems
-```S
-utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
-names(utah.points)[which(names(utah.points)=="id")] = "LEVEL3"
-utah.df = join(utah.points, utah@data, by="LEVEL3")
-ggplot(utah.df) + 
-  aes(long,lat,group=group,fill=LEVEL3_NAM) + 
-  geom_polygon() +
-  geom_path(color="white") +
-  coord_equal() +
-  scale_fill_brewer("Utah Ecoregion")
+```s
+  utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
+  names(utah.points)[which(names(utah.points)=="id")] = "LEVEL3"
+  utah.df = join(utah.points, utah@data, by="LEVEL3")
+  ggplot(utah.df) + 
+    aes(long,lat,group=group,fill=LEVEL3_NAM) + 
+    geom_polygon() +
+    geom_path(color="white") +
+    coord_equal() +
+    scale_fill_brewer("Utah Ecoregion")
 ```
 <img src="http://imgur.com/kf3o4.png" alt="" title="Obscured polygon" />
 
@@ -113,17 +113,17 @@ In this plot, one of the polygons in the ecoregion Wasatch and Uinta Mountains i
 
 ##Workaround: forced layering of geom_plot
 Force-order the plot to insure obscured polygons are moved above their obscurers.
-```S
-utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
-names(utah.points)[which(names(utah.points)=="id")] = "LEVEL3"
-utah.df = join(utah.points, utah@data, by="LEVEL3")
-ggplot(utah.df) + 
-  aes(long,lat,group=group,fill=LEVEL3_NAM) + 
-  geom_polygon(data=subset(utah.df,LEVEL3!=19)) +
-  geom_polygon(data=subset(utah.df,LEVEL3==19)) +
-  geom_path(color="white") +
-  coord_equal() +
-  scale_fill_brewer("Utah Ecoregion")
+```s
+  utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
+  names(utah.points)[which(names(utah.points)=="id")] = "LEVEL3"
+  utah.df = join(utah.points, utah@data, by="LEVEL3")
+  ggplot(utah.df) + 
+    aes(long,lat,group=group,fill=LEVEL3_NAM) + 
+    geom_polygon(data=subset(utah.df,LEVEL3!=19)) +
+    geom_polygon(data=subset(utah.df,LEVEL3==19)) +
+    geom_path(color="white") +
+    coord_equal() +
+    scale_fill_brewer("Utah Ecoregion")
 ```
 <img src="http://imgur.com/M6iIR.png" alt="" title="Force-order correction" />
 

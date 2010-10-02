@@ -7,11 +7,11 @@ Use ggplot2 to plot polygons contained in a shapefile.
 ##Packages
 
 ```S
-require("rgdal") # requires sp, will use proj.4 if installed
-require("maptools")
-require("ggplot2")
-gpclibPermit() # required for fortify method
-```
+  require("rgdal") # requires sp, will use proj.4 if installed
+  require("maptools")
+  require("ggplot2")
+  gpclibPermit() # required for fortify method
+  ```
 
 ##Data
 The shapefile can be extracted from
@@ -40,11 +40,11 @@ The .prj file is the projection of the geometry components.  Using the projecti
 
 The shapefile contents are loaded as a spatial object and transformed for presentation by ggplot2.
 ```S
-utah = readOGR(dsn=".", layer="eco_l3_ut")
-utah@data$id = rownames(utah@data)
-utah.points = fortify.SpatialPolygonsDataFrame(utah, region="id")
-utah.df = join(utah.points, utah@data, by="id")
-```
+  utah = readOGR(dsn=".", layer="eco_l3_ut")
+  utah@data$id = rownames(utah@data)
+  utah.points = fortify.SpatialPolygonsDataFrame(utah, region="id")
+  utah.df = join(utah.points, utah@data, by="id")
+  ```
 
 ###Notes
 

@@ -22,6 +22,7 @@ h3. 2010
     * [[Leave-Cluster-Out Crossvalidation is necessary for Scoring Functions derived on Diverse Protein Datasets|http://github.com/hadley/ggplot2/wiki/Leave-Cluster-Out-Crossvalidation-is-necessary-for-Scoring-Functions-derived-on-Diverse-Protein-Datasets]], Christian Kramer, NIBR Basel
     * [[Raman Spectroscopic Grading of Gliomas|http://github.com/hadley/ggplot2/wiki/Case-Study:-Raman-Spectroscopic-Grading-of-Gliomas]], Claudia Beleites, TU Dresden & Uni. Trieste
    * [[Time Dependency of Immunohistochemical Staining|http://github.com/hadley/ggplot2/wiki/Time-Dependency-of-Immunohistochemical-Staining]], Friederike Schlemmer, Leipzig University (Germany), IRCCS Burlo Garofolo Trieste, and University of Trieste (Italy)
+   * [[Crime in Downtown Houston, Texas : Combining ggplot2 and Google Maps|http://github.com/hadley/ggplot2/wiki/Crime-in-Downtown-Houston,-Texas-:-Combining-ggplot2-and-Google-Maps]], David Kahle, Rice University
 
 h3. 2009
     * [[Mapping orientation of coral reef fish]], Jean-Olivier Irisson (JiHO)

@@ -1,6 +1,8 @@
-h1. David Kahle
+h1. Crime in Downtown Houston, Texas
 
-_Ph. D. Candidate, Department of Statistics, Rice University_
+h3. Combining ggplot2 and Google Maps
+
+_By David Kahle, Ph. D. Candidate, Department of Statistics, Rice University_
 
 
 h2. Introduction

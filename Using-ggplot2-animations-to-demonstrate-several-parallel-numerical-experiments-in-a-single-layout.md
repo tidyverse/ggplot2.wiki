@@ -12,7 +12,8 @@ The Brownian Motion might not be a really insightful example, but it does show t
 
 The complete code to reproduce the animation is below:
 
-<pre>library(animation)
+```r
+library(animation)
 library(ggplot2)
 
 ## Brownian Motion: the 'parallel' version
@@ -48,7 +49,7 @@ saveMovie({
               theme_bw() + opts(legend.position = "none"))
     }
 }, interval = 0.2, moviename = "ggplot2-brownian-motion.gif", width = 600, height = 600)
-</pre>
+```
 
 Two critical steps are:
 
@@ -69,7 +70,8 @@ The maximum number of iterations was set to be 30. We can easily see from the pr
 
 In one graph we have seen the parallel progresses for each group of iterations. The complete code is as below:
 
-<pre>## record the solutions in each iteration for each group
+```r
+## record the solutions in each iteration for each group
 generate_newton_data = function(FUN = function(x) x^2 - 4, init = runif(4, 
     0, 10)) {
     grp = i = 1
@@ -117,7 +119,8 @@ saveMovie({
                          theme_bw() + opts(legend.position = "none"))
         })
     }   
-}, interval = 5, moviename = "ggplot2-newton-method.gif", width = 600, height = 600) </pre>
+}, interval = 5, moviename = "ggplot2-newton-method.gif", width = 600, height = 600) 
+```
 
 # Implementation
 

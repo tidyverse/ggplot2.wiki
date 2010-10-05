@@ -56,6 +56,10 @@ Two critical steps are:
 1. Generate the data in the right format;
 2. Plot the points by grouping and faceting;
 
+The computation is nothing but:
+
+\[ x_{k+1} = x_k + \text{rnorm}(1); y_{k+1} = y_k + \text{rnorm}(1) \]
+
 # Newton's Method
 
 When we want to solve for the root of an equation \( f(x) = 0 \), we may choose an initial guess and iterate until certain stopping conditions are met:

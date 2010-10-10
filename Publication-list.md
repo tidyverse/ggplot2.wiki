@@ -21,6 +21,7 @@ C. Charrier, L. T. Maloney, H. Cherifi, and K. Knoblauch. Maximum likelihood
 
 B. Auguié. *[[Optical properties of gold nanostructures|http://www.lulu.com/product/file-download/optical-properties-of-gold-nanostructures/5228871?productTrackingContext=search_results/search_shelf/center/2]]*. PhD thesis. School of Physics, University of Exeter, UK (2009).
 
+B. Auguié, X.M. Bendaña, W.L. Barnes, F.J. García de Abajo. *[[Diffractive arrays of gold nanoparticles near an interface: critical role of the substrate|http://arxiv.org/abs/1007.4428]]*. Physical Review B (accepted, 2010).
 
 ## Biology
 

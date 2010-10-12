@@ -1,3 +1,4 @@
+* 2010-10: [Coefficient plot in ggplot2](http://www.jaredlander.com/2010/10/coefficient-plot/)
 * 2010-10: [Trends in Operas performed by the Met](http://messymatters.com/2010/10/01/metopera/)
 * 2010-09: [UCLA Statistics: Analyzing Thesis/Dissertation Lengths
 ](http://www.bytemining.com/2010/09/ucla-statistics-analyzing-thesisdissertation-lengths/)

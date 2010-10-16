@@ -1,7 +1,9 @@
 h1. ggplot2: Elegant graphics for data analysis
 
-<center>*2010 [[Case study competition]]* Winners announced (see below).</center>
-<center>Generous thanks to our judges and participants!</center>
+<center>*2010 [[Case study competition]]* Winners announced (see below)! </center> 
+<center> Special thanks to all participants and our judges: David Smith of Revolution Analytics,</center> 
+<center>Heike Hofmann of Iowa State University, and Hadley Wickham of Rice University</center>
+
 
 Welcome to the ggplot2 wiki.
 * [[Why use ggplot2]]? 

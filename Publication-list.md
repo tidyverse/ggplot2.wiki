@@ -51,6 +51,10 @@ J. J. Horton. [The condition of the turking class: Are online employers fair an
 E. Gellenbeck and A. Stefik. Evaluating prosodic cues as a means to disambiguate algebraic expressions: An empirical study. In ASSETS 2009, 2009.
 
 
+## Public Health & Epidemiology
+Maenner MJ & Durkin MS. (2010) <a href="http://pediatrics.aappublications.org/cgi/content/abstract/peds.2010-1023v1">Trends in the Prevalence of Autism on the Basis of Special Education Data.</a> Pediatrics. 126:e1018-e1025 
+
+
 <!-- commented until needed 
 ## Journalism
 ## Chemistry

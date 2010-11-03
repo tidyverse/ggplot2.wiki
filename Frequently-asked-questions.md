@@ -23,5 +23,6 @@
 *Not currently. See r-help [[http://www.mail-archive.com/r-help@r-project.org/msg105950.html]] for a hack that might work in some cases.*
 
 * How do I set the x or y limits on a plot?
-*You can either i) use scale_y_continuous(limits = c(lower, upper)) or scale_x_continuous(limits = c(lower, upper)) (or their discrete equivalents) if you want the actual data changed or ii) coord_cartesian(xlim = c(lower, upper), ylim = c(lower, upper)) if you just want to "zoom" in or out on a plot.*
+**Use scale_y_continuous(limits = c(lower, upper)) or scale_x_continuous(limits = c(lower, upper)) (or their discrete equivalents) if you want the actual data changed or**
+**coord_cartesian(xlim = c(lower, upper), ylim = c(lower, upper)) if you just want to "zoom" in or out on a plot.**
 

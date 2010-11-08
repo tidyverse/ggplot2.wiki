@@ -50,6 +50,7 @@ J. J. Horton. [The condition of the turking class: Are online employers fair an
 
 E. Gellenbeck and A. Stefik. Evaluating prosodic cues as a means to disambiguate algebraic expressions: An empirical study. In ASSETS 2009, 2009.
 
+J. McCreight. *[[Snow Depth Estimation, Structure, Prediction, and Hydrologic Modeling at the Kilometer Scale in the Colorado Rocky Mountains|http://cires.colorado.edu/~mccreigh/mccreight_thesis.pdf]]*. Ph.D. Thesis. Department of Civil, Environmental, and Architectural Engineering, University of Colorado, USA (2010). 
 
 ## Public Health & Epidemiology
 Maenner MJ & Durkin MS. (2010) <a href="http://pediatrics.aappublications.org/cgi/content/abstract/peds.2010-1023v1">Trends in the Prevalence of Autism on the Basis of Special Education Data.</a> Pediatrics. 126:e1018-e1025 

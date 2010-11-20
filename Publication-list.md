@@ -15,6 +15,8 @@ E. Tubau and J. López-Moliner. Knowing what to respond in the future does not
 
 R. Kliegl, M. Masson, and E Richter (2009). A linear mixed model analysis of masked repetition priming. Visual Cognition, 18(5), 655–681.
 
+Norris et al. (2010) <a href="http://www.asmjournals.org/doi/abs/10.1644/09-MAMM-A-199.1">Habitat patch size modulates terrestrial mammal activity patterns in Amazonian forest fragments</a>. Journal of Mammalogy, 91(3), 551-560; doi: 10.1644/09-MAMM-A-199.1.
+
 ## Physics
 
 C. Charrier, L. T. Maloney, H. Cherifi, and K. Knoblauch. Maximum likelihood difference scaling of image quality in compression-degraded images. Journal of the Optical Society of America, 24 (11):3418–3426, 2007.

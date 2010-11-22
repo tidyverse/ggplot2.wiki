@@ -11,6 +11,7 @@ Welcome to the ggplot2 wiki.
 * [[How to use this wiki]]
 * [[Publications with ggplot2|Publication-list]]
 * [[Around the web|Sightings-of-ggplot2-from-around-the-web]]
+* [[Frequently asked questions | http://stackoverflow.com/tags/ggplot2/faq]]
 
 h2. ggplot2 case studies
 

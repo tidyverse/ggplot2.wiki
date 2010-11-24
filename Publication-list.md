@@ -43,6 +43,9 @@ S. Suchindran, A. M. Vana, R. A. Shaffer, J. E. Alcaraz, and J. J. McCarthy
 
 S. Suchindran, D. Rivedal, J. R. Guyton, T. Milledge, X. Gao, A. Benjamin, J. Rowell, G. S. Ginsburg, and J. J. McCarthy. Genome-wide association study of lp-pla 2 activity and mass in the framingham heart study. PLoS Genet, 6(4), 04 2010. 10.1371/journal.pgen.1000928.
 
+S. Vuilleumier, B. M. Bolker, and O. Lévêque. 2010. [[Effects of colonization asymmetries on metapopulation persistence|http://www.sciencedirect.com/science/article/B6WXD-50G6W5P-1/2/23355620ea6d30b21ff83d1bde42e226]]. Theoretical Population Biology 78, no. 3 (November): 225-238. doi:10.1016/j.tpb.2010.06.007.
+
+
 
 ## Economics
 J. J. Horton. [The condition of the turking class: Are online employers fair and honest?](http://arxiv.org/abs/1001.1172)  2010.

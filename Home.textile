@@ -15,12 +15,12 @@ h3. 2010
 * [[Mapping electrical activity in the human neocortex]], Michael Lavine, UMass Amherst - *FINALIST*
 * [[Strainmeter offsets: real or spurious?|Strainmeter-offsets:-real-or-spurious]], Andrew Barbour, Scripps Institution of Oceanography
 * [[Bach 2 Part Invention in F Major BWV779 | Bach 2 Part Invention in F Major BWV779]], Casimir Saternos, [[http://www.r-chart.com|http://www.r-chart.com]]
-* [[Plotting Mitochondrial Genetic Association Results | http://github.com/hadley/ggplot2/wiki/Plotting-Mitochondrial-Genetic-Association-Results]], Ben Grady, Vanderbilt University
-* [[Seperating exogenous and endogenous mechanisms of temporal attention | http://github.com/hadley/ggplot2/wiki/Separating-exogenous-and-endogenous-temporal-attention]], Mike Lawrence, Dalhousie University
-* [[Leave-Cluster-Out Crossvalidation is necessary for Scoring Functions derived on Diverse Protein Datasets|http://github.com/hadley/ggplot2/wiki/Leave-Cluster-Out-Crossvalidation-is-necessary-for-Scoring-Functions-derived-on-Diverse-Protein-Datasets]], Christian Kramer, NIBR Basel
-* [[Raman Spectroscopic Grading of Gliomas|http://github.com/hadley/ggplot2/wiki/Case-Study:-Raman-Spectroscopic-Grading-of-Gliomas]], Claudia Beleites, TU Dresden & Uni. Trieste - *FINALIST*
-* [[Time Dependency of Immunohistochemical Staining|http://github.com/hadley/ggplot2/wiki/Time-Dependency-of-Immunohistochemical-Staining]], Friederike Schlemmer, Leipzig University (Germany), IRCCS Burlo Garofolo Trieste, and University of Trieste (Italy)
-* [[Crime in Downtown Houston, Texas : Combining ggplot2 and Google Maps|http://github.com/hadley/ggplot2/wiki/Crime-in-Downtown-Houston,-Texas-:-Combining-ggplot2-and-Google-Maps]], David Kahle, Rice University - *GRAND PRIZE*
+* [[Plotting Mitochondrial Genetic Association Results]], Ben Grady, Vanderbilt University
+* [[Seperating exogenous and endogenous mechanisms of temporal attention | Separating-exogenous-and-endogenous-temporal-attention]], Mike Lawrence, Dalhousie University
+* [[Leave-Cluster-Out Crossvalidation is necessary for Scoring Functions derived on Diverse Protein Datasets]], Christian Kramer, NIBR Basel
+* [[Raman Spectroscopic Grading of Gliomas|Case-Study:-Raman-Spectroscopic-Grading-of-Gliomas]], Claudia Beleites, TU Dresden & Uni. Trieste - *FINALIST*
+* [[Time Dependency of Immunohistochemical Staining]], Friederike Schlemmer, Leipzig University (Germany), IRCCS Burlo Garofolo Trieste, and University of Trieste (Italy)
+* [[Crime in Downtown Houston, Texas : Combining ggplot2 and Google Maps]], David Kahle, Rice University - *GRAND PRIZE*
 * [[Using ggplot2 Animations to Demonstrate Several Parallel Numerical Experiments in A Single Layout]], Yihui Xie, Iowa State University
 
 h3. 2009

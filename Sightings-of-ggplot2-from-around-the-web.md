@@ -1,3 +1,6 @@
+* [[Web based ggplot2 gui|http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 
+* [[Learnr blog|http://learnr.wordpress.com/]]
+
 * 2010-10: [Coefficient plot in ggplot2](http://www.jaredlander.com/2010/10/coefficient-plot/)
 * 2010-10: [Trends in Operas performed by the Met](http://messymatters.com/2010/10/01/metopera/)
 * 2010-09: [UCLA Statistics: Analyzing Thesis/Dissertation Lengths

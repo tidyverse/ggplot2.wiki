@@ -2,7 +2,6 @@ h1. ggplot2: Elegant graphics for data analysis
 
 * [[Why use ggplot2]]? 
 * [[Ways to support ggplot2]]
-* [[How to use this wiki]]
 * [[Publications with ggplot2|Publication-list]]
 * [[Around the web|Sightings-of-ggplot2-from-around-the-web]]
 * [[Frequently asked questions | http://stackoverflow.com/tags/ggplot2/faq]]
@@ -32,11 +31,6 @@ h3. 2009
 * [[Climate and Mortality in Vienna (Austria)]], Stefan Muthers
 * [[Flying over the USA]], Heike Hofmann, Iowa State University
 
-h2. Related sites:
-
-* [[Web based ggplot2 gui|http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 
-* [[Learnr blog|http://learnr.wordpress.com/]]
-
 h2. Tips and tricks 
 
 * [[Align two plots on a page]] 
@@ -53,8 +47,3 @@ h2. Enhancing ggplot2
 * [[ggExtra]]
 * [[latticedl|http://crantastic.org/packages/latticedl]]
 * [[GGally|http://crantastic.org/packages/GGally]]
-
-h2. Getting help
-
-* [[Frequently asked questions]]
-* [[Creating a reproducible example]]

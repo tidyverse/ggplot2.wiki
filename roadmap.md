@@ -2,7 +2,7 @@
 
 Many bug fixes, particularly contributed by Kohske Takahashi.  Just needs testing before release.
 
-# ggplot 0.9 "diaspore"
+# ggplot 0.9 "diaspora"
 
 Remove functionality from ggplot2, and instead use packages:
 
@@ -11,13 +11,18 @@ Remove functionality from ggplot2, and instead use packages:
  * ggplot_bin
  * ggplot_legends
  * ggplot_spatial
+ * ggplot_coord
  * lubridate
  * reshape2
  * fortify
 
 # ggplot2 1.0
 
-* remove dependency on proto
-* easy access to
+* easy access to scales, making it possible to compute the coordinates of data
+  yourself
+
+Better development practices:
+
+* remove dependency on proto, and convert all methods to S3.
 * use roxygen + helpr instead of home grown documentation system
-* NAMESPACE
+* NAMESPACE, exporting minimal functions

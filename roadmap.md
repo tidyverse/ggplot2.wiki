@@ -1,6 +1,6 @@
 # ggplot2 0.8.9
 
-Many bug fixes, particularly contributed by Koshke Takahashi.  Just needs testing before release.
+Many bug fixes, particularly contributed by Kohske Takahashi.  Just needs testing before release.
 
 # ggplot 0.9 "diaspore"
 

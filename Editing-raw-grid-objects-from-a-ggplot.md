@@ -30,3 +30,28 @@ A simple example goes like this, (adpated from r-help, http://finzi.psych.upenn.
              label=expression(alpha^2), gp=gpar(col="red"))
 
 ```
+
+Another example (removing either the x or y major/minor gridlines):
+
+data  <- data.frame(Name = c("A","B","C","D","E","F","G","H"), y = c(100,200,300,400,200,300,400,350))
+ggplot(data,aes(x=Name,y=y)) + geom_bar()
+
+# locate the lines
+ g <- # store the plot as a grob
+  ggplotGrob(p)
+
+grid.ls(g)
+
+#notice 
+
+panel-3-3
+      grill.gTree.383
+        panel.background.rect.374
+        panel.grid.minor.y.polyline.376
+        panel.grid.minor.x.polyline.378
+        panel.grid.major.y.polyline.380
+        panel.grid.major.x.polyline.382
+
+grid.remove("panel.grid.minor.x.polyline",grep=T)
+grid.remove("panel.grid.major.x.polyline",grep=T)
+grid.remove("panel.grid.minor.y.polyline",grep=T)

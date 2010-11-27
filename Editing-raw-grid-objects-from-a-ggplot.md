@@ -44,16 +44,18 @@ ggplot(data,aes(x=Name,y=y)) + geom_bar()
 grid.ls(g)
 
 #notice 
-
-panel-3-3
-      grill.gTree.383
-        panel.background.rect.374
-        panel.grid.minor.y.polyline.376
-        panel.grid.minor.x.polyline.378
-        panel.grid.major.y.polyline.380
-        panel.grid.major.x.polyline.382
+#...
+#panel-3-3
+#    grill.gTree.383
+#        panel.background.rect.374
+ #       panel.grid.minor.y.polyline.376
+  #      panel.grid.minor.x.polyline.378
+   #     panel.grid.major.y.polyline.380
+    #    panel.grid.major.x.polyline.382
 
 grid.remove("panel.grid.minor.x.polyline",grep=T)
 grid.remove("panel.grid.major.x.polyline",grep=T)
 grid.remove("panel.grid.minor.y.polyline",grep=T)
 ```
+
+Note that ggsave() seems to discard these edits, so wrap with png()/pdf() and dev.off()

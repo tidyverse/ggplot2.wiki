@@ -33,6 +33,7 @@ A simple example goes like this, (adpated from r-help, http://finzi.psych.upenn.
 
 Another example (removing either the x or y major/minor gridlines):
 
+```r
 data  <- data.frame(Name = c("A","B","C","D","E","F","G","H"), y = c(100,200,300,400,200,300,400,350))
 ggplot(data,aes(x=Name,y=y)) + geom_bar()
 
@@ -55,3 +56,4 @@ panel-3-3
 grid.remove("panel.grid.minor.x.polyline",grep=T)
 grid.remove("panel.grid.major.x.polyline",grep=T)
 grid.remove("panel.grid.minor.y.polyline",grep=T)
+```

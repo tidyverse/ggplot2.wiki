@@ -35,6 +35,7 @@ Another example (removing either the x or y major/minor gridlines):
 
 ```r
 data  <- data.frame(Name = c("A","B","C","D","E","F","G","H"), y = c(100,200,300,400,200,300,400,350))
+# you have to print before grob-ing
 ggplot(data,aes(x=Name,y=y)) + geom_bar()
 
 # locate the lines

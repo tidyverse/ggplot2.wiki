@@ -53,9 +53,9 @@ grid.ls(g)
    #     panel.grid.major.y.polyline.380
     #    panel.grid.major.x.polyline.382
 
-grid.remove("panel.grid.minor.x.polyline",grep=T)
-grid.remove("panel.grid.major.x.polyline",grep=T)
-grid.remove("panel.grid.minor.y.polyline",grep=T)
+grid.remove(gPath("GRID.gTree","layout","panel","grill.gTree","panel.grid.minor.x.polyline"),grep=T)
+grid.remove(gPath("GRID.gTree","layout","panel","grill.gTree","panel.grid.major.x.polyline"),grep=T)
+grid.remove(gPath("GRID.gTree","layout","panel","grill.gTree","panel.grid.major.y.polyline"),grep=T)
 ```
 
 Note that ggsave() seems to discard these edits, so wrap with png()/pdf() and dev.off()

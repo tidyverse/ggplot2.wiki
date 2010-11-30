@@ -1,12 +1,12 @@
-* [[Web based ggplot2 gui|http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 
-* [[Learnr blog|http://learnr.wordpress.com/]]
-
+* 2010-11: [Learning from web activity](http://www.slideshare.net/jakehofman/learning-from-web-activity)
 * 2010-10: [Coefficient plot in ggplot2](http://www.jaredlander.com/2010/10/coefficient-plot/)
 * 2010-10: [Trends in Operas performed by the Met](http://messymatters.com/2010/10/01/metopera/)
 * 2010-09: [UCLA Statistics: Analyzing Thesis/Dissertation Lengths
 ](http://www.bytemining.com/2010/09/ucla-statistics-analyzing-thesisdissertation-lengths/)
 * 2010-09: [Birth weight & maternal weight gain during pregnancy](http://www.matthewmaenner.com/blog/?p=94)
 
+* [[Web based ggplot2 gui|http://www.yeroon.net/ggplot2/]], by Jeroen Ooms 
+* [[Learnr blog|http://learnr.wordpress.com/]]
 * [Posts at Learning R](http://en.wordpress.com/tag/ggplot2/)
 * [Basic Intro at I'm a chordata, urochordata!](http://www.imachordata.com/?p=154)
 * [Barplots at I'm a chordata, urochordata!](|http://www.imachordata.com/?p=199])

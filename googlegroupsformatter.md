@@ -1,29 +1,38 @@
-```s
-asd<-structure(list(variable = structure(1:5, .Label = c("x1", "x2", 
-"y1", "y2", "z"), class = "factor"), value1 = c(6.23e-18, 6.43e-18, 
-0.228, 0.234, 0.39), value2 = c(-0.28313269, -0.28902094, 0.01739011, 
-0.02151179, 0.15097369), variable2 = structure(c(1L, 1L, 2L, 
-2L, 3L), .Label = c("x", "y", "z"), class = "factor"), variable3 = c(1L, 
-2L, 1L, 2L, 1L)), .Names = c("variable", "value1", "value2", 
-"variable2", "variable3"), class = "data.frame", row.names = c(NA, 
--5L))
+require(pcaMethods)
+require(ggplot2)
 
-asd2<-melt(asd[1:3])
-colnames(asd2)<-c("x", "y", "z")
-asd2$x<-factor(asd2$x, levels=c("z", "y2", "y1", "x2", "x1"))
+x = c(runif(50,min=0,max=1),runif(50,min=0.5,max=3))
+dim(x) = c(10,10)
 
+PCA<- pca(x, method="nipals", scale="uv", nPcs=3, center=T, completeObs=T, cv="q2")
+Q2<-Q2(PCA)
+Q2
+PCA@R2
+#Need to find the point at which Q2 no longer increases
+#bio data R2~= 0.3 and Q2 <= R2 +/- 0.2 is fine. 
+PCA@scores
+PCA@loadings
 
-ggplot(data=asd2)+
-geom_bar(aes(x=x, y=z, fill=y), position="dodge")+
-geom_hline(y=0, colour="red")+
-geom_vline(x=0, colour="red")+
-geom_vline(x=1.5, colour="blue")+
-geom_vline(x=3.5, colour="green")+
-geom_vline(x=5.5, colour="yellow")+
-theme_bw()+
-coord_flip()+
-opts(panel.grid.major=theme_blank()
-, panel.grid.minor=theme_blank()
-, panel.background=theme_rect(colour="black"))
+#loadings are matrix, need data.frame for ggplot
+loadings<-as.data.frame(PCA@loadings)
+#carry over names of rows
+loadings$Names<-rownames(loadings)
 
-```
+#scores=matrix too
+scores<-data.frame(PCA@scores)
+
+#pure number scaling not very good but works... for now
+#rescaling Loadings to scores
+loadings[[1]]<-rescale(loadings[[1]], to = c(min(scores[[1]]),max(scores[[1]])))
+loadings[[2]]<-rescale(loadings[[2]], to = c(min(scores[[2]]),max(scores[[2]])))
+loadings[[3]]<-rescale(loadings[[3]], to = c(min(scores[[3]]),max(scores[[3]])))
+
+ggplot()+
+geom_point(data=scores, aes(x=PC1, y=PC2))+
+geom_segment(data=loadings, aes(x=0, y=0, xend=PC1, yend=PC2)
+, arrow=arrow(length=unit(0.2,"cm")), alpha=0.25)+
+geom_text(data=loadings, aes(x=PC1, y=PC2, label=Names), alpha=0.5, size=3)+
+scale_colour_discrete("Variety")+
+scale_x_continuous("Principal Component 1")+
+scale_y_continuous("Principal Component 2")+
+theme_bw()

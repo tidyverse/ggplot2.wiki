@@ -1,3 +1,4 @@
+```s
 require(pcaMethods)
 require(ggplot2)
 
@@ -36,3 +37,4 @@ scale_colour_discrete("Variety")+
 scale_x_continuous("Principal Component 1")+
 scale_y_continuous("Principal Component 2")+
 theme_bw()
+```

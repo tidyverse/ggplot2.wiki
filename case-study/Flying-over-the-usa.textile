@@ -102,7 +102,7 @@ xlim = c(-130,-60), ylim = c(20,50)) + map.opts + geom_point(aes(x = longitude, 
 
 Map of the USA. The time slider underneath the map is set to one day - in this case January 19th, 2006. Airports with a volume of at least 100 annual flights are rendered as (very) faint grey dots.
 
-[[http://imgur.com/HYkDI.png|align=center]]
+[[http://i.imgur.com/HYkDI.png|align=center]]
 
 <h3>Rendering Time</h3> 
 
@@ -202,17 +202,17 @@ In order to get an idea about the regular flight pattern of planes over the US, 
 
 At 1 am PST red-eye flights are on their way from the West to airports on the East Coast. Regular flights start as early as 6 am local time. By 7 am EST, a first wave of planes has taken off, soon to be followed by flights from airports on Central Time. The red dots in a few airports along the East Coast indicate flight cancellations.
 
-[[http://imgur.com/j6gvC.png]] [[http://imgur.com/Aka1o.png]]
+[[http://i.imgur.com/j6gvC.png]] [[http://i.imgur.com/Aka1o.png]]
 
 By 12 pm the sky is bustling with planes. Denver seems to have trouble with delayed flights on that particular day. Generally, delays build during the course of a day - a lot more flights show delays on the map on the right, showing a snapshot of the situation at 6 pm EST. Both maps show the absence of activity over the sparser populated states of Montana and the Dakotas. 
 
 
-[[http://imgur.com/pLKxk.png]] [[http://imgur.com/BHwdP.png]]
+[[http://i.imgur.com/pLKxk.png]] [[http://i.imgur.com/BHwdP.png]]
 
 
 At midnight Eastern Time the second time zone wave starts, when airports go to sleep along time zones. By midnight EST regular activity along the airports on the East Coast has ceased. Chicago is sending out its delayed planes at 2 am EST.
 
-[[http://imgur.com/aK6tc.png]] [[http://imgur.com/pxqeS.png]]
+[[http://i.imgur.com/aK6tc.png]] [[http://i.imgur.com/pxqeS.png]]
 
 <pre>
 # get the above maps and save as pngs
@@ -234,11 +234,11 @@ The snowstorm of March 13, 1993 is also dubbed the "Snowstorm of the Century", t
 
 At 6:30 am EST the usual flight pattern is already severely disrupted. Instead of a bustling sky, most planes are grounded and flights cancelled (red dots). Those flights that do take off, are not heavily delayed - most of them land within 60 min of their scheduled arrival. By noon EST, delays have increased dramatically - an area of low flight volume and multiple cancellations reaches from Alabama to the Northeast.
 
-[[http://imgur.com/1nMg4.png]] [[http://imgur.com/d1zjP.png]]
+[[http://i.imgur.com/1nMg4.png]] [[http://i.imgur.com/d1zjP.png]]
 
 By early evening the Northeast has completely shut down. Flights neither leave nor come in. There are heavy flight delays across the US, particularly in the Chicago area and the Southeast. Most flights arrive with delays of over 2h. At 1 am the situation at airports is cleared enough that planes can take off - below a map of the situation at 2 am EST.
 
-[[http://imgur.com/gPp2f.png]] [[http://imgur.com/usUgf.png]]
+[[http://i.imgur.com/gPp2f.png]] [[http://i.imgur.com/usUgf.png]]
 
 <pre>
 # get the above maps and save as pngs
@@ -262,8 +262,8 @@ Immediately after the attacks, planes in the air were grounded and flights acros
 
 The maps below show snapshots of the day as the events unfold. 
 
-[[http://imgur.com/YpiHZ.png]] [[http://imgur.com/Ynhks.png]]
-[[http://imgur.com/H5Mg0.png]] [[http://imgur.com/jf5VV.png]]
+[[http://i.imgur.com/YpiHZ.png]] [[http://i.imgur.com/Ynhks.png]]
+[[http://i.imgur.com/H5Mg0.png]] [[http://i.imgur.com/jf5VV.png]]
 
 <pre>
 # get the above maps and save as pngs

@@ -124,7 +124,7 @@ print(p2, vp = vplayout(2,1))
 Rises in the mortality values occure, when thermal stress situations persist for some days and are present at night and day.
 The following plot shows the daily mortality (including a gaussian filter of 2 weeks) in summer 2000 in Vienna, with high values of PET (physiological equivalent temperature a physiological relevant index) in the morning (>=23) and at noon (>=29). Additionally periods with heat waves conditions (defined as consecutive days with PET>=23 in the morning and PET>=29 at noon) are plotted.  
 
-[[http://imgur.com/0Anwa.png]]
+[[http://i.imgur.com/0Anwa.png]]
 
 <pre>
 load("mort_vienna_summer_2000.RData")

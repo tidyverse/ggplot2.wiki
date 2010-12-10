@@ -7,7 +7,7 @@ These graphics display data from 15 published and unpublished experiments, invol
 
 <h2>Reliability</h2>
 
-[[http://imgur.com/wdwVx.jpg]]
+[[http://i.imgur.com/wdwVx.jpg]]
 
 The question of reliability is addressed in figure 1, mapping experiment to the y-axis (for ease of printing/reading the tick labels), observed reliability to the x-axis, and experiment size to point size. The 95% confidence interval of the weighted mean of points within each panel is plotted by a semi-transparent vertical band. A black vertical line marks the zero point on the x-axis and the panels are bounded in width between -1 and 1. A legend describing the mapping of point size to experiment size is omitted as this information is described elsewhere in the manuscript.
 
@@ -28,7 +28,7 @@ relplot_base = ggplot(
 </pre>
 
 <h2>Correlation</h2>
-[[http://imgur.com/OwaEc.jpg]]
+[[http://i.imgur.com/OwaEc.jpg]]
 
 The question of correlation is addressed in figure 2, containing a modified correlation matrix. The diagonal contains variable labels for the correlation matrix. Right-of-diagonal panels represent the data split by study, organized in an analogous manner as in figure 1. Left-of-diagonal panels contain the weighted mean correlation across the 15 studies, and whether this mean may be considered significantly different from zero is mapped to the color of the text, white for significant, black for non-significant (panels are otherwise filled with a 50% grey to equate contrast across significance).
 

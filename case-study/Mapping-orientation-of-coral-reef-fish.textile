@@ -95,7 +95,7 @@ ggplot(s) + pLiz + pDrift + pOrient +
 # ggplot call: ggplot() 
 </pre>
 
-[[http://imgur.com/tq7Gi.jpg|float]]  The attachment section below has a high resolution PNG and a PDF file of the plot.
+[[http://i.imgur.com/tq7Gi.jpg|float]]  The attachment section below has a high resolution PNG and a PDF file of the plot.
 
 The curvature of the drift trajectories (red arrows) at the N-E in the case of individuals reveals the existence of eddies in this region. The orientation arrows (black ones) suggest that larvae do not orient in any consistent manner in response to the eddy or in relation to the island.
 
@@ -143,7 +143,7 @@ ggplot() + geom_point(aes(x=mean, y=y, colour=hour, shape=nbFish), data=s,
 # remove most the grid on Y. Y has no real meaning here
 </pre>
 
-[[http://imgur.com/hlLY1.jpg|float]] This plots also highlights the South-western direction of schools (triangles), but in a way that is more difficult to relate to reality than the first one.
+[[http://i.imgur.com/hlLY1.jpg|float]] This plots also highlights the South-western direction of schools (triangles), but in a way that is more difficult to relate to reality than the first one.
 
 The fact that colors are mostly mixed everywhere suggests that there is no evident relation with the time of the day. And indeed, a circular regression of orientation angles against either time of day or the computed azimuth of the sun is not significant.
 

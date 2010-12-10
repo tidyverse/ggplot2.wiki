@@ -69,11 +69,11 @@ ggsave('bach2part8inF.png')
 #Additional Analysis
 Traditional summarization techniques can be done with the data readily available in a data frame.  This stacked bar chart illustrates the occurrences of notes by octave.
 
-[[http://github.com/ezgraphs/bach_2_part_invention/raw/master/bach2part8inFNoteFrequencyByOctave.png|width=700px]]
+[[https://github.com/ezgraphs/bach_2_part_invention/raw/master/bach2part8inFNoteFrequencyByOctave.png|width=700px]]
 
 A similar analysis is the occurrences of notes by voice.
 
-[[http://github.com/ezgraphs/bach_2_part_invention/raw/master/bach2part8inFNoteFrequencyByVoice.png|width=700px]]
+[[https://github.com/ezgraphs/bach_2_part_invention/raw/master/bach2part8inFNoteFrequencyByVoice.png|width=700px]]
 
 There are numerous repeating patterns throughout the piece (for instance, notice the sequences that are staggered between the voices at the end of measure 2 into the beginning of measure 4).  The graph can be modified by limiting the scope of the data frame.  For instance, you might choose to view only the first four measures:
 
@@ -86,7 +86,7 @@ If you wanted to separate each voice into its own chart, you can use facets:
 ```r
 facet_wrap(~ Voice, ncol=1)
 ```
-[[http://github.com/ezgraphs/bach_2_part_invention/raw/master/bach2part8inF1st4Measures.png|width=700px]]
+[[https://github.com/ezgraphs/bach_2_part_invention/raw/master/bach2part8inF1st4Measures.png|width=700px]]
 
 This visualization illustrates one of the limitations in the algorithm used to split the voices.  An F is shared by both voices, and has been edited in after rendering. 
 

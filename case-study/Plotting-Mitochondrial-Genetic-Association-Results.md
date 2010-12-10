@@ -17,7 +17,7 @@ Before generating the plot, a column describing the mitochondrial gene in which 
 
 I have deemed this new plot the Solar Plot.
 
-[[http://imgur.com/4o5Hf.png]]
+[[http://i.imgur.com/4o5Hf.png]]
 
 The interpretation from this plot is that there are a few genetic variants which appear to be associated with risk for peripheral neuropathy and that these risk factors vary by race. In particular, it seems like there are associations with variants in genes coding for subunits of the NADH dehydrogenase (ND1 and ND5) only in the African American cohort while there are associations with variation in genes coding for ribosomal RNA (rRNA) and parts of the Cytochrome c oxidase complex (CO1 in Whites and CO2 in African Americans). Although the implications of this are not readily apparent with respect to biology and are irrelevant in this case due to the use of simulated data, the use of the Solar Plot does assist in the visualization of the results of genetic association studies performed on mitochondrial sequence. In particular for those scientists accustomed to mitochondria but not to genetics, this would be a more intuitive manner to view the data.
 

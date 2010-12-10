@@ -3,7 +3,7 @@ Modern [[musical notation|http://en.wikipedia.org/wiki/Musical_notation]] encode
 
 Music analysis using R is not a new idea.  There is an R package ([[tuneR|http://cran.r-project.org/web/packages/tuneR/index.html]]) dedicated to the topic and programs written by faculty of the Indiana University Bloomington ([[Music Informatics|http://www.music.informatics.indiana.edu/overview.html]]) are [[available|http://www.informatics.indiana.edu/donbyrd/Teach/RExamplePrograms/]] [[online|http://www.music.informatics.indiana.edu/courses/I546/]].  I have not seen any music analysis done using ggplot2 and thought it would provide an excellent way of visualizing attributes of musical compositions.  Many have been intrigued at the symmetry, patterns and repeating structures in compositions by J.S. Bach.  The visualization below is based upon a Two Part Invention (No. 8 in F Major – BWV779).  It is intended to compactly illustrate the notes as they occur in time, organized by voice.
 
-[[ezgraphs/bach_2_part_invention/raw/master/bach2part8inF.png|width=800px]]
+[[/ezgraphs/bach_2_part_invention/raw/master/bach2part8inF.png|width=800px]]
 
 The color of notes assists in the visual identification of repeating patterns.  The y axis indicates the octave boundaries; the color indicates the note played.  The x axis is based upon the time series for the track, with the scale set so that lines break on each measure.  The position on the y axis indicates the pitch, and the color represents the note (which is the same regardless of the octave in which it appears).  
 

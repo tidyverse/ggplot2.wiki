@@ -34,21 +34,21 @@ In this work we are interested in determining areas with relatively high levels 
 
 The first step is to grab and plot the map which best represents the geographical extent of interest.  This extent is portrayed in the figure below using the methods described above.  It is this area we consider to be downtown Houston in this article.
 
-[[http://imgur.com/TqDX5.png]]
+[[http://i.imgur.com/TqDX5.png]]
 
 The stage is now set : we have the map from google maps and we have the crime data from the Houston Police Department which has been geocoded using Google Maps.  We can now combine the two in any way we want.  To begin, we use a geom_point layer to pinpoint every individual incident of violent crime in downtown Houston since the beginning of the year.  Since these crimes are provided by the Houston Police Department by city block and later geocoded to the middle of the block, a significant amount of overplotting occurs.  Thus, the points are jittered to reduce the effects of overplotting.  While we could use the alpha aesthetic for such a task, we stop short at the jittering because the alpha aesthetic diminishes the visibility of each of the points.  Since the points are being plotted on top of a fairly heterogeneous set of colored tiles, we need to enhance their visibility as much as possible.
 
-[[http://imgur.com/GfTCe.png]]
+[[http://i.imgur.com/GfTCe.png]]
 
 The geom_point layer helps us to see individual incidences of violent criminal activity, but it isn't as useful as an at-a-glance description of crime downtown.  For this, a contour layer is used (disregarding crime type).
 
-[[http://imgur.com/8vf23.jpg]]
+[[http://i.imgur.com/8vf23.jpg]]
 
 While the “Violent Crime Density” is not very meaningful in terms of a quantity which can be readily interpreted, the plot is useful for recognizing relative hotspots, of which there appear to be three.  Each of these three correspond to locations commonly held by Houstonians to be particularly dangerous locations.  The lesser of these, near the intersection of Westheimer and Montrose, is known to have high rates of prostitution.  The next most dangerous of these, near West Gray and Main, is known to be a criminal hotspot because of a Greyhound Lines bus station located there.  The most serious hotspot however is located to the north, around the intersection of Congress and Louisiana on the north side of downtown.  This spot is less than half a mile (five blocks or so) from the county jail.  Individuals are released from the jail daily at midnight and noon and tend to loiter in the nearby area.
 
 Contour plots can be difficult for untrained people to understand.  Fortunately, everyone is familiar with weather maps and what they mean.  Thus, making weather maps to convey areas of heightened criminal activity can be preferable to the contour plot provided above.  Unfortunately, creating good weather maps presents a range of difficulties.  Methodologically, the natural way to make a weather overlay with ggplot2 is to add another geom_tile layer and fill the tiles according to the crime density.  That being said, the fill aesthetic is already in use, so the fill scale must be trained a priori.  While it violates the basic principles of the grammar of graphics, these kinds of weather maps can be made using a combination of pre-training scales and careful alpha blending.  Like the contour plots, their precise meaning is ambiguous; however, the plot effectively highlights regions of enhanced criminal activity.  In order to diminish the visual confusion caused by the two fill scales, the weather map is inlaid with a blank map with the same weather overlay.  This inlay can then be used to more accurately understand the weather map.
 
-[[http://imgur.com/DzzCR.jpg]]
+[[http://i.imgur.com/DzzCR.jpg]]
 
 The map is by no means perfect.  For instance, regions of high activity are obscured by the overlay itself.  We can try to limit this effect by limiting the alpha value to .9 (say) instead of 1; however, the more we limit the alpha value, the less useful the weather overlay becomes, so it is important to try to strike a useful balance.
 
@@ -57,7 +57,7 @@ h2. Conclusions
 
 In this case study we have used the power of ggplot2 combined with the detailed spatial information of Google Maps to provide a useful analysis of violent crime hotspots in downtown Houston, Texas.    Using Google Maps in R with ggplot2 is beneficial in myriad ways.  First and foremost, it allows analysts to visualize their data on a familiar geographic scale which is kept consistent by the ggplot2 framework.  It is far easier to interpret spatial information when referenced by common landmarks than by political boundaries such as county lines or census tracts (which is oftentimes how we would view this data in R otherwise).  Second, it allows us to better understand and check spatial data from different sources.  Although not a topic in this case study, it is an easy exercise to extract data from shape files for use with the above framework, an example of which is below (code not provided).  Third, it allows the analyst to make graphics which are much more readily interpretable by third parties.    And finally, it just looks good.
 
-[[http://imgur.com/de4Bx.png]]
+[[http://i.imgur.com/de4Bx.png]]
 
 One last point might be helpful.  In making these kinds of plots, one might tempted to use the map raster file itself as a background.  This method can be used to make map plots much more quickly than the methods described above.  However, the method has one very significant disadvantage which, if not handled properly, can destroy the entire purpose of using the map.  Specifically, by forcing the map image to be the background of the plot, the user bypasses the spatial referencing system dictated by the x and y-axes scales which are used to ensure consistency in spatial referencing.  If one specifies a background image, ggplot2 doesn't care whether the background image is a picture of Mickey Mouse or a Google Map – whatever it is it will use it to fill the plot panel.  Moreover, the image will be stretched to fill the the panel window regardless of its shape, completely disregarding the native dimensions of the map, and nullifying its use.  Thus, while this difficulty can likely be overcome, the methods described above fit in more naturally with the ggplot2 framework.
 

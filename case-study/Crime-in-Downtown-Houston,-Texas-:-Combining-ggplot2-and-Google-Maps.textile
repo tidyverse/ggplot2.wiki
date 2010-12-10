@@ -21,7 +21,7 @@ The tile geom in ggplot2 is a flexible tool which can be used to plot raster ima
 
 NB – Making tiled images is very intensive because there are many tiles to plot.  For this reason I prefer saving the plots by taking screenshots and then simply cropping out what I want.  This way I can be sure to get exactly the image I see on the screen.
 
-[[http://imgur.com/DrIlR.png]]
+[[http://i.imgur.com/DrIlR.png]]
 
 Using the tile geom in this way can be used for static maps as well.  The primary function used for this task is the ggooglemap function, which can be thought of as sophisticated wrapper for the GetMap function from Markus Loecher's RgoogleMaps package tailored for use with ggplot2.  Specifically, the function grabs a static map of a given type (satellite, road, etc.) from Google Maps in a convenient way, references each pixel of the image geographically, and returns a data frame containing variables lon, lat, and fill corresponding to the longitude/latitude of each pixel and the fill color in hexadecimal.  The result is a data frame which can be used to make a tile layer depicting the Google Map of the desired area upon which one can use the full range of ggplot2 features – all aesthetics and geoms save the fill, which has already been used for the map layer.  As we see with the weather map below, even the fill aesthetic can be used if the scales are trained separately. 
 

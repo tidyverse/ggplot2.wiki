@@ -1,10 +1,10 @@
-[[http://imgur.com/oSS8g.png|align=center]]
+[[http://i.imgur.com/oSS8g.png|align=center]]
 
 *Description of the data*
 
 This data was collected by measuring the white light transmitted through a sample containing small gold particles. 
 
-[[http://imgur.com/951vw.jpg|align=center]]
+[[http://i.imgur.com/951vw.jpg|align=center]]
 
 Because of their strong response to light (gold is shiny!) there is a dip in transmittance in the visible regime (wavelengths between 0.4 to 0.8 micrometres). This experiment was conducted for different arrangements of the particles on the sample (density, positions, surrounding medium air /water), and two different orientations of the particles with respect to the polarisation state of the incident light.
 Challenge

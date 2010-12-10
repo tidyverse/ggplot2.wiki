@@ -6,7 +6,7 @@ Daily mortality values and different thermal indices (simple ones like the air t
 
 The scatterplot shows minimum air temperature of the day together with the mean mortality value of the day and the day after. The data shown is valid for Vienna, the capital of Austria. Mortality is described as difference to the expected value. Linear regression lines for the 5, 10, 90 and 95 percentile range are added additionaly to the ggplot2 smooth. The plots shows a strong increase in the mortality values for minimum air temperature above 16°C. For cold temperatures an increase occures after a delay of some days. 
 
-[[http://imgur.com/p2u8c.png]]
+[[http://i.imgur.com/p2u8c.png]]
 
 <pre>
 library(ggplot2)theme_set(theme_bw()) 

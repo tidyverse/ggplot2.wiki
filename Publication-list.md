@@ -26,6 +26,9 @@ B. Auguié. *[[Optical properties of gold nanostructures|http://www.lulu.com/pro
 B. Auguié, X.M. Bendaña, W.L. Barnes, F.J. García de Abajo. *[[Diffractive arrays of gold nanoparticles near an interface: critical role of the substrate|http://arxiv.org/abs/1007.4428]]*. Physical Review B 82, 155447 (2010).
 
 ## Biology
+S. Bruckner, L. Wang, R. Yuan, P. Haaland, and A. Gaur. Flow-Based Combinatorial Antibody Profiling: An Integrated
+Approach to Cell Characterization. Flow Cytometry Protocols, Methods in Molecular Biology, vol. 699, T. S. Hawley and
+Robert G. Hawley (eds.), Springer. 97-118, 2010.
 
 O. Chiba-Falek, M. Nichols, S. Suchindran, J. R. Guyton, G. S. Ginsburg, E. Barrett-Connor, and J. J. McCarthy. Sex-specific effects of scavenger receptor class b type 1 (sr-bi) gene variants on serum lipid levels and hepatic gene expression. BMC Medical Genetics, 11(9), 2010.
 

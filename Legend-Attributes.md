@@ -31,6 +31,11 @@ plot + opts(legend.key = theme_rect(colour = 'purple', fill = 'pink', size = 0.5
 plot + opts(legend.key.size = unit(2, "cm"))
 ```
 [[http://imgur.com/HctdR.png]]
+## legend.key.width (unit)
+```s
+plot + opts(legend.key.width = unit(5, "cm"))
+```
+[[http://i.imgur.com/RUFPL.png]]
 ## legend.text (text)
 ```s
 #color doesn't work, need colour

@@ -35,7 +35,7 @@ plot + opts(legend.key.size = unit(2, "cm"))
 ```s
 plot + opts(legend.key.width = unit(5, "cm"))
 ```
-[[http://i.imgur.com/RUFPL.png]]
+[[http://i.imgur.com/Ml0Hj.png]]
 ## legend.text (text)
 ```s
 #color doesn't work, need colour

@@ -3,6 +3,9 @@ This page lists publications using `ggplot2` in their graphics.
 
 ## Psychology
 
+Takahashi K, Niimi R, Watanabe K, 2010, "Illusory motion induced by blurred red – blue edges" Perception 39(12) 1678 – 1680 
+<a href="http://www.perceptionweb.com/abstract.cgi?id=p6811">http://www.perceptionweb.com/abstract.cgi?id=p6811</a>
+
 Dubois, M., Kyllingsbæk, S., Prado, C., Musca, S. C., Peiffer, E., Lassus-Sangosse, D., et al. (2010). <a href="http://www.cortexjournal.net/article/S0010-9452(09)00311-6">Fractionating the multi-character processing deficit in developmental dyslexia: Evidence from two case studies</a>. *Cortex, 46*, 717-38.
 
 JW MacLeod, MA Lawrence, MM McConnell, GA Eskes, RM Klein, DI Shore (2010). <a href="http://www.thinkingaboutthinking.org/wp-content/uploads/2010/09/MacLeod_2010_p637.pdf">Appraising the ANT: Psychometric and theoretical considerations of the Attention Network Test.</a> Neuropsychology, 24, 637-651.</p>

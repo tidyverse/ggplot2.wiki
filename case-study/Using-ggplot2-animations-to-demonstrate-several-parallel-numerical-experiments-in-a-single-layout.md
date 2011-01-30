@@ -50,7 +50,7 @@ saveMovie({
                                data = subset(bm.data, step == i)) + 
               theme_bw() + opts(legend.position = "none"))
     }
-}, interval = 0.2, moviename = "ggplot2-brownian-motion.gif", width = 600, height = 600)
+}, interval = 0.2, movie.name = "ggplot2-brownian-motion.gif", ani.width = 600, ani.height = 600)
 ```
 
 Two critical steps are:
@@ -125,7 +125,7 @@ saveMovie({
                          theme_bw() + opts(legend.position = "none"))
         })
     }   
-}, interval = 5, moviename = "ggplot2-newton-method.gif", width = 600, height = 600) 
+}, interval = 5, movie.name = "ggplot2-newton-method.gif", ani.width = 600, ani.height = 600) 
 ```
 
 ## Implementation

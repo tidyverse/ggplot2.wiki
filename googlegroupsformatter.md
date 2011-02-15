@@ -1,39 +1,76 @@
 ```s
-require(pcaMethods)
+require(mclust)
 require(ggplot2)
+require(ellipse)
 
-x = c(runif(50,min=0,max=1),runif(50,min=0.5,max=3))
-dim(x) = c(10,10)
+#if function, input is original dataset
+orig.data<-iris[1:4]
 
-PCA<- pca(x, method="nipals", scale="uv", nPcs=3, center=T, completeObs=T, cv="q2")
-Q2<-Q2(PCA)
-Q2
-PCA@R2
-#Need to find the point at which Q2 no longer increases
-#bio data R2~= 0.3 and Q2 <= R2 +/- 0.2 is fine. 
-PCA@scores
-PCA@loadings
+data.mclust<-Mclust(orig.data)
 
-#loadings are matrix, need data.frame for ggplot
-loadings<-as.data.frame(PCA@loadings)
-#carry over names of rows
-loadings$Names<-rownames(loadings)
+BIC.data<-as.data.frame(data.mclust$BIC)
+BIC.data$NumComp<-rownames(BIC.data)
+melted.BIC<-melt(BIC.data, var.ids= "NumComp")
 
-#scores=matrix too
-scores<-data.frame(PCA@scores)
-
-#pure number scaling not very good but works... for now
-#rescaling Loadings to scores
-loadings[[1]]<-rescale(loadings[[1]], to = c(min(scores[[1]]),max(scores[[1]])))
-loadings[[2]]<-rescale(loadings[[2]], to = c(min(scores[[2]]),max(scores[[2]])))
-loadings[[3]]<-rescale(loadings[[3]], to = c(min(scores[[3]]),max(scores[[3]])))
-ggplot()+
-geom_point(data=scores, aes(x=PC1, y=PC2))+
-geom_segment(data=loadings, aes(x=0, y=0, xend=PC1, yend=PC2)
-, arrow=arrow(length=unit(0.2,"cm")), alpha=0.25)+
-geom_text(data=loadings, aes(x=PC1, y=PC2, label=Names), alpha=0.5, size=3)+
-scale_colour_discrete("Variety")+
-scale_x_continuous(sprintf("PC1 (%s%%)", round(PCA@R2[1],digits=2)*100))+
-scale_y_continuous(sprintf("PC2 (%s%%)", round(PCA@R2[2],digits=2)*100))+
+ggplot(melted.BIC, aes(x=as.numeric(NumComp), y=value, colour=variable, group=variable))+
+scale_x_continuous("Number of Components")+
+scale_y_continuous("BIC")+
+scale_colour_hue("")+
+geom_point()+
+geom_line()+
 theme_bw()
+
+
+#plotting correlation matrix of original data colored by model classification
+#stripped from plotmatrix()
+mapping=aes(colour=as.factor(data.mclust$classification), shape=as.factor(data.mclust$classification))
+
+grid <- expand.grid(x = 1:ncol(orig.data), y = 1:ncol(orig.data))
+grid <- subset(grid, x != y)
+all <- do.call("rbind", lapply(1:nrow(grid), function(i) {
+							   xcol <- grid[i, "x"]
+							   ycol <- grid[i, "y"]
+							   data.frame(xvar = names(orig.data)[ycol], yvar = names(orig.data)[xcol], 
+										  x = orig.data[, xcol], y = orig.data[, ycol], orig.data)
+							   }))
+all$xvar <- factor(all$xvar, levels = names(orig.data))
+all$yvar <- factor(all$yvar, levels = names(orig.data))
+densities <- do.call("rbind", lapply(1:ncol(orig.data), function(i) {
+									 data.frame(xvar = names(orig.data)[i], yvar = names(orig.data)[i], 
+												x = orig.data[, i])
+									 }))
+mapping <- defaults(mapping, aes_string(x = "x", y = "y"))
+class(mapping) <- "uneval"
+ggplot(all, mapping) + 
+facet_grid(xvar ~ yvar, scales = "free") + 
+geom_point(na.rm = TRUE) + 
+stat_density(aes(x = x, y = ..scaled.. * diff(range(x)) + min(x)), data = densities, position = "identity", colour = "grey20", geom = "line") +
+opts(legend.postion= "none")
+
+#cant get rid of the damn legend
+#it would be a bunch faster if it only plotted 1 v 2 and not also 2 v 1... cest la vie
+
+
+#scatter plot of width by length
+#color and shape by classification
+
+
+#center of cluster by data.mclust$parameters$mean
+
+get.ellipses <- function(coords, mclust.fit){
+	centers <- mclust.fit$parameters$mean[coords, ]
+	vars <- mclust.fit$parameters$variance$sigma[coords, coords, ]
+	ldply(1:ncol(centers), function(cluster){
+		  data.frame(ellipse(vars[,,cluster], centre = centers[, cluster],
+							 level = 0.5), classification = cluster)
+		  })
+}
+
+iris.el <- get.ellipses(c("Sepal.Length", "Sepal.Width"), data.mclust)
+orig.data$classification <- data.mclust$classification
+
+ggplot(orig.data, aes(Sepal.Length, Sepal.Width, colour = factor(classification))) +
+geom_point(aes(shape = classification))+
+geom_path(data = iris.el,
+aes(group = classification, linetype = classification))
 ```

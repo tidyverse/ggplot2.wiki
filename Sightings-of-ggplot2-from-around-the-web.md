@@ -1,3 +1,4 @@
+* 2011-01: [Mapping the 2011 Chicago Mayoral Democratic Primary](http://offensivepolitics.net/blog/2011/02/mapping-the-2011-chicago-mayoral-democratic-primary/)
 * 2010-11: [Learning from web activity](http://www.slideshare.net/jakehofman/learning-from-web-activity)
 * 2010-10: [Coefficient plot in ggplot2](http://www.jaredlander.com/2010/10/coefficient-plot/)
 * 2010-10: [Trends in Operas performed by the Met](http://messymatters.com/2010/10/01/metopera/)

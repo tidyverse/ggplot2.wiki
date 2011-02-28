@@ -13,4 +13,4 @@
 * [[Learnr blog|http://learnr.wordpress.com/]]
 * [Posts at Learning R](http://en.wordpress.com/tag/ggplot2/)
 * [Basic Intro at I'm a chordata, urochordata!](http://www.imachordata.com/?p=154)
-* [Barplots at I'm a chordata, urochordata!](|http://www.imachordata.com/?p=199])
+* [Barplots at I'm a chordata, urochordata!](http://www.imachordata.com/?p=199])

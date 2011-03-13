@@ -127,6 +127,17 @@ Force-order the plot to insure obscured polygons are moved above their obscurers
 ```
 <img src="http://imgur.com/M6iIR.png" alt="" title="Force-order correction" />
 
+##Additional techniques
+###Getting at label points
+Label points are defined in every instance of a polygon as the slot labpt.  These can be used to render labels in polygons.
+
+```s
+  label_points = as.data.frame(t(sapply(slot(utah,"polygons"), 
+                                 function(i) c(slot(i, "labpt"),slot(i,"ID")))))
+```
+
+The polygon ID is extracted along with the label point coordinates so that the result can be joined to other polygon data.  The resulting matrix is transposed and coerced as a data frame.
+
 ##References
 ESRI Shapefile Technical Description [[http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf]]
 

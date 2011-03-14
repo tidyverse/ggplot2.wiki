@@ -129,7 +129,7 @@ Force-order the plot to insure obscured polygons are moved above their obscurers
 
 ##Additional techniques
 ###Getting at label points
-Label points are defined in every instance of a polygon as the slot labpt.  These can be used to render labels in polygons.
+Label points are defined at centroids in every instance of a polygon as the slot labpt.  These can be used to render labels in polygons.
 
 ```s
   label_points = as.data.frame(t(sapply(slot(utah,"polygons"), 
@@ -137,6 +137,11 @@ Label points are defined in every instance of a polygon as the slot labpt.  Thes
 ```
 
 The polygon IDs are extracted along with the label point coordinates so that the result can be joined to other polygon data.  The resulting matrix is transposed and coerced as a data frame.
+
+Felipe points out that sp::coordinates returns the same centroid label points from SpatialPolygons.
+```s
+  label_points = coordinates(utah)
+```
 
 ##References
 ESRI Shapefile Technical Description [[http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf]]

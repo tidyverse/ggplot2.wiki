@@ -13,4 +13,4 @@ library(ggExtra)
 ?ggExtra
 ```
 
- Note that the [[gridExtra|http://code.google.com/p/gridextra/]] package is a required dependency.
+ Note that the [[gridExtra|http://code.google.com/p/gridextra/]] and [[dichromat|http://cran.r-project.org/web/packages/dichromat/index.html]] packages are a required dependencies.

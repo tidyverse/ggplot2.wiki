@@ -24,6 +24,7 @@ This page presents the list of available options for fine tuning a ggplot2 graph
 * legend.title (text)
 * legend.position (?) 
 * legend.justification (?)
+* legend.direction (?)
 
 = Graph/Panel Attributes
 [[ usage examples | Graph-Panel-Attributes]]

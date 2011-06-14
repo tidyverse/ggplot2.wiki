@@ -54,6 +54,7 @@ First, note that the argument to labeller is not the function `label_bquote`, bu
 The structure of a labeller is a function that takes two arguments: `variable` and `value`.  `variable` is a length 1 character vector with the name of the variable which is being faceted on. `value` is the ordered (not necessarily unique) values of the facets.  If the faceting variable is a factor, this is a factor including the used levels (note that there may be additional levels to the factor which are not part of the faceting, but were levels of the factor to begin with; thus it is the character representation of the factor which is relevant, not the levels).  If the faceting variable is a character variable or a numeric variable, then `value` is a simple vector of the (not necessarily unique, but ordered) values of the faceting variable.  What gets passed as value need not be unique because levels can be repeated in the case of nested faceting; see the last example.
 
 The output of labeller varies quite a lot.  All four built in labellers return different structures, all of which are apparently acceptable.
+
 * A factor whose character representation is the labels
 * A character vector that is the labels
 * A list of expressions, each element of which is one label

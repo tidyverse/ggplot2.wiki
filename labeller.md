@@ -60,7 +60,7 @@ The output of labeller varies quite a lot.  All four built in labellers return d
 * A list of expressions, each element of which is one label
 * A list of calls, each element of which is one label
 
-The following is an example of a labeller which wraps long labels at a fixed character count so that they take up less space.  This can be useful since the space for facets is not expanded to guarantee that the entire label is visible.
+The following is an example of a labeller which wraps long labels at a fixed character count so that they take up less space.  This can be useful since the space for facets is not expanded to guarantee that the entire label is visible. (This example is inspired by and derived from [this thread on the mailing list](http://groups.google.com/group/ggplot2/browse_thread/thread/32123fa9db695a7d/5a5eb5ab6e548f86).)
 
     label_wrap <- function(variable, value) {
       laply(strwrap(as.character(value), width=25, simplify=FALSE), 

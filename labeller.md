@@ -14,45 +14,60 @@ The purpose of the labeller argument is to give a way to transform the levels of
 
 For examples, we will use the same `mpg2` data set as is used in the examples in 7.2 of the ggplot book as well as the same base plot.
 
-    mpg2 <- subset(mpg, cyl != 5 & drv %in% c("4", "f"))
-    p <- qplot(cty, hwy, data = mpg2)
-
+```r
+mpg2 <- subset(mpg, cyl != 5 & drv %in% c("4", "f")) 
+p <- qplot(cty, hwy, data = mpg2)
+```
 A simple faceting in both `drv` and `cyl`
 
-    p + facet_grid(drv ~ cyl)
+```r
+p + facet_grid(drv ~ cyl)
+```
 ![Base graphic](http://github.com/BrianDiggs/LabellerImages/raw/master/base.png)
 
 is the same as if the default labeller is set
 
-    p + facet_grid(drv ~ cyl, labeller=label_value)
+```r
+p + facet_grid(drv ~ cyl, labeller=label_value)
+```
 ![Labeling with label_value](http://github.com/BrianDiggs/LabellerImages/raw/master/label_value.png)
 
 Note that the argument to labeller can also be the quoted name of a function which is a valid labeller
 
-    p + facet_grid(drv ~ cyl, labeller="label_value")
+```r
+p + facet_grid(drv ~ cyl, labeller="label_value")
+```
 
 If a different labeller is used, the facet labels change
 
-    p + facet_grid(drv ~ cyl, labeller=label_both)
+```r
+p + facet_grid(drv ~ cyl, labeller=label_both)
+```
 ![Labeling with label_both](http://github.com/BrianDiggs/LabellerImages/raw/master/label_both.png)
 
 Now instead of the facet labels at the top being "4", "6", and "8", they are "cyl: 4", "cyl: 6", and "cyl: 8".  Similarly, the vertical labels are "drv: 4" and "drv: f".  There is not a way to set the labels for the horizontal and vertical separately.
 
 For this example, `label_parsed` does not do anything interesting since the values of the facet variables are not plotmath expressions that would get formatted any differently.
 
-    mpg3 <- transform(mpg2,
-        cyl = factor(cyl, levels=c(4,6,8), labels=c("alpha", "sqrt(x, y)", "sum(x[i], i==1, n)")))
-    (p %+% mpg3) + facet_grid(drv ~ cyl, labeller=label_parsed)
+```r
+mpg3 <- transform(mpg2,
+    cyl = factor(cyl, levels=c(4,6,8), labels=c("alpha", "sqrt(x, y)", "sum(x[i], i==1, n)")))
+(p %+% mpg3) + facet_grid(drv ~ cyl, labeller=label_parsed)
+```
 ![Labeling with label_parsed](http://github.com/BrianDiggs/LabellerImages/raw/master/label_parsed.png)
 
 Here, the (top) facet labels are the greek letter alpha, the y-th root of x, and the sum over i from 1 to n of x sub i.    
 
-    p + facet_grid(drv ~ cyl, labeller=label_bquote())
+```r
+p + facet_grid(drv ~ cyl, labeller=label_bquote())
+```
 ![Labeling with label_bquote()](http://github.com/BrianDiggs/LabellerImages/raw/master/label_bquote.png)
 
 First, note that the argument to labeller is not the function `label_bquote`, but rather the function that is returned when calling `label_bquote` (with the default arguments).  This is because `label_bquote` is a function which returns a labeller rather than being a labeller itself.  The default expression is a greek beta raised to the power of the levels of the factor being faceted on.  This expression can be changed with the `expr` arugment to `label_bquote`.  In the expression, `x` will be substituted for the value of the level of the factor.  For example, to make the facet labels an alpha with the level of the factor as a subscript:
 
-    p + facet_grid(drv ~ cyl, labeller=label_bquote(expr = alpha[.(x)]))
+```r
+p + facet_grid(drv ~ cyl, labeller=label_bquote(expr = alpha[.(x)]))
+```
 ![Labeling with label_bquote() with a non default expression](http://github.com/BrianDiggs/LabellerImages/raw/master/label_bquote2.png)
 
 # Writing new labellers
@@ -68,35 +83,45 @@ The output of labeller varies quite a lot.  All four built in labellers return d
 
 The following is an example of a labeller which wraps long labels at a fixed character count so that they take up less space.  This can be useful since the space for facets is not expanded to guarantee that the entire label is visible. (This example is inspired by and derived from [this thread on the mailing list](http://groups.google.com/group/ggplot2/browse_thread/thread/32123fa9db695a7d/5a5eb5ab6e548f86).)
 
-    label_wrap <- function(variable, value) {
-      laply(strwrap(as.character(value), width=25, simplify=FALSE), 
-            paste, collapse="\n")
-    }  
+```r
+label_wrap <- function(variable, value) {
+  laply(strwrap(as.character(value), width=25, simplify=FALSE), 
+        paste, collapse="\n")
+}  
+```
 
 Alternatively, a label_wrap generator can be made which allows parametrization of the width of wrapping.  I prefer to name it differently to differentiate that it is a generator of labellers, not a labeller itself.
 
-    label_wrap_gen <- function(width = 25) {
-        function(variable, value) {
-          laply(strwrap(as.character(value), width=width, simplify=FALSE), 
-                paste, collapse="\n")
-        }
+```r
+label_wrap_gen <- function(width = 25) {
+    function(variable, value) {
+      laply(strwrap(as.character(value), width=width, simplify=FALSE), 
+            paste, collapse="\n")
     }
+}
+```
 
 An example of the usage of these would be
 
-    mpg4 <- transform(mpg2, 
-        cyl = factor(cyl, levels=c(4,6,8), 
-            labels=c("These are cars that have 4 cylinders", 
-                "These are other cars that have 6 cylinders", 
-                "Here are some 8 cylinder cars if you want that many cylinders")))
+```r
+mpg4 <- transform(mpg2, 
+    cyl = factor(cyl, levels=c(4,6,8), 
+        labels=c("These are cars that have 4 cylinders", 
+            "These are other cars that have 6 cylinders", 
+            "Here are some 8 cylinder cars if you want that many cylinders")))
     
-    (p %+% mpg4) + facet_grid(drv ~ cyl, labeller=label_wrap)
+(p %+% mpg4) + facet_grid(drv ~ cyl, labeller=label_wrap)
+```
 ![Labeling with label_wrap()](http://github.com/BrianDiggs/LabellerImages/raw/master/label_wrap.png)
     
+```r
     (p %+% mpg4) + facet_grid(drv ~ cyl, labeller=label_wrap_gen(width=15))
+```
 ![Labeling with label_wrap_gen() with non-default width](http://github.com/BrianDiggs/LabellerImages/raw/master/label_wrap_gen.png)
     
+```r
     (p %+% mpg4) + facet_grid(~ drv + cyl, labeller=label_wrap_gen(width=15))
+```
 ![Labeling with label_wrap_gen() with non-default width where faceting on two variables in the same direction](http://github.com/BrianDiggs/LabellerImages/raw/master/label_wrap_gen2.png)
 
 # Software Versions

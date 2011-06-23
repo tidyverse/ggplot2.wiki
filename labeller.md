@@ -115,12 +115,12 @@ mpg4 <- transform(mpg2,
 ![Labeling with label_wrap()](http://github.com/BrianDiggs/LabellerImages/raw/master/label_wrap.png)
     
 ```r
-    (p %+% mpg4) + facet_grid(drv ~ cyl, labeller=label_wrap_gen(width=15))
+(p %+% mpg4) + facet_grid(drv ~ cyl, labeller=label_wrap_gen(width=15))
 ```
 ![Labeling with label_wrap_gen() with non-default width](http://github.com/BrianDiggs/LabellerImages/raw/master/label_wrap_gen.png)
     
 ```r
-    (p %+% mpg4) + facet_grid(~ drv + cyl, labeller=label_wrap_gen(width=15))
+(p %+% mpg4) + facet_grid(~ drv + cyl, labeller=label_wrap_gen(width=15))
 ```
 ![Labeling with label_wrap_gen() with non-default width where faceting on two variables in the same direction](http://github.com/BrianDiggs/LabellerImages/raw/master/label_wrap_gen2.png)
 

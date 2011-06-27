@@ -2,6 +2,7 @@ h1. ggplot2: Elegant graphics for data analysis
 
 * [[Why use ggplot2]]? 
 * [[Ways to support ggplot2]]
+* [[How to improve ggplot2 documentation|improving-docs]]
 * [[Publications with ggplot2|Publication-list]]
 * [[Around the web|Sightings-of-ggplot2-from-around-the-web]]
 * [[Frequently asked questions | http://stackoverflow.com/tags/ggplot2/faq]]

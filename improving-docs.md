@@ -26,6 +26,11 @@ Firstly, you need to make sure you're set up to develop packages. This is platfo
 You can check everything is installed correctly with the `has_devel` function from the `devtools` package.  You'll also need this for other development tasks, so install it and check that you're good to go:
 
     install.packages("devtools")
+    # On windows
+    install.packages("RCurl", repos = "http://www.stats.ox.ac.uk/pub/RWin/")
+    # On other platforms
+    install.packages("RCurl")
+    
     library(devtools)
     has_devel()
 

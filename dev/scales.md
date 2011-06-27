@@ -72,8 +72,23 @@ Yet another complication is the statistics that need to know the range of the ax
 
 ## Writing your own
 
-Writing you own scale is now fairly simple - you need to figure out which component of the scale you want to modify, and write a new function for that component.  You then create a convenience constructor method that uses `continuous_scale` or `discrete_scale` to make it easy for users to find.
+Writing you own scale is now fairly simple - you need to figure out which component of the scale you want to modify, and write a new function for that component: 
 
-To get started, I recommend downloading the source versions of `ggplot2` and `scales` off CRAN. This will provide you with a big set of examples that you can learn from and modify.
+* The most common component to modify is the palette. A palette defines the
+  scaled output. Continuous palettes should return a function that accepts a
+  value between 0 and 1, and discrete palettes should return a function that
+  accepts an integer which defines the number of levels
 
-The most common component to modify is the palette. A palette defines the possible 
+* The `rescaler` function converts continuous data to the range (0, 1), to
+  then be passed on to the palette. The two built in rescalers are `rescale`
+  and `rescale_mid`
+
+* The out-of-bounds, `oob`, parameter defines what happens to scaled values
+  that are outside of the range of the limits - built in behaviours are
+  `censor` and `squish`
+
+* `breaks` and `labels` determine the breaks from the limits, and the labels
+  from the breaks.
+
+To get started, I recommend downloading the source versions of `ggplot2` and `scales` off CRAN. This will provide you with a large set of examples to build learn from and build on.
+

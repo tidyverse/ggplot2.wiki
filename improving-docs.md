@@ -11,7 +11,13 @@ These instructions are a work in progress. If you have any confusion, please ema
 
 # A few small changes
 
-If you want to make a small change to the documentation (like fixing a typo), you can edit the documentation comments directly online. Go to the [development branch](https://github.com/hadley/ggplot2/tree/develop/R) of ggplot2, and find the file that correspond to the function you want to modify. (This is usually pretty easy: the documentation for `geom_point` is in `geom-point.R`). Then click the "fork and edit this file" button in the top-right. You can edit directly in the web browser and submit a "pull request" asking me to include the change.
+If you want to make a small change to the documentation (like fixing a typo), you can edit the documentation comments directly online. Go to the [development branch](https://github.com/hadley/ggplot2/tree/develop/R) of ggplot2, and find the file that correspond to the function you want to modify. (This is usually pretty easy: the documentation for `geom_point` is in `geom-point.R`). Then:
+
+1. Click "fork and edit this file"
+2. Edit the file in your web browser
+3. Click "propose file change"
+4. Write a v. brief description of your changes (e.g. fix typos)
+5. Click "send pull request"
 
 # A bigger commitment
 

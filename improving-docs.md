@@ -40,10 +40,11 @@ Next, you'll need to fork a copy of the [ggplot2 repository](https://github.com/
 
 Once you have a fork, you need to get a copy of the source code on your local computer. If you haven't used git before, I'd recommend starting with [smartgit](http://www.syntevo.com/smartgit/index.html), which is a nice GUI free for non-commercial use. You then need to `clone` your fork on your local computer, and make sure that you're in the `develop` branch.
 
-Next, you need to install my version of roxygen, the tool used to convert documentation comments into the Rd files, needed for R packages. This is easy with devtools:
+Next, you need to install my version of roxygen, the tool used to convert documentation comments into the Rd files, needed for R packages. You also need the development version of the `scales` package.  Installing both is easy with devtools:
 
     library(devtools)
     install_github("roxygen")
+    install_github("scales")
 
 Check that you're all set up by running
 

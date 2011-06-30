@@ -42,7 +42,8 @@ You can check everything is installed correctly with the `has_devel` function fr
 
 If everything is installed correctly, the function will print some output and then return `TRUE`.
 
-    After installing devtools from CRAN (version .2) you'll need to use devtools to upgrade to version .3
+After installing devtools from CRAN (version .2) you'll need to use devtools to upgrade to version .3
+    
     install_github("devtools")
 
 Restart R and re-check devtools with

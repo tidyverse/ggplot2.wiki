@@ -42,6 +42,14 @@ You can check everything is installed correctly with the `has_devel` function fr
 
 If everything is installed correctly, the function will print some output and then return `TRUE`.
 
+    After installing devtools from CRAN (version .2) you'll need to use devtools to upgrade to version .3
+    install_github("devtools")
+
+Restart R and re-check devtools with
+
+    library(devtools)
+    has_devel()
+
 Next, you'll need to fork a copy of the [ggplot2 repository](https://github.com/hadley/ggplot2/). A fork gives you your own version of all the ggplot2 source code - here you can make changes and them submit them to the ggplot2 development team for inclusion in the released version.
 
 Once you have a fork, you need to get a copy of the source code on your local computer. If you haven't used git before, I'd recommend starting with [smartgit](http://www.syntevo.com/smartgit/index.html), which is a nice GUI free for non-commercial use. You then need to `clone` your fork on your local computer, and make sure that you're in the `develop` branch.

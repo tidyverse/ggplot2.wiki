@@ -46,7 +46,7 @@ After installing devtools from CRAN (version .2) you'll need to use devtools to 
     
     install_github("devtools")
 
-Restart R and re-check devtools with
+Restart R and recheck devtools with
 
     library(devtools)
     has_devel()

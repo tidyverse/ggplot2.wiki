@@ -35,10 +35,21 @@ _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on 
              class = "options")
      }
 ```
-
-
-
-
+Comment: I like the axis ticks and text and panel border rectangle in more similar colour:
+so either 
+```
+theme_minimal_cb <- modifyList (theme_minimal (), 
+                                  list (panel.border = theme_rect(fill = NA, colour = "grey50")))
+theme_minimal_cb_L <- modifyList (theme_minimal (), 
+                                  list (axis.line = theme_segment (colour = "black")))
+```
+or (a very light version)
+```
+theme_minimal_light <- modifyList (theme_minimal (), 
+                                     list (axis.ticks = theme_segment (colour = "grey50"), 
+                                           axis.text.x = theme_text (colour = "grey33"), 
+                                           axis.text.y = theme_text (colour = "grey33")))
+```
 ### `theme_fullframe`
 _Maximize the plotting area so as to extend over the full viewport. Axis labels and titles are masked; this theme is therefore limited to special graphs such as images where full control over the image size is required (e.g. for alignment with other graphical elements)._
 

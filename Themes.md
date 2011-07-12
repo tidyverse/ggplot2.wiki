@@ -40,11 +40,10 @@ _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on 
 
 
 ### `theme_fullframe`
-_Maximize the plotting area so as to extend over the full viewport. Axis labels and titles are masked; this theme is therefore limited to special graphs such as images where full control over the image size is required (e.g. for alignment with other graphical elements)._
+_Maximize the plotting area so as to extend over the full viewport. Axis labels and titles are masked; this theme is therefore limited to special graphs such as images where full control over the image size is required (e.g. for alignment with other graphical elements).  See also the nothing theme below._
 
 ```
      theme_fullframe <- function(){
-     
        structure(list(legend.position = "none",
                       panel.background = theme_blank(),
                       panel.grid.major = theme_blank(),
@@ -57,16 +56,44 @@ _Maximize the plotting area so as to extend over the full viewport. Axis labels 
                       axis.title.x = theme_blank(),
                       axis.title.y = theme_blank(),
                       axis.ticks.length = unit(0,"null"),
-                      axis.ticks.margin = unit(0,"null")), class = "options")
-       
+                      axis.ticks.margin = unit(0,"null")
+       ), class = "options")       
      }
 ```
 
 
 
 
+### `theme_nothing`
+_Almost identical to the fullframe theme, this theme also adjusts margins so that the plot extends to the edges of the viewport._
+
+```
+theme_nothing <- function (base_size = 12){
+  structure(list(
+    axis.line = theme_blank(), 
+    axis.text.x = theme_blank(), 
+    axis.text.y = theme_blank(),
+    axis.ticks = theme_blank(), 
+    axis.title.x = theme_blank(), 
+    axis.title.y = theme_blank(), 
+    axis.ticks.length = unit(0, "lines"), 
+    axis.ticks.margin = unit(0, "lines"), 
+    legend.position = "none", 
+    panel.background = theme_blank(), 
+    panel.border = theme_blank(), 
+    panel.grid.major = theme_blank(), 
+    panel.grid.minor = theme_blank(), 
+    panel.margin = unit(0, "lines"), 
+    plot.background = theme_blank(), 
+    plot.margin = unit(c(-1.5, -1.5, -1.5, -1.5), "lines")
+  ), class = "options")
+}
+```
+
+
+
 ### `theme_black`
-_black theme for black background presentations.  note that using this typically involves changing the colour/fill aesthetics for viewing._
+_A black theme for black background presentations.  Note that using this typically involves changing the colour/fill aesthetics for viewing._
 
 ```
 theme_black <- function (base_size = 12){

@@ -60,3 +60,7 @@ S. Vuilleumier, B. M. Bolker, and O. Lévêque. 2010. [[Effects of colonization 
 J. J. Horton. [The condition of the turking class: Are online employers fair and honest?](http://arxiv.org/abs/1001.1172)  2010.
 
 Sharad Goel, Jake M. Hofman, Sébastien Lahaie, David M. Pennock. [P
+
+## Chemistry
+C. Beleites; K. Geiger; M. Kirsch; S. B. Sobottka; G. Schackert & R. Salzer: [Raman spectroscopic grading of astrocytoma tissues: using soft reference information.](http://www.springerlink.com/content/5020361378260270/)
+Anal Bioanal Chem, 400, 2801-2816 (2011). doi: 10.1007/s00216-011-4985-4

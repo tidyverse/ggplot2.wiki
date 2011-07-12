@@ -25,6 +25,8 @@ The data itself cannot yet be made publicly available.
 == Background of the Work
 
 The background of this work is the classification of tumour tissues using their [[Raman-Spectra|http://en.wikipedia.org/wiki/Raman_spectroscopy]]. 
+A detailed discussion can be found in [[C. Beleites et al.: Raman spectroscopic grading of astrocytoma tissues: using soft reference information, Anal Bioanal Chem, 400, 2801-2816 (2011) |http://www.springerlink.com/content/5020361378260270/]].
+
 [[Gliomas|http://en.wikipedia.org/wiki/Glioma]] are the most frequent brain tumours, and [[astrocytomas|http://en.wikipedia.org/wiki/Astroytoma]] are their largest subgroup. These tumours are treated by surgery. However, the exact borders of the tumour are hardly visible. Thus the need for new tools that help the surgeon to find the tumour border. A grading scheme is given by the World Health Organization (WHO).
 
 From a surgical point of view, three classes are of interest:
@@ -382,6 +384,7 @@ However,  the classes are quite overlapping even if only the spectra with hard r
 Bioanalytische Chemie,\\
 Technische Universität Dresden,\\
 Dresden/Germany, \\
+
 and
 
 Dipartimento dei Materiali e delle Risorse Naturali,\\

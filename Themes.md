@@ -40,35 +40,10 @@ _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on 
 
 
 ### `theme_fullframe`
-_Maximize the plotting area so as to extend over the full viewport. Axis labels and titles are masked; this theme is therefore limited to special graphs such as images where full control over the image size is required (e.g. for alignment with other graphical elements).  See also the nothing theme below._
+_Maximize the plotting area so as to extend over the full viewport. Axis labels and titles are masked; this theme is therefore limited to special graphs such as images where full control over the image size is required (e.g. for alignment with other graphical elements)._
 
 ```
-     theme_fullframe <- function(){
-       structure(list(legend.position = "none",
-                      panel.background = theme_blank(),
-                      panel.grid.major = theme_blank(),
-                      panel.grid.minor = theme_blank(),
-                      panel.margin = unit(0,"null"),
-                      plot.margin = rep(unit(0,"null"),4),
-                      axis.ticks = theme_blank(),
-                      axis.text.x = theme_blank(),
-                      axis.text.y = theme_blank(),
-                      axis.title.x = theme_blank(),
-                      axis.title.y = theme_blank(),
-                      axis.ticks.length = unit(0,"null"),
-                      axis.ticks.margin = unit(0,"null")
-       ), class = "options")       
-     }
-```
-
-
-
-
-### `theme_nothing`
-_Almost identical to the fullframe theme, this theme also adjusts margins so that the plot extends to the edges of the viewport._
-
-```
-theme_nothing <- function (base_size = 12){
+theme_fullframe <- function (base_size = 12){
   structure(list(
     axis.line = theme_blank(), 
     axis.text.x = theme_blank(), 

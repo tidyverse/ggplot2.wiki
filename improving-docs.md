@@ -31,18 +31,13 @@ Firstly, you need to make sure you're set up to develop packages. This is platfo
 
 You can check everything is installed correctly with the `has_devel` function from the `devtools` package.  You'll also need this for other development tasks, so install it and check that you're good to go:
 
-    install.packages("devtools")
-    # On windows
-    install.packages("RCurl", repos = "http://www.stats.ox.ac.uk/pub/RWin/")
-    # On other platforms
-    install.packages("RCurl")
-    
+    install.packages(c("devtools", "RCurl"))    
     library(devtools)
     has_devel()
 
 If everything is installed correctly, the function will print some output and then return `TRUE`.
 
-After installing devtools from CRAN (version .2) you'll need to use devtools to upgrade to version .3
+After installing devtools from CRAN (version .3) you'll need to use devtools to upgrade to the development version:
     
     install_github("devtools")
 
@@ -55,10 +50,10 @@ Next, you'll need to fork a copy of the [ggplot2 repository](https://github.com/
 
 Once you have a fork, you need to get a copy of the source code on your local computer. If you haven't used git before, I'd recommend starting with [smartgit](http://www.syntevo.com/smartgit/index.html), which is a nice GUI free for non-commercial use. You then need to `clone` your fork on your local computer, and make sure that you're in the `develop` branch.
 
-Next, you need to install my version of roxygen, the tool used to convert documentation comments into the Rd files, needed for R packages. You also need the development version of the `scales` package.  Installing both is easy with devtools:
+Next, you need to install the development version of roxygen, the tool used to convert documentation comments into the Rd files needed for R packages. You also need the `scales` package which is not yet on CRAN.  Installing both is easy with devtools:
 
     library(devtools)
-    install_github("roxygen")
+    install_github("roxygen", "klutometis")
     install_github("scales")
 
 Check that you're all set up by running

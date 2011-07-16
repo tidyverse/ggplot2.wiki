@@ -2,8 +2,10 @@ Proposed themes and theme enhancements.
 
 ## enhancements
 
-
 ## themes
+
+![comparison themes](http://imgur.com/VrWIU.png)
+
 ### `theme_minimal`
 _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on the data glyphs. It also serves to facilitate post-processing in graphic design software (Illustrator, Inkscape)_
 
@@ -80,8 +82,6 @@ theme_fullframe <- function (base_size = 12){
 }
 ```
 
-
-
 ### `theme_black`
 _A black theme for black background presentations.  Note that using this typically involves changing the colour/fill aesthetics for viewing._
 
@@ -123,5 +123,30 @@ theme_black <- function (base_size = 12){
 }
 ```
 
+----
 
+## Comparison of themes
+
+```
+    themes.list <- list("theme_grey", "theme_bw", "theme_minimal" , "theme_black" ,
+                        "theme_fullframe")
+
+    mdf <- data.frame(x <- seq(0, 10), y=rnorm(x), 
+                      f=factor(rep(letters[1:2], each=3, length=length(x))))
+
+    p <- qplot(x, y, data=mdf, colour=f, geom=c("line", "point")) 
+
+
+     all.themes <- lapply(themes.list,
+                          function(.t) {gTree(children=gList(ggplotGrob(p + get(.t)()),
+                                              rectGrob()))})
+
+    library(gridExtra)
+    library(imguR)
+
+    imguR(width=10, height=10)
+    do.call(grid.arrange, c(all.themes, list(clip=TRUE)))
+    cat(dev.off())
+
+```
 

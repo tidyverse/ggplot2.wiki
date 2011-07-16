@@ -2,9 +2,10 @@ Proposed themes and theme enhancements.
 
 ## enhancements
 
+
 ## themes
 
-![comparison themes](http://i.imgur.com/gs9Zz.png)
+![comparison themes](http://i.imgur.com/bggWP.png)
 
 ### `theme_minimal`
 _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on the data glyphs. It also serves to facilitate post-processing in graphic design software (Illustrator, Inkscape)_
@@ -145,7 +146,9 @@ mdf <- data.frame(x <- seq(0, 10), y=rnorm(x),
 
 ## test with facets 
 ## p <- qplot(x, y, data=mdf, colour=f, geom=c("line", "point"), facets=f~.) 
-p <- qplot(x, y, data=mdf, colour=f, geom=c("line", "point")) 
+p <- qplot(x, y, data=mdf, colour=f, geom=c("line", "point")) +
+  scale_x_continuous(expand=c(0,0))+
+  scale_y_continuous(expand=c(0,0))
 
 
 all.themes <- lapply(themes.list, function(.t) {

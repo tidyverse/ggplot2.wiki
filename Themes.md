@@ -4,7 +4,7 @@ Proposed themes and theme enhancements.
 
 ## themes
 
-![comparison themes](http://i.imgur.com/6hKlX.png)
+![comparison themes](http://i.imgur.com/gs9Zz.png)
 
 ### `theme_minimal`
 _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on the data glyphs. It also serves to facilitate post-processing in graphic design software (Illustrator, Inkscape)_
@@ -45,22 +45,22 @@ Comment: I like the axis ticks and text and panel border rectangle in more simil
 so either 
 ```
 theme_minimal_cb <- function (base_size = 12, base_family = "", ...){
-modifyList (theme_minimal (base_size = base_size, base_family =
-base_family), list (panel.border = theme_rect(fill = NA, colour = "grey50")))
+  modifyList (theme_minimal (base_size = base_size, base_family = base_family),
+              list (panel.border = theme_rect(fill = NA, colour = "grey50")))
 }
+
 theme_minimal_cb_L <- function (base_size = 12, base_family = "", ...){
-modifyList (theme_minimal (base_size = base_size, base_family =
-base_family), list (axis.line = theme_segment (colour = "black")))
+  modifyList (theme_minimal (base_size = base_size, base_family = base_family),
+              list (axis.line = theme_segment (colour = "black")))
 }
 ```
 or (a very light version)
 ```
 theme_minimal_light <- function (base_size = 12, base_family = "", ...){
-modifyList (theme_minimal (base_size = base_size, base_family =
-base_family), 
-                                     list (axis.ticks = theme_segment (colour = "grey50"), 
-                                           axis.text.x = theme_text (colour = "grey33"), 
-                                           axis.text.y = theme_text (colour = "grey33")))
+  modifyList (theme_minimal (base_size = base_size, base_family = base_family), 
+              list (axis.ticks = theme_segment (colour = "grey50"), 
+                    axis.text.x = theme_text (colour = "grey33"), 
+                    axis.text.y = theme_text (colour = "grey33")))
 }
 ```
 ### `theme_fullframe`
@@ -135,30 +135,32 @@ theme_black <- function (base_size = 12){
 ## Comparison of themes
 
 ```
-     themes.list <- list("theme_grey", "theme_bw", "theme_minimal" , "theme_black" ,
-                        "theme_fullframe")
+themes.list <- list("theme_grey", "theme_black", "theme_bw", "theme_fullframe",
+                    "theme_minimal", "theme_minimal_cb",
+                    "theme_minimal_cb_L","theme_minimal_light"
+                    )
      
-     mdf <- data.frame(x <- seq(0, 10), y=rnorm(x), 
-                       f=factor(rep(letters[1:2], each=3, length=length(x))))
-     
-     ## test with facets 
-     ## p <- qplot(x, y, data=mdf, colour=f, geom=c("line", "point"), facets=f~.) 
-     p <- qplot(x, y, data=mdf, colour=f, geom=c("line", "point")) 
-     
-     
-     all.themes <- lapply(themes.list,
-                          function(.t) {gTree(children=gList(ggplotGrob(p + get(.t)()),
-                                                rectGrob(),
-                                                textGrob(bquote(italic(.(.t))),
-                                                         y=1, vjust=1.2, gp=gpar(col="grey"))))})
-     
-     library(gridExtra)
-     library(imguR)
-     
-     imguR(width=10, height=10)
-     do.call(grid.arrange, c(all.themes, list(clip=TRUE)))
-     cat(dev.off())
+mdf <- data.frame(x <- seq(0, 10), y=rnorm(x), 
+                  f=factor(rep(letters[1:2], each=3, length=length(x))))
 
+## test with facets 
+## p <- qplot(x, y, data=mdf, colour=f, geom=c("line", "point"), facets=f~.) 
+p <- qplot(x, y, data=mdf, colour=f, geom=c("line", "point")) 
+
+
+all.themes <- lapply(themes.list, function(.t) {
+  gTree(children=gList(ggplotGrob(p + get(.t)()),
+          rectGrob(),
+          textGrob(bquote(italic(.(.t))),
+                   y=1, vjust=1.2, gp=gpar(col="grey"))))
+})
+
+library(gridExtra)
+library(imguR)
+
+imguR(width=8, height=16)
+do.call(grid.arrange, c(all.themes, list(ncol=2)))
+cat(dev.off())
 
 ```
 

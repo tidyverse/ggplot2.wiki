@@ -4,7 +4,7 @@ Proposed themes and theme enhancements.
 
 ## themes
 
-![comparison themes](http://imgur.com/VrWIU.png)
+![comparison themes](http://i.imgur.com/VrWIU.png)
 
 ### `theme_minimal`
 _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on the data glyphs. It also serves to facilitate post-processing in graphic design software (Illustrator, Inkscape)_

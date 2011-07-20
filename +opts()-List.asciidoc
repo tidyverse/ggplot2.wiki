@@ -22,9 +22,12 @@ This page presents the list of available options for fine tuning a ggplot2 graph
 * legend.key.width (unit)
 * legend.text (text)
 * legend.title (text)
+* legend.title.align (?)
 * legend.position (?) 
 * legend.justification (?)
 * legend.direction (?)
+* legend.box (?)
+
 
 = Graph/Panel Attributes
 [[ usage examples | Graph-Panel-Attributes]]

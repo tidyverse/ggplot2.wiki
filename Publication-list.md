@@ -32,6 +32,9 @@ Baptiste Auguié, José Lorenzo Alonso-Gómez, Andrés Guerrero-Martínez, and L
 J. Phys. Chem. Lett., 2, pp 846–851 (2011)
 
 ## Biology
+
+J.H. Koschwanez, K.R. Foster, A.W. Murray. Sucrose Utilization in Budding Yeast as a Model for the Origin of Undifferentiated Multicellularity. PLoS Biology 9(8): e1001122, 2011.
+
 S. Bruckner, L. Wang, R. Yuan, P. Haaland, and A. Gaur. Flow-Based Combinatorial Antibody Profiling: An Integrated
 Approach to Cell Characterization. Flow Cytometry Protocols, Methods in Molecular Biology, vol. 699, T. S. Hawley and
 Robert G. Hawley (eds.), Springer. 97-118, 2010.

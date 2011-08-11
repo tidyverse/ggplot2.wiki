@@ -28,11 +28,13 @@ On this page are listed some wish-lists for ggplot2.
 
 ## Themes
 
-see https://github.com/hadley/ggplot2/wiki/Themes
+see also https://github.com/hadley/ggplot2/wiki/Themes
 
 ## Integration with other graphic packages
 
-- facilitate 
+- facilitate navigation to viewports and use of native units
+
+- allow switching off clipping to move graphical elements outside the plotting region
 
 ## New plot types
 

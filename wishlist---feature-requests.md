@@ -8,7 +8,7 @@ On this page are listed some wish-lists for ggplot2.
 
 - horizontal versions of all geoms which are not not x/y symmetric: geom_area, [geom_bar](http://groups.google.com/group/ggplot2/browse_frm/thread/583fcfdced24b483/8e729889f97712b3?tvc=1#8e729889f97712b3), geom_boxplot, geom_crossbar, geom_density, geom_freqpoly, geom_histogram, [geom_pointrange](http://code.google.com/p/ggextra/source/browse/trunk/R/geom_hpointrange.r), [geom_linerange](http://code.google.com/p/ggextra/source/browse/trunk/R/geom_hlinerange.r), geom_quantile, geom_ribbon, and geom_smooth.
 
-## general infrastructure
+## General infrastructure
 
 - should themes affect the default colour and fill scales? (e.g. a black and white theme could set the default scales to grey)
 
@@ -20,7 +20,7 @@ On this page are listed some wish-lists for ggplot2.
 
 - Complete horizontal/vertical agnosticism.  Anything that can be done on the x-axis can just as easily be done on the y-axis.  This would eliminate the need for `coord_flip()` and the [headaches](https://github.com/hadley/ggplot2/issues/search?q=coord_flip) it causes. Some details of what this entails are listed in stats and geoms.
 
-## facets
+## Facets
 
 - ability to specify independently the limits, tick marks, and labels of each panel
 
@@ -59,10 +59,10 @@ see also https://github.com/hadley/ggplot2/wiki/Themes
 
 ## New positions
 
- - [position_dynamic](http://stackoverflow.com/questions/6996538/dynamic-position-for-ggplot2-objects-especially-geom-text)
+- [position_dynamic](http://stackoverflow.com/questions/6996538/dynamic-position-for-ggplot2-objects-especially-geom-text)
 
- - deterministic `position_jitter` so that two geoms with the same set of starting points get jittered to the same locations (say a point and errorbar, or point and text)
+- deterministic `position_jitter` so that two geoms with the same set of starting points get jittered to the same locations (say a point and errorbar, or point and text)
 
- - `position_beeswarm`, [discussed on the mailing list](http://groups.google.com/group/ggplot2/browse_thread/thread/f3081a38ddfe54b1)
+- `position_beeswarm`, [discussed on the mailing list](http://groups.google.com/group/ggplot2/browse_thread/thread/f3081a38ddfe54b1)
 
- - dodging in the vertical direction: [mailing list discussion](http://groups.google.com/group/ggplot2/browse_thread/thread/896a239293227116/)
+- dodging in the vertical direction: [mailing list discussion](http://groups.google.com/group/ggplot2/browse_thread/thread/896a239293227116/)

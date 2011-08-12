@@ -64,3 +64,5 @@ see also https://github.com/hadley/ggplot2/wiki/Themes
  - deterministic `position_jitter` so that two geoms with the same set of starting points get jittered to the same locations (say a point and errorbar, or point and text)
 
  - `position_beeswarm`, [discussed on the mailing list](http://groups.google.com/group/ggplot2/browse_thread/thread/f3081a38ddfe54b1)
+
+ - dodging in the vertical direction: [mailing list discussion](http://groups.google.com/group/ggplot2/browse_thread/thread/896a239293227116/)

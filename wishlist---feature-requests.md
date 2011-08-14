@@ -8,6 +8,8 @@ On this page are listed some wish-lists for ggplot2.
 
 - horizontal versions of all geoms which are not not x/y symmetric: geom_area, [geom_bar](http://groups.google.com/group/ggplot2/browse_frm/thread/583fcfdced24b483/8e729889f97712b3?tvc=1#8e729889f97712b3), geom_boxplot, geom_crossbar, geom_density, geom_freqpoly, geom_histogram, [geom_pointrange](http://code.google.com/p/ggextra/source/browse/trunk/R/geom_hpointrange.r), [geom_linerange](http://code.google.com/p/ggextra/source/browse/trunk/R/geom_hlinerange.r), geom_quantile, geom_ribbon, and geom_smooth.
 
+ - geom_dotplot (Cleveland).  The current hack with geom_point just doesn't cut it.
+
 ## General infrastructure
 
 - should themes affect the default colour and fill scales? (e.g. a black and white theme could set the default scales to grey)

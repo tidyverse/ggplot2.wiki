@@ -10,7 +10,7 @@ Proposed themes and theme enhancements.
 ### `theme_minimal`
 _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on the data glyphs. It also serves to facilitate post-processing in graphic design software (Illustrator, Inkscape)_
 
-```
+```r
      theme_minimal <- function (base_size = 12, base_family = "") 
      {
          structure(list(axis.line = theme_blank(), axis.text.x = theme_text(family = base_family, 
@@ -44,7 +44,8 @@ _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on 
 ```
 Comment: I like the axis ticks and text and panel border rectangle in more similar colour:
 so either 
-```
+
+```r
 theme_minimal_cb <- function (base_size = 12, base_family = "", ...){
   modifyList (theme_minimal (base_size = base_size, base_family = base_family),
               list (panel.border = theme_rect(fill = NA, colour = "grey50")))
@@ -56,7 +57,8 @@ theme_minimal_cb_L <- function (base_size = 12, base_family = "", ...){
 }
 ```
 or (a very light version)
-```
+
+```r
 theme_minimal_light <- function (base_size = 12, base_family = "", ...){
   modifyList (theme_minimal (base_size = base_size, base_family = base_family), 
               list (axis.ticks = theme_segment (colour = "grey50"), 
@@ -67,7 +69,7 @@ theme_minimal_light <- function (base_size = 12, base_family = "", ...){
 ### `theme_fullframe`
 _Maximize the plotting area so as to extend over the full viewport. Axis labels and titles are masked; this theme is therefore limited to special graphs such as images where full control over the image size is required (e.g. for alignment with other graphical elements)._
 
-```
+```r
 theme_fullframe <- function (base_size = 12){
   structure(list(
     axis.line = theme_blank(), 
@@ -93,7 +95,7 @@ theme_fullframe <- function (base_size = 12){
 ### `theme_black`
 _A black theme for black background presentations.  Note that using this typically involves changing the colour/fill aesthetics for viewing._
 
-```
+```r
 theme_black <- function (base_size = 12){
   structure(list(
     axis.line = theme_blank(), 
@@ -135,7 +137,7 @@ theme_black <- function (base_size = 12){
 
 ## Comparison of themes
 
-```
+```r
 themes.list <- list("theme_grey", "theme_black", "theme_bw", "theme_fullframe",
                     "theme_minimal", "theme_minimal_cb",
                     "theme_minimal_cb_L","theme_minimal_light"

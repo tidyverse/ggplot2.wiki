@@ -1,6 +1,6 @@
 # Improving the ggplot2 documentation
 
-Thanks being for being interested in improving ggplot2!  To get started, you first need to have a github account, so before you get started, make sure to [sign up for a free account](https://github.com/signup/free).
+Thanks for being interested in improving ggplot2!  To get started, you first need to have a github account, so before you get started, make sure to [sign up for a free account](https://github.com/signup/free).
 
 There are two ways to contribute, described below:
 

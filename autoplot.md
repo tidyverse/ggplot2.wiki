@@ -31,6 +31,8 @@ If a package which defines these specific data structures also defines `fortify`
 
 * S4 classes?
 * What should the convention be if the data structure can not be well represented by a single `data.frame`, but rather by a set of `data.frame`s?
+ * a list of data.frames *pro:* natural R idiom for collecting two or more things; *con:* breaks the return value convention for `fortify`
+ * a "block diagonal" `data.frame` - that is, a single `data.frame` that has columns which are the combination of all the columns in all the individual `data.frame`s, but only one set of columns are filled in at a time. *pros:* is a `data.frame`, which `fortify` is supposed to return; easy to create given the separate `data.frame`s -- just `plyr::rbind.fill` them. *con:* inelegant as a data structure; wasteful of space
 * What should package naming conventions be?
 * Extends vs depends?
 * How much should `autoplot` take extra parameters to define variations on standard plot? example: triangle versus square lines in `ggdendro`. Should the `fortify` function pull out all possible data so that any version can be plotted?

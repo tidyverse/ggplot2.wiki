@@ -1,4 +1,6 @@
-# autoplot
+**NOTE: This is still a discussion and nothing is final.**
+
+# Summary
 
 `autoplot` is an idiom for creating complete `ggplot` graphs that are appropriate for specific types of data first introduced in version 0.9.0. `ggplot2` does not provide any useful methods, but declares the S3 generic for other packages to extend
 

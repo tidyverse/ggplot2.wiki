@@ -1,4 +1,3 @@
-
 # autoplot
 **NOTE: This is still a discussion and nothing is final.**
 
@@ -8,7 +7,7 @@
 
 # Rationale
 
-`ggplot` provides a framework for creating plots based on starting with data, mapping data to aesthetics, scaling the data and aesthetics, and providing a theming system for controlling plot appearance.  At the same time, many packages which create specific data structures, typically S3 or S4 objects, and provide `plot` methods to graphically display them based, typically, on base graphics.  These default plots implement appropriate conventions for the type of data plotted.  A layer that is missing is the ability to create a standard plot using `ggplot` so that it can be further adjusted by setting scales, themes, etc. `autoplot` aims to fill this niche.  However, the design should not be so rigid as to make adaptation impossible; a strength of `ggplot` is the ability to rearrange data presentation in different ways for different needs.
+`ggplot` provides a framework for creating plots based on starting with data, mapping data to aesthetics, scaling the data and aesthetics, and providing a theming system for controlling plot appearance.  At the same time, many packages which create specific data structures, typically S3 or S4 objects, provide `plot` methods to graphically display them based, typically, on base graphics.  These default plots implement appropriate conventions for the type of data plotted.  A layer that is missing is the ability to create a standard plot using `ggplot` so that it can be further adjusted by setting scales, themes, etc. `autoplot` aims to fill this niche.  However, the design should not be so rigid as to make adaptation impossible; a strength of `ggplot` is the ability to rearrange data presentation in different ways for different needs.
 
 # Best practices
 

@@ -42,6 +42,9 @@ If a package which defines these specific data structures also defines `fortify`
 
 # Case studies / example implementations
 
+These are examples of packages or functions which create complete graphics of specific data types using ggplot, whether or not they use the autoplot mechanism.
+
 * Original discussion was based on http://stackoverflow.com/questions/7098830/bad-idea-ggplotting-an-s3-class-object which had discussion of linear regression model diagnostics and an example of trees.
 * ggdendro ([CRAN page](http://cran.r-project.org/web/packages/ggdendro/index.html)) ([GitHub repo](https://github.com/andrie/ggdendro)): does not implement in this way (as of 0.0-7), but has many of the pieces and some of the separation. Could be expanded/adapted if conventions are settled on.
+* granovaGG ([CRAN page](http://cran.r-project.org/web/packages/granovaGG/index.html)): first release September 4, 2011. 
 * Survival curves: I ([BrianDiggs](https://github.com/BrianDiggs)) have some code that creates Kaplan-Meier curves from `survfit` objects, but it needs work; partially, I was wondering about a framework such as this.

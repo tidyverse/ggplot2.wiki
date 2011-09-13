@@ -3,6 +3,8 @@ This page lists publications using `ggplot2` in their graphics.
 
 ## Psychology
 
+Takahashi, K., & Watanabe, K. (In press) Visual and Auditory Influence on Perceptual Stability in Visual Competition. Seeing and Perceiving. [http://www.ncbi.nlm.nih.gov/pubmed/21902880](http://www.ncbi.nlm.nih.gov/pubmed/21902880)
+
 Takahashi K, Niimi R, Watanabe K, 2010, "Illusory motion induced by blurred red – blue edges" Perception 39(12) 1678 – 1680 
 <a href="http://www.perceptionweb.com/abstract.cgi?id=p6811">http://www.perceptionweb.com/abstract.cgi?id=p6811</a>
 

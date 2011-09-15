@@ -111,10 +111,6 @@ This is meant to provided references to high quality works on visualizing data. 
 * Kaiser Fung. *junkcharts* (a blog that discusses charts and graphs).  
 [[Link|http://junkcharts.typepad.com/]]
 
-* Carl J. Schwarz.  Some notes on graphs from a statistics course.  
-[[Link|http://www.stat.sfu.ca/~cschwarz/Stat-201/Handouts/node8.html]]
-
-
 <!--
 This is a list of books, articles, and blogs about visualizing data.  My hope is that it will provide references to serious discussions of how best to visualize data and use graphs as a clear and effective means of communication.  Ideally, these would be based off of theory and empirical evidence.
 

@@ -101,4 +101,66 @@ geom_hline(aes(yintercept=t5), colour ='DarkRed', size=2)+
 geom_errorbar(data=dat.tgg817b, aes(x=x5, y=y5, ymin= y5min, ymax= y5max), width = 3, colour='DarkRed')+
 coord_cartesian(ylim=c(4094,4101), wise=TRUE)
 
+require(plyr)
+ require(ggplot2)
+ 
+example<-structure(list(x = c(11.3, 8, 6, 4, 2, 1, 11.3, 8, 6, 4, 2, 1, 
+11.3, 8, 6, 4, 2, 1, 11.3, 8, 6, 4, 2, 1, 11.3, 8, 6, 4, 2, 1, 
+11.3, 8, 6, 4, 2, 1, 11.3, 8, 6, 4, 2, 1, 11.3, 8, 6, 4, 2, 1, 
+11.3, 8, 6, 4, 2, 1, 11.3, 8, 6, 4, 2, 1, 11.3, 8, 6, 4, 2, 1, 
+11.3, 8, 6, 4, 2, 1), y = c(6.8, 6.4, 6.3, 5.9, 5.8, 5.5, 6.2, 
+6, 5.9, 5.8, 5.7, 5.6, 3.2, 3.7, 4.1, 4.5, 4.9, 5.6, 5.4, 5.1, 
+5.2, 5, 5.6, 5.6, 6.5, 6.4, 6.3, 5.8, 5.6, 5.5, 6, 6, 5.9, 5.8, 
+5.7, 5.6, 4, 4.1, 4.3, 4.5, 4.8, 5.4, 5.4, 5.1, 5.2, 5, 5.6, 
+5.6, 6.4, 6.2, 6.1, 5.8, 5.6, 5.5, 6.2, 6, 5.9, 5.8, 5.7, 5.6, 
+3.2, 3.7, 4.1, 4.5, 4.9, 5.6, 5.4, 5.1, 5.2, 5, 5.6, 5.6), excipient = structure(c(4L, 
+4L, 4L, 4L, 4L, 4L, 1L, 1L, 1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 2L, 
+2L, 3L, 3L, 3L, 3L, 3L, 3L, 4L, 4L, 4L, 4L, 4L, 4L, 1L, 1L, 1L, 
+1L, 1L, 1L, 2L, 2L, 2L, 2L, 2L, 2L, 3L, 3L, 3L, 3L, 3L, 3L, 4L, 
+4L, 4L, 4L, 4L, 4L, 1L, 1L, 1L, 1L, 1L, 1L, 2L, 2L, 2L, 2L, 2L, 
+2L, 3L, 3L, 3L, 3L, 3L, 3L), .Label = c("A", "B", "C", "none"
+), class = "factor"), pH = structure(c(1L, 1L, 1L, 1L, 1L, 1L, 
+1L, 1L, 2L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 1L, 
+1L, 1L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 
+3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 3L, 4L, 4L, 4L, 4L, 4L, 4L, 
+4L, 4L, 4L, 4L, 4L, 4L, 4L, 4L, 4L, 4L, 4L, 4L, 4L, 4L, 4L, 4L, 
+4L, 4L), .Label = c("5.5", "5.5S", "6", "6.5"), class = "factor")), .Names = c("x", 
+"y", "excipient", "pH"), class = "data.frame", row.names = c(NA, 
+-72L))
+
+model.example<-dlply(example, .(excipient, pH), function(X) lm(y~x, data=X))
+
+model.coef<-ldply(model.example, function(model) {
+		c(
+			b = coef(model)[1]
+			, m = coef(model)[2]
+			, r2 = summary(model)$r.squared
+			)
+	})
+
+#renames columns, not sure why ddply isn't outputting correctly
+colnames(model.coef)[3:4]<-c("b", "m")
+
+#Build your expressions
+model.coef<-ddply(model.coef, .(excipient, pH), transform, eq =
+as.character(as.expression(substitute(italic(y) == m %.% italic(x) + b*","~~italic(r)^2~"="~r2,
+		list(
+		b = format(b, digits = 3),
+		m = format(m, digits = 4),
+		r2 = format(r2, digits = 3)
+		)
+		)))
+, .progress="text")
+
+#plot
+ggplot(data=example, aes(x=x, y=y)) +
+geom_point(size = 3) +
+stat_smooth(method="lm", se=TRUE) +
+facet_grid(excipient ~ pH) +
+theme_bw()+
+geom_text(data=model.coef, aes(x=Inf, y=-Inf, label=eq),
+colour="black", parse = TRUE, hjust=1, vjust=0, size=2)
+
+
+
 ```

@@ -3,7 +3,10 @@ This page lists publications using `ggplot2` in their graphics.
 
 ## Psychology
 
-Takahashi, K., & Watanabe, K. (In press) Visual and Auditory Influence on Perceptual Stability in Visual Competition. Seeing and Perceiving. [http://www.ncbi.nlm.nih.gov/pubmed/21902880](http://www.ncbi.nlm.nih.gov/pubmed/21902880)
+Takahashi, K., Fukuda, H., Ikeda, H., Doi, H., Watanabe, K., Ueda, K., & Shinohara, K. (2011). Roles of the upper and lower bodies in direction discrimination of point-light walkers Journal of vision, 11(14), 1–13. doi:10.1167/11.14.8
+[full text (open access)](http://www.journalofvision.org/content/11/14/8.full?sid=053981dc-5c0e-45cc-abec-3e7c51f126f7)
+
+Takahashi, K., & Watanabe, K. (2011) Visual and Auditory Influence on Perceptual Stability in Visual Competition. Seeing and Perceiving, 24(6), 545-564. [http://www.ncbi.nlm.nih.gov/pubmed/21902880](http://www.ncbi.nlm.nih.gov/pubmed/21902880)
 
 Takahashi K, Niimi R, Watanabe K, 2010, "Illusory motion induced by blurred red – blue edges" Perception 39(12) 1678 – 1680 
 <a href="http://www.perceptionweb.com/abstract.cgi?id=p6811">http://www.perceptionweb.com/abstract.cgi?id=p6811</a>

@@ -43,6 +43,7 @@ h2. Tips and tricks
 
 h2. Enhancing ggplot2
 
+* [[Developing ggplot2 using github]]
 * [[Creating a new geom]]
 * [[Editing raw Grid objects from a ggplot]]
 * [[ggExtra]]

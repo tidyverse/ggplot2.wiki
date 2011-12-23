@@ -1,4 +1,4 @@
-# Developing ggplot2 with github
+# Developing ggplot2 using github
 
 # Basic setup
 

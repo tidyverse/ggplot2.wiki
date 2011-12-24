@@ -8,6 +8,7 @@
 
 ```
 git clone git@github.com:myname/ggplot2.git
+cd ggplot2
 ```
 
 Once you've done that, you'll probably want to add Hadley's repository as a remote repository

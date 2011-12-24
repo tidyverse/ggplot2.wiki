@@ -18,6 +18,8 @@ Once you've cloned the repo, you can branch, change, and commit. You just won't 
 
 # Basic setup
 
+If you want to do development on ggplot2 and share the changes with other people, you'll have to set up an account on GitHub.
+
 * [Set up an account](https://github.com/) on GitHub and set up ssh keys as described in their instructions.
 * Make a fork of [Hadley's repository](https://github.com/hadley/ggplot2) by clicking the Fork button in the upper right. Fore more info, see the [GitHub page](http://help.github.com/fork-a-repo/) on forking.)
 * Clone your GitHub repository to your local computer (change `myname` to your account name):
@@ -161,7 +163,7 @@ If you pushed a branch to GitHub but it's no longer needed there, you can remove
 git push origin :mybranch
 ```
 
-# Set up your shell to show you the current branch
+# Set up your shell to show the current branch
 
 
 You can view your current branch right at the command prompt, like this:

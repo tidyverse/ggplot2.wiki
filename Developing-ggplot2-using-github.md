@@ -18,10 +18,10 @@ Once you've cloned the repo, you can branch, change, and commit. You just won't 
 
 # Basic setup
 
-If you want to do development on ggplot2 and share the changes with other people, you'll have to set up an account on GitHub.
+If you want to do development on ggplot2 and share the changes with other people, you'll have to set up an account on GitHub. You'll make a fork of Hadley's repository and store it on GitHub. You'll also make a copy of your repository on your local machine.
 
 * [Set up an account](https://github.com/) on GitHub and set up ssh keys as described in their instructions.
-* Make a fork of [Hadley's repository](https://github.com/hadley/ggplot2) by clicking the Fork button in the upper right. Fore more info, see the [GitHub page](http://help.github.com/fork-a-repo/) on forking.)
+* Make a fork of [Hadley's repository](https://github.com/hadley/ggplot2) by clicking the Fork button in the upper right. For more info, see the [GitHub page](http://help.github.com/fork-a-repo/) on forking.)
 * Clone your GitHub repository to your local computer (change `myname` to your account name):
 
 ```
@@ -29,16 +29,14 @@ git clone git@github.com:myname/ggplot2.git
 cd ggplot2
 ```
 
-Once you've done that, you'll probably want to add Hadley's repository as a remote repository
-
-* Add Hadley's repository as a remote repository:
+Once you've done that, you'll probably want to add Hadley's repository as a remote repository:
 
 ```
 git remote add hadley git://github.com/hadley/ggplot2.git
 git fetch hadley
 ```
 
-Now on your local machine you have two remote repositories: `origin` (the default), which is your personal ggplot2 repo at GitHub, and `hadley` which is Hadley's. You'll be able to push changes to your own repository only.
+Now on your local machine you have the local repository and two remote repositories: `origin` (the default), which is your personal ggplot2 repo at GitHub, and `hadley` which is Hadley's. You'll be able to push changes to your own repository only.
 
 
 
@@ -62,7 +60,7 @@ git checkout -b myfix
 
 To check what branch you're currently on, run `git branch`.
 
-Now you can make your changes and commit them to this branch on your local repository. If you decide you want to start over, you can just rename or delete your working branch, check out `hadley/master` again, and  begin anew.
+Now you can make your changes and commit them to this branch on your local repository. If you decide you want to start over, you can just check out `hadley/master` again, make a new branch, and begin anew.
 
 When you feel like sharing your changes, push them to your GitHub repo:
 

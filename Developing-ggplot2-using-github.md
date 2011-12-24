@@ -1,5 +1,15 @@
 # Developing ggplot2 using github
 
+# Super-basic setup
+
+If you just want to track the development of ggplot2 and do work on your own local branch, just clone Hadley's repository:
+
+```
+git clone https://github.com/hadley/ggplot2.git
+```
+
+That's it. You don't even have to set up an account on GitHub. Once you've cloned the repo, you can branch, change, and commit. You just won't be able to publish your changes to GitHub. (If you later want to publish these changes to GitHub, it is possible. Ask the mailing list if you need assistance.)
+
 # Basic setup
 
 * [Set up an account](https://github.com/) on GitHub and set up ssh keys as described in their instructions.

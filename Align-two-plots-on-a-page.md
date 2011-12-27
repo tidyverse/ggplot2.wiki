@@ -25,7 +25,3 @@ p
 ```
 
 
-## Alternative
-
-A function ```align.plots()``` is available in the [[ggExtra]] package that does just that: align two (or more) plots. It is a hack, where the size and position of each plot is adjusted with respect to its y-axis label and (optional) legend to align the plot panels. It does not work well with facetted plots for obvious reasons, and the vertical alignment is not implemented. Improvements to make this function more general have been proposed on the ggplot2 mailing list. 
-

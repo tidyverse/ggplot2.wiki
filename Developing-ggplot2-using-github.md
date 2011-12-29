@@ -41,7 +41,7 @@ Now on your local machine you have the local repository and two remote repositor
 
 ## Tracking a remote branch
 
-You can set up your `master` branch to track `hadley/master`. This isn't strictly necessary, but it can help keep things simple. Do the following:
+You can set up your `master` branch to track `hadley/master`. This isn't strictly necessary, but it can make things simpler. Do the following:
 
 ```
 git checkout master

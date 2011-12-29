@@ -39,10 +39,35 @@ git fetch hadley
 Now on your local machine you have the local repository and two remote repositories: `origin` (the default), which is your personal ggplot2 repo at GitHub, and `hadley` which is Hadley's. You'll be able to push changes to your own repository only.
 
 
+## Tracking a remote branch
+
+You can set up your `master` branch to track `hadley/master`. This isn't strictly necessary, but it can help keep things simple. Do the following:
+
+```
+git checkout master
+git branch --set-upstream master hadley/master
+```
+
+Then, each time you want to get it up to date, run:
+
+```
+git checkout master
+git pull
+```
+
+Or you can run:
+
+```
+git checkout master
+git fetch hadley
+git merge hadley/master
+```
+
+
 
 # How to make changes on a new branch
 
-You probably want to start with the `master` branch from Hadley's repository, although it might be something else, like `devel`. See the [ggplot2 network page](https://github.com/hadley/ggplot2/network) to see what the latest is.
+When you want to make changes, you should work on a new branch. Otherwise things can get a bit confusing when it comes time to merge it into the main branch. You probably want to start with the `master` branch from Hadley's repository, although it might be something else, like `devel`. See the [ggplot2 network page](https://github.com/hadley/ggplot2/network) to see what the latest is.
 
 ```
 # Fetch the latest version of hadley/ggplot2
@@ -137,20 +162,6 @@ If you don't want to follow them any more, run:
 ```
 git remote rm otherdevel
 ```
-
-
-# Tracking a remote branch
-
-You can set up a branch to track `hadley/master`. This isn't really necessary, but it may be useful in some cases. If you want your `master` branch to track it, do the following:
-
-```
-git checkout master
-git branch --set-upstream master hadley/master
-```
-
-Then run `git pull` to get it up to date.
-
-
 
 
 # Delete a branch from GitHub

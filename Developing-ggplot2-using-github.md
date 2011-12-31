@@ -55,14 +55,13 @@ git checkout master
 git pull
 ```
 
-Or you can run:
+Or, equivalently:
 
 ```
 git checkout master
 git fetch hadley
 git merge hadley/master
 ```
-
 
 
 # How to make changes on a new branch

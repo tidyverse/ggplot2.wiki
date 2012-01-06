@@ -2,13 +2,13 @@ On this page are listed some wish-lists for ggplot2.
 
 ## New geoms
 
-- using rasterGrob as an alternative to geom_tile for regular colormaps
+- ~~using rasterGrob as an alternative to geom_tile for regular colormaps~~ _Now implemented in 0.9.0_
 
 - using a custom grob function that draws a shape with color, fill, size arguments (think Chernoff faces, or TeachingDemos::my.symbols())
 
 - horizontal versions of all geoms which are not not x/y symmetric: geom_area, [geom_bar](http://groups.google.com/group/ggplot2/browse_frm/thread/583fcfdced24b483/8e729889f97712b3?tvc=1#8e729889f97712b3), geom_boxplot, geom_crossbar, geom_density, geom_freqpoly, geom_histogram, [geom_pointrange](http://code.google.com/p/ggextra/source/browse/trunk/R/geom_hpointrange.r), [geom_linerange](http://code.google.com/p/ggextra/source/browse/trunk/R/geom_hlinerange.r), geom_quantile, geom_ribbon, and geom_smooth.
 
-- geom_dotplot (Cleveland).  The current hack with geom_point just doesn't cut it.
+- ~~geom_dotplot (Cleveland).  The current hack with geom_point just doesn't cut it.~~ _First implementation in 0.9.0_
 
 - using Delaunay or Voronoi tesselations to display 2D colormaps of irregular data (see latticeExtra::panel.levelplot.voronoi; packages deldir, Triangle)
 
@@ -16,7 +16,7 @@ On this page are listed some wish-lists for ggplot2.
 
 - should themes affect the default colour and fill scales? (e.g. a black and white theme could set the default scales to grey)
 
-- a new kind of geom limited to the use with annotate(), for grobs that are not meant to be mapped to x, y, size, etc. (examples: image annotation, table annotation, etc.)
+- ~~a new kind of geom limited to the use with annotate(), for grobs that are not meant to be mapped to x, y, size, etc. (examples: image annotation, table annotation, etc.)~~ Now _annotation_custom_, _annotation_raster_ and _annotation_map_ in 0.9.0.
 
 - specification of the panel sizes in absolute units, so as to allow alignment between different plots using grid
 

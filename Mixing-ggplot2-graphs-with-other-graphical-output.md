@@ -22,12 +22,12 @@ grid.arrange(p1, p2, ncol=2, main = "Main title")
 
 ## Place a foreign graphical element inside a ggplot
 
-The [[ggExtra]] package provides a few examples of geoms that can be used to annotate a ggplot2 with an external graphical element ("grob", in Grid terminology), such as a table or an image.
+ggplot2 (>0.9.0) provides new geoms, `annotation_custom()` and `annotation_raster` that can be used to decorate a ggplot2 with an external graphical element ("grob", in Grid terminology), such as a table or an image, or even a plot itself (inset).
 
 ```r
-library(ggExtra)
-p = qplot(1:10,rnorm(10))
-p + annotate("table", x=5, y=0.5, table=head(iris))
+p = qplot(1:10, 1:10) + theme_bw()
+g = ggplotGrob(qplot(1, 1))
+p + annotation_custom(grob = g, xmin = 2, xmax = 4, ymin = 6, ymax = 10)
 ```
 
 ## Add tables and/or text summary beside a ggplot

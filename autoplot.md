@@ -24,6 +24,13 @@ Any object which has an `autoplot` method should also have a `fortify` method wh
 
 The `autoplot` method should use the appropriate `fortify` method to convert the data structure to a `data.frame`.  It can then construct a `ggplot` object using this `data.frame` and creating layers (geoms or stats) with the appropriate aesthetic mappings.  Documentation should state what layers/geoms/stats are created, and what aesthetic mappings are made. **just include the actual code?**
 
+`autoplot` should define default aesthetic mappings but allow the user to override them. One way to do it is to have a `mapping` argument to autoplot and then define the actual mapping as:
+    
+    map <- c(mapping, aes_string(x="nameOfX", y="nameOfY", colour="nameOfColour"))
+    ggplot() + geom_foo(mapping=map)
+
+for example.
+
 ## naming conventions
 
 If a package which defines these specific data structures also defines `fortify` and `autoplot`, then they are just two additional methods.  **Enhances or depends on `ggplot`?**

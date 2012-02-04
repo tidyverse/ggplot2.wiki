@@ -36,7 +36,7 @@ For a single time point, we subset the data to only regard those flights current
 <pre>
 # get all flights in the air and all flights that have been cancelled
 
-getFlights <- function(df, tp, interval) {
+inFlight <- function(df, tp, interval) {
 # df is the data set to subset
 # tp is the time point
 
@@ -192,7 +192,7 @@ plotMap <- function(res, time) {
 A map for a single time point can now be created with the command:
 
 <pre>
-plotMap(getFlights(jan19, 1830, 2), 1830) # map for 6:30 pm on January 19
+plotMap(inFlight(jan19, 1830, 2), 1830) # map for 6:30 pm on January 19
 </pre>
 
 
@@ -220,7 +220,7 @@ At midnight Eastern Time the second time zone wave starts, when airports go to s
 png("jan19-cancel-%3d.png", height=300, width=427)
 
 for (i in c(400, 730, 1500, 1800, 2400, 2600)) {
-	res <- getFlights(jan19, i, 2)
+	res <- inFlight(jan19, i, 2)
 	
 	plotMap(res, i)
 }
@@ -247,7 +247,7 @@ png("mar13-%1d.png", height=300, width=427)
 
 for (i in c(630, 1200, 1800, 2600)) {
 # get all flights that are in the air at time i 
-	res <- getFlights(mar13, i, 2)
+	res <- inFlight(mar13, i, 2)
 	
 	plotMap(res, i)
 }

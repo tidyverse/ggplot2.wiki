@@ -33,8 +33,13 @@ B. Auguié. *[[Optical properties of gold nanostructures|http://www.lulu.com/pro
 
 B. Auguié, X.M. Bendaña, W.L. Barnes, F.J. García de Abajo. *[[Diffractive arrays of gold nanoparticles near an interface: critical role of the substrate|http://arxiv.org/abs/1007.4428]]*. Physical Review B 82, 155447 (2010).
 
-Baptiste Auguié, José Lorenzo Alonso-Gómez, Andrés Guerrero-Martínez, and Luis M. Liz-Marzán *[[Fingers Crossed: Optical Activity of a Chiral Dimer of Plasmonic Nanorods|http://pubs.acs.org/doi/abs/10.1021/jz200279x]]*
+B. Auguié, J.L. Alonso-Gómez, A. Guerrero-Martínez, and L.M. Liz-Marzán *[[Fingers Crossed: Optical Activity of a Chiral Dimer of Plasmonic Nanorods|http://pubs.acs.org/doi/abs/10.1021/jz200279x]]*
 J. Phys. Chem. Lett., 2, pp 846–851 (2011)
+
+S.A. Meyer, B. Auguié, E.C. Le Ru, and P.G. Etchegoin [[Combined SPR and SERS Microscopy in the Kretschmann Configuration|http://pubs.acs.org/doi/abs/10.1021/jp2107507]]* The Journal of Physical Chemistry A 116 (3), pp 1000-1007 (2012) 
+
+W.R.C. Somerville, B. Auguié, E.C. Le Ru, *[[Severe loss of precision in calculations of T-matrix integrals|http://www.sciencedirect.com/science/article/pii/S0022407312000234]], JQSRT, (2012)
+
 
 ## Biology
 

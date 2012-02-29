@@ -124,30 +124,27 @@ git branch -D testmerge
 If there are any merge conflicts, you may want to rebase your changes on top of the current master version, or just resolve the conflicts and commit it to your branch. Rebasing may make for a somewhat cleaner commit history, but there is a possibility of messing things up. If you want to be safe, you can just make a new branch and rebase that on top of the current master.
 
 
-# Visualizing the development tree
+# Fetching a branch from someone else's repository
 
-GitHub has a very nice [development tree view](https://github.com/hadley/ggplot2/), but it of course only shows commits that have been pushed to GitHub. You may also want to view the tree on your local machine, to see how your local changes relate to the main tree. There are a number of programs out there that will do this.
+Sometimes you will want to fetch a branch from someone's repository, but without going to the trouble of seting it up as a remote. This is handy if you just want to quickly try out a someone's work.
 
-Mac:
+This will fetch a branch from someone's remote repository and check it out (replace `username` and `somebranch`):
 
-* gitk: Pretty basic, included with git. Run `gitk -a` to view all branches (by default it just shows you the current branch).
-* [gitx](http://gitx.laullon.com/): This is a bit nicer than gitk.
-* [SourceTree](http://www.sourcetreeapp.com/): This is also a nice program. Normally it costs money, but it is temporarily free from the web page or the [Mac App store](http://itunes.apple.com/us/app/sourcetree/id411678673?mt=12&ls=1).
+```
+git fetch https://github.com/username/ggplot2.git somebranch
+git checkout FETCH_HEAD
+```
 
-Linux:
+Just doing the above won't create a local branch -- you'll be in "detached HEAD" state. If you'd like to create a local branch to work on, run (you can replace `somebranch` with whatever name you like):
 
-* gitk: (See gitk in Mac section)
-* gitg: This is nicer than gitk. By default it only shows the current branch; select "Local Branches" or "All Branches" to view others.
-
-
-Windows:
-
-*  ??
+```
+git checkout -b somebranch
+```
 
 
-# Adding other repositories
+# Adding other repositories as remotes
 
-There are times you may want to try out a branch from someone else's repository. If the person's GitHub account is `otherdevel`, you would do the following:
+If you often work off of someone else's repository, it can be useful to add their repo as a *remote*. This makes it easier to fetch changes in their repository. If the person's GitHub account is `otherdevel`, you would do the following:
 
 ```
 git remote add otherdevel git://github.com/otherdevel/ggplot2.git
@@ -165,11 +162,32 @@ git remote rm otherdevel
 
 # Delete a branch from GitHub
 
-If you pushed a branch to GitHub but it's no longer needed there, you can remove it with:
+If you pushed a branch to your GitHub repo but it's no longer needed there, you can remove it with:
 
 ```
 git push origin :mybranch
 ```
+
+
+# Visualizing the development tree
+
+GitHub has a very nice [development tree view](https://github.com/hadley/ggplot2/), but it of course only shows commits that have been pushed to GitHub. You may also want to view the tree on your local machine, to see how your local changes relate to the main tree. There are a number of programs out there that will do this.
+
+Mac:
+
+* gitk: Pretty basic, included with git. Run `gitk -a` to view all branches (by default it just shows you the current branch).
+* [gitx](http://gitx.laullon.com/): This is a bit nicer than gitk.
+* [SourceTree](http://www.sourcetreeapp.com/): This is also a nice program. Normally it costs money, but it is temporarily free from the web page or the [Mac App store](http://itunes.apple.com/us/app/sourcetree/id411678673?mt=12&ls=1).
+
+Linux:
+
+* gitk: (See gitk in Mac section)
+* gitg: This is nicer than gitk. By default it only shows the current branch; select "Local Branches" or "All Branches" to view others.
+
+Windows:
+
+*  ??
+
 
 # Set up your shell to show the current branch
 

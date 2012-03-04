@@ -79,6 +79,8 @@ C. Beleites, K. Geiger, M. Kirsch, S. B. Sobottka, G. Schackert and R. Salzer: [
 Anal Bioanal Chem, 400, 2801-2816 (2011). doi: 10.1007/s00216-011-4985-4
 
 ## Ecology &amp; Environment
-R. W. Battarbee, G. L. Simpson, H. Bennion, &amp; C. J. Curtis (2011) A reference typology of upland lakes in the UK based on pre-acidification diatom assemblages from lake sediment cores. Journal of Paleolimnology 45(4), 489–505. doi: [10.1007/s10933-010-9426-4](http://dx.doi.org/10.1007/s10933-010-9426-4)
+R. W. Battarbee, G. L. Simpson, H. Bennion, &amp; C. J. Curtis (2011) A reference typology of upland lakes in the UK based on pre-acidification diatom assemblages from lake sediment cores. Journal of Paleolimnology 45(4), 489&ndash;505. doi: [10.1007/s10933-010-9426-4](http://dx.doi.org/10.1007/s10933-010-9426-4)
 
 C. J. Curtis, T. H. E. Heaton, G. L. Simpson, C. D. Evans, J. Shilland, &amp; S. D. Turner (in press) Dominance of biologically produced nitrate in upland waters of Great Britain indicated by stable isotopes. Biogeochemistry. doi: [10.1007/s10533-011-9686-8](http://dx.doi.org/10.1007/s10533-011-9686-8)
+
+N. L. Rose, H. Yang, S. D. Turner, &amp; G. L. Simpson (2012) An assessment of the mechanisms for the transfer of lead and mercury from atmospherically contaminated soils to lake sediments with particular reference to Scotland, UK. Geochimica et Cosmochimica Acta 82, 113&ndash;135. doi: [10.1016/j.gca.2010.12.026](http://dx.doi.org/10.1016/j.gca.2010.12.026)

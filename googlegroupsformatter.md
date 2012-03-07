@@ -217,7 +217,14 @@ guide_axis <- function(at, labels, position="right", theme) {
 					 )
 	}
 	assignInNamespace("guide_axis",guide_axis, "ggplot2")
-
+age <- c(5,6,7,8,9,5,6,7,8,9,5,6,7,8,9)
+tl <- c(500,600,700,800,900,501,599,701,799,901,400,500,600,700,800)
+year <-
+c("1940","1940","1940","1940","1940","1960","1960","1960","1960","1960","2010","2010","2010","2010","2010")
+period <-
+c("past","past","past","past","past","past","past","past","past","past","present","present","present","present","present")
+data1 <- data.frame(cbind(age,tl,year,period))
+data1
 ggplot(data=data1, aes(x=age, y=tl)) +
 geom_point(aes(color=factor(year), shape=factor(year)),size=5) +
 scale_colour_manual(values=c("black","black","black"),breaks=c("1940","1960","2010"), labels=c("1940","1960","2010"))+

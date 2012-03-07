@@ -218,5 +218,10 @@ guide_axis <- function(at, labels, position="right", theme) {
 	}
 	assignInNamespace("guide_axis",guide_axis, "ggplot2")
 
-
+ggplot(data=data1, aes(x=age, y=tl)) +
+geom_point(aes(color=factor(year), shape=factor(year)),size=5) +
+scale_colour_manual(values=c("black","black","black"),breaks=c("1940","1960","2010"), labels=c("1940","1960","2010"))+
+scale_shape_manual(values=c(1,2,16),breaks=c("1940","1960","2010"), labels=c("1940", "1960","2010")) +
+stat_smooth(method='lm', aes(color=factor(period), line=factor(period), group=period)) +
+scale_linetype_manual(values=c(2,7), breaks=c("past","present"), labels=c("Past", "Present"))
 ```

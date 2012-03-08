@@ -84,3 +84,5 @@ R. W. Battarbee, G. L. Simpson, H. Bennion, &amp; C. J. Curtis (2011) A referenc
 C. J. Curtis, T. H. E. Heaton, G. L. Simpson, C. D. Evans, J. Shilland, &amp; S. D. Turner (in press) Dominance of biologically produced nitrate in upland waters of Great Britain indicated by stable isotopes. Biogeochemistry. doi: [10.1007/s10533-011-9686-8](http://dx.doi.org/10.1007/s10533-011-9686-8)
 
 N. L. Rose, H. Yang, S. D. Turner, &amp; G. L. Simpson (2012) An assessment of the mechanisms for the transfer of lead and mercury from atmospherically contaminated soils to lake sediments with particular reference to Scotland, UK. Geochimica et Cosmochimica Acta 82, 113&ndash;135. doi: [10.1016/j.gca.2010.12.026](http://dx.doi.org/10.1016/j.gca.2010.12.026)
+
+Dugaw, C.J. & Ram, K. Individual heterogeneity in mortality mediates long-term persistence of a seasonal microparasite. Oecologia 166-166, 317-325 (2011). doi: [10.1007/s00442-010-1844-5](http://dx.doi.org/10.1007/s00442-010-1844-5)

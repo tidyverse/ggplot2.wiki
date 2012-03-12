@@ -86,3 +86,6 @@ C. J. Curtis, T. H. E. Heaton, G. L. Simpson, C. D. Evans, J. Shilland, &amp; S.
 N. L. Rose, H. Yang, S. D. Turner, &amp; G. L. Simpson (2012) An assessment of the mechanisms for the transfer of lead and mercury from atmospherically contaminated soils to lake sediments with particular reference to Scotland, UK. Geochimica et Cosmochimica Acta 82, 113&ndash;135. doi: [10.1016/j.gca.2010.12.026](http://dx.doi.org/10.1016/j.gca.2010.12.026)
 
 Dugaw, C.J. & Ram, K. Individual heterogeneity in mortality mediates long-term persistence of a seasonal microparasite. Oecologia 166-166, 317-325 (2011). doi: [10.1007/s00442-010-1844-5](http://dx.doi.org/10.1007/s00442-010-1844-5)
+
+Marwick, B. & M. Gagan (2011) Late Pleistocene monsoon variability in northwest Thailand: an oxygen isotope sequence from the bivalve Margaritanopsis laosensis excavated in Mae Hong Son province. Quaternary Science Reviews
+Volume 30, Issues 21–22, Pages 3088–3098. doi: [10.1016/j.quascirev.2011.07.007](http://dx.doi.org/10.1016/j.quascirev.2011.07.007)

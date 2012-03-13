@@ -42,7 +42,7 @@ The shapefile contents are loaded as a spatial object and transformed for presen
 ```s
   utah = readOGR(dsn=".", layer="eco_l3_ut")
   utah@data$id = rownames(utah@data)
-  utah.points = fortify.SpatialPolygonsDataFrame(utah, region="id")
+  utah.points = fortify(utah, region="id")
   utah.df = join(utah.points, utah@data, by="id")
 ```
 
@@ -69,7 +69,7 @@ The slots of primary interest are utah@data (the geometry attributes) and utah@p
 explicitly identifies attribute rows by the .dbf offset.
 
 ```s
-  utah.points = fortify.SpatialPolygonsDataFrame(utah, region="id")
+  utah.points = fortify(utah, region="id")
 ```
 melts the polygons into points, tags each point with the id value of the corresponding attribute row, and tags each point with values from the polygon from which the point was derived.
 

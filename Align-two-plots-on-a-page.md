@@ -24,4 +24,6 @@ c("tile"), stat = "identity")
 p
 ```
 
+This produces the following plot:
 
+![plot](http://d.pr/gvbf+)

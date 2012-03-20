@@ -42,6 +42,7 @@ W.R.C. Somerville, B. Auguié, E.C. Le Ru, *[[Severe loss of precision in calcul
 
 
 ## Biology
+H. Roy, T. Adriaens, N. Isaac, M. Kenis, T. Onkelinx, G. San Martin, P. Brown, L. Hautier, R. Poland, D. Roy, R. Comont, R. Eschen, R. Frost, R. Zindel, J. Van Vlaenderen, O. Nedved, H. Ravn, J.C. Grégoire, J.-C. de Biseau, D. Maes. Invasive alien predator causes rapid declines of native European ladybirds. Diversity and Distributions 2012 (1-9) http://onlinelibrary.wiley.com/doi/10.1111/j.1472-4642.2012.00883.x/pdf
 
 J.H. Koschwanez, K.R. Foster, A.W. Murray. Sucrose Utilization in Budding Yeast as a Model for the Origin of Undifferentiated Multicellularity. PLoS Biology 9(8): e1001122, 2011.
 

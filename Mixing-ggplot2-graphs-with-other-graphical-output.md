@@ -10,7 +10,7 @@ The Grid graphics system is more flexible and powerful than standard R graphics,
 
 `ggplot2` has a powerful facetting system that allows complex bidimensional arrangements of plot panels on a single page. In some cases, however, it is useful to place side-by-side several different plots not linked by facetting. It can also be the case that one wishes to add an inset to a larger plot. In all these cases, ggplots have to be placed on the page using the Grid viewport system.
 
-The `gridExra` package provides a wrapper function for the most common case, where one wishes to arrange several plots on a rectangular grid,
+The `gridExtra` package provides a wrapper function for the most common case, where one wishes to arrange several plots on a rectangular grid,
 
 ```r
 library(ggplot2)

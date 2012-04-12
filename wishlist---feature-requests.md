@@ -12,6 +12,8 @@ On this page are listed some wish-lists for ggplot2.
 
 - using Delaunay or Voronoi tesselations to display 2D colormaps of irregular data (see latticeExtra::panel.levelplot.voronoi; packages deldir, Triangle)
 
+- geom_brokenpath that plays the role of type="b" in base graphics (a la `gridExtra::barbedGrob`). In addition, new stat functions that perform the following tasks: [cut a path in equispaced segments](http://stackoverflow.com/questions/6893959/r-how-do-i-draw-a-line-with-multiple-arrows-in-it/6904434#6904434), [add zero-crossing points to shade positive/negative areas](http://stackoverflow.com/questions/9973381/shading-an-area-between-geom-line-and-the-x-axis/9974544#9974544)
+
 ## General infrastructure
 
 - should themes affect the default colour and fill scales? (e.g. a black and white theme could set the default scales to grey)

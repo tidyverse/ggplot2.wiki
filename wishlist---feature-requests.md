@@ -18,6 +18,8 @@ On this page are listed some wish-lists for ggplot2.
 
 - should themes affect the default colour and fill scales? (e.g. a black and white theme could set the default scales to grey)
 
+- allow layers to define their own mapping: instead of a generic scale_colour() that applies to all layers, you could have multiple colour scales (or others) in the same plot, each with its own legend.
+
 - ~~a new kind of geom limited to the use with annotate(), for grobs that are not meant to be mapped to x, y, size, etc. (examples: image annotation, table annotation, etc.)~~ Now _annotation_custom_, _annotation_raster_ and _annotation_map_ in 0.9.0.
 
 - specification of the panel sizes in absolute units, so as to allow alignment between different plots using grid

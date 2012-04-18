@@ -21,6 +21,7 @@ _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on 
                  size = base_size, vjust = 1), axis.title.y = theme_text(family = base_family, 
                  size = base_size, angle = 90, vjust = 0.5), axis.ticks.length = unit(0.3, 
                  "lines"), axis.ticks.margin = unit(0.5, "lines"), 
+             legend.margin = unit(0.2, "cm") , legend.justification = "center",
              legend.background = theme_rect(colour = NA), legend.key = theme_rect(colour = NA), 
              legend.key.size = unit(1.2, "lines"), legend.key.height = NA, 
              legend.key.width = NA, legend.text = theme_text(family = base_family, 

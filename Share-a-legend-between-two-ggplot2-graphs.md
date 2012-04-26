@@ -12,24 +12,24 @@ Idea:
 4. create three viewports on the page and print p1, p2, p3.
 
 ```r
-dsamp <- diamonds[sample(nrow(diamonds), 1000), ]
-d <- qplot(carat, price, data = dsamp, colour = clarity)
- 
-p3 <- d + opts(keep = "legend_box")
- 
-p1 <- d + opts(legend.position = "none")
-p2 <- d + opts(legend.position = "none")
- 
-p3
- 
-pushViewport(viewport(x = 0.4,y = 0.75, width = 0.8, height = 0.5,
-    angle = 0, name = "topleftvp"))
-grid.rect()
-print(p1, vp = "topleftvp")
-upViewport()
-pushViewport(viewport(x = 0.4,y = 0.25, width = 0.8, height = 0.5,
-    angle = 0, name = "botleftvp"))
-grid.rect()
-print(p2, vp = "botleftvp")
-upViewport()
+library(ggplot2)
+library(gridExtra)
+dsamp <- diamonds[sample(nrow(diamonds), 1000), ] 
+
+p1 <- qplot(carat, price, data=dsamp, colour=clarity)
+p2 <- qplot(carat, price, data=dsamp, colour=clarity, geom="path")
+
+
+tmp <- ggplot_gtable(ggplot_build(p1))
+leg <- which(sapply(tmp$grobs, function(x) x$name) == "guide-box")
+legend <- tmp$grobs[[leg]]
+
+## using grid.arrange for convenience
+## could also manually push viewports
+grid.arrange(arrangeGrob(p1 + opts(legend.position="none"),
+                                        p2 + opts(legend.position="none"),
+                                        main ="this is a title",
+                                        left = "This is my global Y-axis title"), legend, 
+                     widths=unit.c(unit(1, "npc") - legend$width, legend$width), nrow=1)
+
 ```

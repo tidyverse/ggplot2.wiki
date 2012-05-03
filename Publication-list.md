@@ -89,5 +89,4 @@ Dugaw, C.J. & Ram, K. Individual heterogeneity in mortality mediates long-term p
 Marwick, B. & M. Gagan (2011) Late Pleistocene monsoon variability in northwest Thailand: an oxygen isotope sequence from the bivalve Margaritanopsis laosensis excavated in Mae Hong Son province. Quaternary Science Reviews
 Volume 30, Issues 21–22, Pages 3088–3098. doi: [10.1016/j.quascirev.2011.07.007](http://dx.doi.org/10.1016/j.quascirev.2011.07.007)
 
-S. A. Chamberlain, S. M. Hovick, C. J. Dibble, N. L. Rasmussen, B. G. Van Allen, B. S. Maitner, J. R. Ahern, L. P. Bell-Dereske, C. L. Roy, M. Meza-Lopez, J. Carrillo, E. Siemann, M. J. Lajeunesse, K. D. Whitney. 2012. Does phylogeny matter? Assessing the impact of phylogenetic information in ecological meta-analysis. Ecology Letters, doi: 10.1111/j.1461-0248.2012.01776.x
-[full text (open access)](http://onlinelibrary.wiley.com/doi/10.1111/j.1461-0248.2012.01776.x/full)
+S. A. Chamberlain, S. M. Hovick, C. J. Dibble, N. L. Rasmussen, B. G. Van Allen, B. S. Maitner, J. R. Ahern, L. P. Bell-Dereske, C. L. Roy, M. Meza-Lopez, J. Carrillo, E. Siemann, M. J. Lajeunesse, K. D. Whitney. 2012. Does phylogeny matter? Assessing the impact of phylogenetic information in ecological meta-analysis. Ecology Letters, doi: [10.1111/j.1461-0248.2012.01776.x](http://onlinelibrary.wiley.com/doi/10.1111/j.1461-0248.2012.01776.x/full)

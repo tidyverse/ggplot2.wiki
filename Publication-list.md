@@ -68,6 +68,8 @@ S. Suchindran, D. Rivedal, J. R. Guyton, T. Milledge, X. Gao, A. Benjamin,
 
 S. Vuilleumier, B. M. Bolker, and O. Lévêque. 2010. [[Effects of colonization asymmetries on metapopulation persistence|http://www.sciencedirect.com/science/article/B6WXD-50G6W5P-1/2/23355620ea6d30b21ff83d1bde42e226]]. Theoretical Population Biology 78, no. 3 (November): 225-238. doi:10.1016/j.tpb.2010.06.007.
 
+S. A. Chamberlain, S. M. Hovick, C. J. Dibble, N. L. Rasmussen, B. G. Van Allen, B. S. Maitner, J. R. Ahern, L. P. Bell-Dereske, C. L. Roy, M. Meza-Lopez, J. Carrillo, E. Siemann, M. J. Lajeunesse, K. D. Whitney. 2012. Does phylogeny matter? Assessing the impact of phylogenetic information in ecological meta-analysis. Ecology Letters, doi: 10.1111/j.1461-0248.2012.01776.x
+[full text (open access)](http://onlinelibrary.wiley.com/doi/10.1111/j.1461-0248.2012.01776.x/full)
 
 
 ## Economics

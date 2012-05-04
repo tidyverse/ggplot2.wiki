@@ -42,6 +42,9 @@ W.R.C. Somerville, B. Auguié, E.C. Le Ru, *[[Severe loss of precision in calcul
 
 
 ## Biology
+
+Wolen, A.R., Phillips, C.A., Langston, M.A., Putman, A.H., Vorster, P.J., Bruce, N.A., York, T.P., Williams, R.W., and Miles, M.F. (2012). *[[Genetic dissection of acute ethanol responsive gene networks in prefrontal cortex: functional and mechanistic implications|http://www.plosone.org/article/info%3Adoi%2F10.1371%2Fjournal.pone.0033575]]*. PLoS ONE 7, e33575.
+
 H. Roy, T. Adriaens, N. Isaac, M. Kenis, T. Onkelinx, G. San Martin, P. Brown, L. Hautier, R. Poland, D. Roy, R. Comont, R. Eschen, R. Frost, R. Zindel, J. Van Vlaenderen, O. Nedved, H. Ravn, J.C. Grégoire, J.-C. de Biseau, D. Maes. Invasive alien predator causes rapid declines of native European ladybirds. Diversity and Distributions 2012 (1-9) http://onlinelibrary.wiley.com/doi/10.1111/j.1472-4642.2012.00883.x/pdf
 
 J.H. Koschwanez, K.R. Foster, A.W. Murray. Sucrose Utilization in Budding Yeast as a Model for the Origin of Undifferentiated Multicellularity. PLoS Biology 9(8): e1001122, 2011.

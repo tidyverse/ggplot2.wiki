@@ -12,6 +12,8 @@ _minimalistic theme to maximize data/ink ratio, so as to focus more strongly on 
 
 [theme_minimal gist](https://gist.github.com/2594954)
 
+<script src="https://gist.github.com/2594954.js?file=ggplot2%20theme_minimal"></script>
+
 Comment: I like the axis ticks and text and panel border rectangle in more similar colour:
 so either 
 

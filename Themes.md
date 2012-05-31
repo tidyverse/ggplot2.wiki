@@ -110,7 +110,10 @@ theme_black <- function (base_size = 12){
 
 ## Comparison of themes
 
+
+
 ```r
+library(grid)
 themes.list <- list("theme_grey", "theme_black", "theme_bw", "theme_fullframe",
                     "theme_minimal", "theme_minimal_cb",
                     "theme_minimal_cb_L","theme_minimal_light"
@@ -141,4 +144,3 @@ do.call(grid.arrange, c(all.themes, list(ncol=2)))
 cat(dev.off())
 
 ```
-

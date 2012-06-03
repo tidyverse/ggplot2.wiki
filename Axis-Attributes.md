@@ -52,11 +52,13 @@ plot + opts(axis.ticks = theme_segment(colour = 'red', size = 3, linetype = 'das
 [[http://imgur.com/fwBAV.png]]
 ## axis.ticks.length (unit)
 ```s
+#requires importing 'grid' package
 plot + opts(axis.ticks.length = unit(1, "cm"))
 ```
 [[http://imgur.com/S4d4P.png]]
 ## axis.ticks.margin (unit)
 ```s
-plot + opts(axis.ticks.margin = unit(1, "cm"))
+#requires importing 'grid' package
+plot + opts(axis.ticks.margin = unit(1, "cm")) 
 ```
 [[http://imgur.com/R6LLB.png]]

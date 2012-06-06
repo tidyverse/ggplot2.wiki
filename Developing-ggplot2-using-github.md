@@ -95,6 +95,16 @@ git push origin myfix
 Then you can submit a pull request if you want it to be integrated in the main branch.
 
 
+# Resetting a branch
+
+If you have made some changes to your master branch and want to get it back in line with hadley/master, do the following. Before you do this, be sure that you are willing to discard all your commits that diverge from hadley/master! It is possible to recover the commits using `git reflog`, but it's easier to not discard them in the first place.
+
+```
+git checkout master
+git reset --hard hadley/master
+```
+
+
 # Testing merges
 
 If your branch has been running parallel to the main branch for a long time, it's possible that it won't merge properly. You can test it out by checking out the main branch and merging yourself.

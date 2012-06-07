@@ -126,14 +126,15 @@ mpg4 <- transform(mpg2,
 
 # Software Versions
 
-This code was developed and tested on
+This code version of the code was rendered with
 
-* R version 2.13.0 (2011-04-13)
-* Platform: x86_64-pc-mingw32/x64 (64-bit)
+* R version 2.15.0 (2012-03-30)
+* Platform: i386-pc-mingw32/i386 (32-bit)
 
 With the packages
 
-* ggplot2_0.8.9
+* ggplot2_0.9.1
+* scales_0.2.1
+* reshape2_1.2.1
+* plyr_1.7.1
 * proto_0.3-9.2
-* reshape_0.8.4
-* plyr_1.5.2  

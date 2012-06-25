@@ -19,10 +19,14 @@ dsamp <- diamonds[sample(nrow(diamonds), 1000), ]
 p1 <- qplot(carat, price, data=dsamp, colour=clarity)
 p2 <- qplot(carat, price, data=dsamp, colour=clarity, geom="path")
 
-
+g_legend<-function(a.gplot){
 tmp <- ggplot_gtable(ggplot_build(p1))
 leg <- which(sapply(tmp$grobs, function(x) x$name) == "guide-box")
 legend <- tmp$grobs[[leg]]
+return(legend)}
+
+legend<-g_legend(p1)
+
 
 ## using grid.arrange for convenience
 ## could also manually push viewports

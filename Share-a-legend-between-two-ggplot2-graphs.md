@@ -20,7 +20,7 @@ p1 <- qplot(carat, price, data=dsamp, colour=clarity)
 p2 <- qplot(carat, price, data=dsamp, colour=clarity, geom="path")
 
 g_legend<-function(a.gplot){
-tmp <- ggplot_gtable(ggplot_build(p1))
+tmp <- ggplot_gtable(ggplot_build(a.gplot))
 leg <- which(sapply(tmp$grobs, function(x) x$name) == "guide-box")
 legend <- tmp$grobs[[leg]]
 return(legend)}

@@ -61,10 +61,6 @@ S. Escobar, and J.P. Kelley. Neighbor-stranger song discrimination in male song 
 
 L. Gatto and K.S. Lilley. Towards reproducible MSMS data preprocessing, quality control and quantification. BSPR/EBI Proteomics Meeting, 13-15 July 2010; Hinxton, United Kingdom. Poster presentation.
 
-J.-O. Irisson, C. Guigand, and C. B. Paris. Detection and quantification of marine larvae orientation in the pelagic environment. Limnology and Oceanography: Methods, 7:664-672, 2009.
-
-J.-O. Irisson, C. B. Paris, C. Guigand, and S. Planes. Ontogenetic vertical “migration” in fish larvae: description and consequences for dispersal. Limnology & Oceanography, 55(2):909-919, 2010.
-
 K. Middleton, M. Conners, and S. Swartz. Variation in rachis cross-sectional geometry within and among feather in the barn owl (tyto alba). In Integrative and Comparative Biology 49 (supplement 1): e273, 2009. Poster presentation.
 
 R. W. Stahlhut, W. V. Welshons, and S. H. Swan. Bisphenol a data in NHANES suggest longer than expected half-life, substantial non-food exposure, or both. Environmental Health Perspectives, 2009.
@@ -88,6 +84,10 @@ Anal Bioanal Chem, 400, 2801-2816 (2011). doi: 10.1007/s00216-011-4985-4
 R. W. Battarbee, G. L. Simpson, H. Bennion, &amp; C. J. Curtis (2011) A reference typology of upland lakes in the UK based on pre-acidification diatom assemblages from lake sediment cores. Journal of Paleolimnology 45(4), 489&ndash;505. doi: [10.1007/s10933-010-9426-4](http://dx.doi.org/10.1007/s10933-010-9426-4)
 
 C. J. Curtis, T. H. E. Heaton, G. L. Simpson, C. D. Evans, J. Shilland, &amp; S. D. Turner (in press) Dominance of biologically produced nitrate in upland waters of Great Britain indicated by stable isotopes. Biogeochemistry. doi: [10.1007/s10533-011-9686-8](http://dx.doi.org/10.1007/s10533-011-9686-8)
+
+J.-O. Irisson, C. Guigand, and C. B. Paris. Detection and quantification of marine larvae orientation in the pelagic environment. Limnology and Oceanography: Methods, 7:664-672, 2009.
+
+J.-O. Irisson, C. B. Paris, C. Guigand, and S. Planes. Ontogenetic vertical “migration” in fish larvae: description and consequences for dispersal. Limnology & Oceanography, 55(2):909-919, 2010.
 
 N. L. Rose, H. Yang, S. D. Turner, &amp; G. L. Simpson (2012) An assessment of the mechanisms for the transfer of lead and mercury from atmospherically contaminated soils to lake sediments with particular reference to Scotland, UK. Geochimica et Cosmochimica Acta 82, 113&ndash;135. doi: [10.1016/j.gca.2010.12.026](http://dx.doi.org/10.1016/j.gca.2010.12.026)
 

@@ -9,17 +9,18 @@ p + geom_text(aes(x,y,label=label))
 ## use the parse argument to interpret the plotmath expression
 ( p2 = p + geom_text(aes(x,y,label=label), parse=TRUE) )
 ```
-
+![](http://imgur.com/4A7cL.png)
 ## Axis labels, ...
 ```r
 p2 + xlab(expression(beta)) + opts(title = expression(gamma))
 ```
+![](http://i.imgur.com/tYYll.png)
 ## Facet labels
 ```r
 qplot(x,y, data=data.frame(x=1:2,y=1:2, f = factor(c("alpha","beta"))), geom="point") +
 facet_grid(.~f, labeller= label_parsed)
 ```
-
+![](http://i.imgur.com/1D2G9.png)
 ## Legend labels
 
 ```r
@@ -32,3 +33,4 @@ qplot(x,y,data=d,colour=f) +
   scale_colour_manual(values=1:2,breaks=c("alpha","beta"),
                       labels=my.labs)
 ```
+![](http://i.imgur.com/3QhRT.png)

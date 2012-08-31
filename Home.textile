@@ -40,6 +40,9 @@ h2. Tips and tricks
 * [[alternative notation for multiple additions to a plot]]
 * [[plotting polygon shapefiles]]
 * [[List of Options for Fine Tuning Graphs|+opts()-List]]
+* [[Legend Attributes]]
+* [[Themes]]
+* [[scales]]
 
 h2. Enhancing ggplot2
 

@@ -48,6 +48,7 @@ h2. Enhancing ggplot2
 
 * [[Developing ggplot2 using github]]
 * [[Creating a new geom]]
+* [[ggplot2 release process]]
 * [[Editing raw Grid objects from a ggplot]]
 * [[ggExtra]]
 * [[latticedl|http://crantastic.org/packages/latticedl]]

@@ -26,18 +26,19 @@ Generally, try and stick with a "tick-tock" strategy, where we alternative betwe
 
 After issues resolved for a given release:
 
-* pass R CMD check
-* make a branch with `ggplot2-<version>-rc`, and push the branch
-* email ggplot2-dev, and downstream maintainers
-* plan next release by selecting issues to attack
+* Increment version number and remove .99 suffix. For example, 0.9.2.99 becomes 0.9.3.
+* Pass R CMD check.
+* Make a branch with `ggplot2-<version>-rc`, and push the branch.
+* Email ggplot2, ggplot2-dev, and the maintainers of packages that depend on ggplot2.
+* Plan next release by selecting issues to attack.
 
-If problems arise during the RC period, we make fixes on the branch.  Those fixes then get merged back into master.
+If problems arise during the RC period, we make fixes on the branch.  Those fixes later get merged back into master.
 
 ## Release
 
 When the package is accepted on CRAN:
 
-* tag the last commit on the rc branch with `ggplot2-<version>` and push the tag:
+* Tag the last commit on the rc branch with `ggplot2-<version>` and push the tag:
 
 ```
   git tag -a ggplot-<version>
@@ -51,5 +52,9 @@ When the package is accepted on CRAN:
  git push origin :ggplot-<version>-rc
 ```
 
-* Email the ggplot2 mailing list
+* Email the ggplot2 and ggplot2-dev mailing lists.
+
+## Development phase
+
+* Increase the version number with a .99 suffix, to indicate that it is a development version. For example, after branching off the 0.9.2 release candidate, the development branch will have a version number of 0.9.2.99.
 

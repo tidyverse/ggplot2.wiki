@@ -54,6 +54,7 @@ When the package is accepted on CRAN:
  git push origin :ggplot-<version>-rc
 ```
 
+* Generate the staticdocs documentation and upload to docs.ggplot2.org.
 * Email the ggplot2 and ggplot2-dev mailing lists.
 
 ## Development phase

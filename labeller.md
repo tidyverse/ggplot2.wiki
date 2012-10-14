@@ -85,7 +85,7 @@ The following is an example of a labeller which wraps long labels at a fixed cha
 
 ```r
 label_wrap <- function(variable, value) {
-  laply(strwrap(as.character(value), width=25, simplify=FALSE), 
+  lapply(strwrap(as.character(value), width=25, simplify=FALSE), 
         paste, collapse="\n")
 }  
 ```
@@ -95,7 +95,7 @@ Alternatively, a label_wrap generator can be made which allows parametrization o
 ```r
 label_wrap_gen <- function(width = 25) {
     function(variable, value) {
-      laply(strwrap(as.character(value), width=width, simplify=FALSE), 
+      lapply(strwrap(as.character(value), width=width, simplify=FALSE), 
             paste, collapse="\n")
     }
 }

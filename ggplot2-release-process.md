@@ -27,7 +27,7 @@ Generally, try and stick with a "tick-tock" strategy, where we alternative betwe
 After issues resolved for a given release:
 
 * Pass R CMD check.
-* Remove the .99 version suffix and increment the version number. For example, 0.9.2.99 becomes 0.9.3.
+* In DESCRIPTION and NEWS, remove the .99 version suffix and increment the version number. For example, 0.9.2.99 becomes 0.9.3.
 * Do the same for any packages that ggplot2 depends on, such as scales and gtable.
 * Update ggplot2's Import dependency versions to use the final release numbers of scales and gtable.
 * Commit these changes to a branch with `ggplot2-<version>-rc`, and push the branch.

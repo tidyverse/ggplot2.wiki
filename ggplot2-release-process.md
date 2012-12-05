@@ -63,8 +63,16 @@ When the package is accepted on CRAN:
  git push origin :ggplot-<version>-rc
 ```
 
-* Generate the staticdocs documentation and upload to docs.ggplot2.org.
-* Email the ggplot2 and ggplot2-dev mailing lists.
+* Generate the staticdocs documentation:
+
+```
+# Starting in the parent of the ggplot2 directory:
+library(staticdocs)
+build_package('ggplot2', base_path='./0.9.3/')
+```
+
+* Upload the generated documents to docs.ggplot2.org/<version>. Then copy over the contents to docs.ggplot2.org/current/.
+* Email the ggplot2 and ggplot2-dev mailing lists with a release announcement.
 
 ## Development phase
 

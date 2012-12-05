@@ -47,6 +47,15 @@ When the package is accepted on CRAN:
   git push origin --tags
 ```
 
+* Check out the new branch, or merge it into master. (Need to get off the rc branch so it can be deleted):
+
+```
+  git checkout ggplot2-<version>
+  # Or
+  git checkout master
+  git merge ggplot2-<version>
+```
+
 * delete the -rc branch, with:
 
 ```

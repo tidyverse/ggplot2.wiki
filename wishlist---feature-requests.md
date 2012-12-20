@@ -34,6 +34,8 @@ On this page are listed some wish-lists for ggplot2.
 
 - ability to set only 1 limit for a scale, and allow the other to be determined by the training, possibly differently for each facet
 
+- ability to automatically spread facets over multiple pages and specify number of facets per page (like lattice module). Eg 32 individual graphs spread over 4 pages if request rows=3 and cols=3 in proportions= 9 + 9 + 9 + 5. Presently can only do this by splitting data and using FOR loop. Easier to use lattice! 
+
 ## New stats
 
 - stack vertically multiple spectra or time series so as to avoid overlap between individual lines

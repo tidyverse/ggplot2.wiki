@@ -17,48 +17,48 @@ plot
 ## axis.text.x (text)
 ```s
 #color doesn't work, need colour
-plot + opts(axis.text.x = theme_text(colour = 'red', angle = 45, size = 10, hjust = -3, vjust = 7, face = 'italic'))
+plot + theme(axis.text.x = element_text(colour = 'red', angle = 45, size = 10, hjust = -3, vjust = 7, face = 'italic'))
 ```
 [[http://imgur.com/uwldX.png]]
 ## axis.text.y (text)
 ```s
 #color doesn't work, need colour
-plot + opts(axis.text.y = theme_text(colour = 'red', angle = 45, size = 10, hjust = -3, vjust = 7, face = 'italic'))
+plot + theme(axis.text.y = element_text(colour = 'red', angle = 45, size = 10, hjust = -3, vjust = 7, face = 'italic'))
 ```
 [[http://imgur.com/4PIdH.png]]
 ## axis.title.x (text)
 ```s
 #color doesn't work, need colour
-plot + opts(axis.title.x = theme_text(colour = 'red', angle = 45, size = 10, hjust = 0.5, vjust = 0, face = 'italic'))
+plot + theme(axis.title.x = element_text(colour = 'red', angle = 45, size = 10, hjust = 0.5, vjust = 0, face = 'italic'))
 ```
 [[http://imgur.com/nOiwb.png]]
 ## axis.title.y (text)
 ```s
 #color doesn't work, need colour
-plot + opts(axis.title.y = theme_text(colour = 'red', angle = 45, size = 10, hjust = -0.2, vjust = 0.5, face = 'italic'))
+plot + theme(axis.title.y = element_text(colour = 'red', angle = 45, size = 10, hjust = -0.2, vjust = 0.5, face = 'italic'))
 ```
 [[http://imgur.com/olMTJ.png]]
-## axis.line (segment)
+## axis.line (line)
 ```s
 #color doesn't work, need colour
-plot + opts(axis.line = theme_segment(colour = 'red', size = 3, linetype = 'dashed'))
+plot + theme(axis.line = element_line(colour = 'red', size = 3, linetype = 'dashed'))
 ```
 [[http://imgur.com/12WWu.png]]
-## axis.ticks (segment)
+## axis.ticks (line)
 ```s
 #color doesn't work, need colour
-plot + opts(axis.ticks = theme_segment(colour = 'red', size = 3, linetype = 'dashed'))
+plot + theme(axis.ticks = element_line(colour = 'red', size = 3, linetype = 'dashed'))
 ```
 [[http://imgur.com/fwBAV.png]]
 ## axis.ticks.length (unit)
 ```s
 #requires importing 'grid' package
-plot + opts(axis.ticks.length = unit(1, "cm"))
+plot + theme(axis.ticks.length = unit(1, "cm"))
 ```
 [[http://imgur.com/S4d4P.png]]
 ## axis.ticks.margin (unit)
 ```s
 #requires importing 'grid' package
-plot + opts(axis.ticks.margin = unit(1, "cm")) 
+plot + theme(axis.ticks.margin = unit(1, "cm")) 
 ```
 [[http://imgur.com/R6LLB.png]]

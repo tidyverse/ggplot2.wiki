@@ -25,15 +25,15 @@ leg <- which(sapply(tmp$grobs, function(x) x$name) == "guide-box")
 legend <- tmp$grobs[[leg]]
 return(legend)}
 
-legend<-g_legend(p1)
-
+legend <- g_legend(p1)
+lwidth <- sum(legend$width)
 
 ## using grid.arrange for convenience
 ## could also manually push viewports
-grid.arrange(arrangeGrob(p1 + opts(legend.position="none"),
-                                        p2 + opts(legend.position="none"),
+grid.arrange(arrangeGrob(p1 + theme(legend.position="none"),
+                                        p2 + theme(legend.position="none"),
                                         main ="this is a title",
                                         left = "This is my global Y-axis title"), legend, 
-                     widths=unit.c(unit(1, "npc") - legend$width, legend$width), nrow=1)
+                     widths=unit.c(unit(1, "npc") - lwidth, lwidth), nrow=1)
 
 ```

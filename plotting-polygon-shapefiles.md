@@ -10,6 +10,7 @@ Use ggplot2 to plot polygons contained in a shapefile.
   require("rgdal") # requires sp, will use proj.4 if installed
   require("maptools")
   require("ggplot2")
+  require("plyr")
   gpclibPermit() # required for fortify method
 ```
 

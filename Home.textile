@@ -51,5 +51,6 @@ h2. Enhancing ggplot2
 * [[ggplot2 release process]]
 * [[Editing raw Grid objects from a ggplot]]
 * [[ggExtra]]
+* [[Themes]]
 * [[latticedl|http://crantastic.org/packages/latticedl]]
 * [[GGally|http://crantastic.org/packages/GGally]]

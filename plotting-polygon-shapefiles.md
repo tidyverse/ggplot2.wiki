@@ -11,7 +11,6 @@ Use ggplot2 to plot polygons contained in a shapefile.
   require("maptools")
   require("ggplot2")
   require("plyr")
-  gpclibPermit() # required for fortify method
 ```
 
 ##Data

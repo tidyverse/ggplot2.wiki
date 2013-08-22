@@ -17,7 +17,7 @@ plot
 ## legend.background (rect)
 ```s
 #color doesn't work, need colour
-plot + opts(legend.background = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
+plot + theme(legend.background = element_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
 ```
 [[http://i.imgur.com/HCzNH.png]]
 ## legend.key (rect)

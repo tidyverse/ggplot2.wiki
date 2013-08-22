@@ -18,26 +18,26 @@ plot
 ## strip.background (rect)
 ```s
 #
-plot + opts(strip.background = theme_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
+plot + theme(strip.background = element_rect(colour = 'purple', fill = 'pink', size = 3, linetype='dashed'))
 ```
 [[http://imgur.com/noPV7.png]]
 ## strip.text.x (text)
 ```s
 #
-plot + opts(strip.text.x = theme_text(colour = 'red', angle = 45, size = 10, hjust = 0.5, vjust = 0.5, face = 'bold'))
+plot + theme(strip.text.x = element_text(colour = 'red', angle = 45, size = 10, hjust = 0.5, vjust = 0.5, face = 'bold'))
 ```
 [[http://imgur.com/kmIRQ.png]]
 ## strip.text.y (text)
 ```s
 #color doesn't work, need colour
-plot + opts(strip.text.y = theme_text(colour = 'red', angle = 45, size = 10, hjust = 0.5, vjust = 0.75, face = 'italic'))
+plot + theme(strip.text.y = element_text(colour = 'red', angle = 45, size = 10, hjust = 0.5, vjust = 0.75, face = 'italic'))
 ```
 [[http://imgur.com/xAWsW.png]]
 #panel.margin ()
 ```s
 #big margins
-plot + opts(panel.margin=unit(5 , "lines"))
+plot + theme(panel.margin=unit(5 , "lines"))
 #no margins
-plot + opts(panel.margin=unit(0 , "lines"))
+plot + theme(panel.margin=unit(0 , "lines"))
 ```
 [[http://imgur.com/4BVHq.png]][[http://imgur.com/eUBCH.png]]

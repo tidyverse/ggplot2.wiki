@@ -32,7 +32,9 @@ It's also easy to implement new constructor functions, e.g.
 
 ### Modifying a gtable
 
-### Examples to change ggplot2 plots with gtable
+(todo)
+
+#### Examples to alter ggplot2 plots with gtable
 
 * [aligning (multiple) ggplot objects on a device](http://stackoverflow.com/a/17768224/471093), [other use-case](http://stackoverflow.com/a/16798372/471093), [aligning base plot and ggplot](http://stackoverflow.com/a/14233531/471093)
 

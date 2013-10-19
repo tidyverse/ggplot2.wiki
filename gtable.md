@@ -15,7 +15,13 @@ This is an empty table with 3 rows and one column. `gtable_col` and `gtable_row`
 
 * matrix layout of grobs
 ```
-a <- gtable_add_grob(a, rectGrob(), l=1, t=1, r=1, b=1)
+a <- rectGrob(gp = gpar(fill = "red"))
+b <- circleGrob()
+c <- linesGrob()
+
+mat <- matrix(list(a, b, c, nullGrob()), nrow = 2)
+gtable_matrix("demo", mat, unit(c(1, 1), "null"), unit(c(1, 1), "null"))
+
 ```
 
 It's also easy to implement new constructor functions, e.g.

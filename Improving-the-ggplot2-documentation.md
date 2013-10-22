@@ -11,7 +11,7 @@ These instructions are a work in progress. If you have any confusion, please ema
 
 # A few small changes
 
-If you want to make a small change to the documentation (like fixing a typo), you can edit the documentation comments directly online. Go to the [master branch](https://github.com/hadley/ggplot2/tree/master/R) of ggplot2, and find the file that correspond to the function you want to modify. (This is usually pretty easy: the documentation for `geom_point` is in `geom-point.R`). Then:
+If you want to make a small change to the documentation (like fixing a typo), you can edit the documentation comments directly online. Go to the [master branch](https://github.com/hadley/ggplot2/tree/master/R) of ggplot2, and find the file that corresponds to the function you want to modify. (This is usually pretty easy: the documentation for `geom_point` is in `geom-point.R`). Then:
 
 1. Click "fork and edit this file"
 2. Edit the file in your web browser
@@ -46,7 +46,7 @@ Restart R and recheck devtools with
     library(devtools)
     has_devel()
 
-Next, you'll need to fork a copy of the [ggplot2 repository](https://github.com/hadley/ggplot2/). A fork gives you your own version of all the ggplot2 source code - here you can make changes and them submit them to the ggplot2 development team for inclusion in the released version.
+Next, you'll need to fork a copy of the [ggplot2 repository](https://github.com/hadley/ggplot2/). A fork gives you your own version of all the ggplot2 source code - here you can make changes and then submit them to the ggplot2 development team for inclusion in the released version.
 
 Once you have a fork, you need to get a copy of the source code on your local computer. If you haven't used git before, I'd recommend starting with [smartgit](http://www.syntevo.com/smartgit/index.html), which is a nice GUI free for non-commercial use. You then need to `clone` your fork on your local computer, and make sure that you're in the `develop` branch.
 

@@ -1,3 +1,5 @@
+PLEASE NOTE: THIS PAGE CONTAINS DEPRECATED INFORMATION.
+
 Proposed themes and theme enhancements.
 
 ## enhancements

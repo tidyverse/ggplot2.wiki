@@ -327,16 +327,8 @@ The command line to produce this plot (if the R code is in 'radial.R') is
 
 @Rscript radial.R "2010:094 M7.2 MAYOR"@
 
-Here's the result, after ghostscript conversion (to 32-bit alpha png): [[http://kook.ucsd.edu/pub/elmayor.png]]
-
-and the vector output: [[elmayor.pdf|http://kook.ucsd.edu/pub/elmayor.pdf]]
-
 h4. Analysis
 
 Projects such as this (multi-faceted data) often suffer from data visualization.  The tool I've developed here allows immediate visualization of a number of different aspects to this data.  The histograms and kernel-density curves show that offsets we might be able to see are often below the resolution limitation of the instrument; the radial plots echo this with the red filled-region.  In the "observed..." radial plot, we see two symbol types: a filled circle indicating the sign of the offset agrees with theory, and an open circle indicating disagreement.  As a final measure, the observations are de-trended by removing the predictions.  As the far right panel shows, this reveals a wide range of differences (observations that are too large and too small).
 
 It's clear that most stations often disagree in sign and magnitude from predictions based on simple models of strain redistribution in a region from a large earthquake; the magnitude discrepancy may be up to 100 times greater, or up to 20 times smaller.  Our models of predicted strain are sufficient approximations at great distances, so we conclude these instrument either behave unpredictably (causing spurious offsets), or highly localized geologic features control the strain measurement.
-
-h4. Data for El Mayor
-
-The script should standalone; I've made the two datasets (observed and theoretical) available in my public directory [[kook|http://kook.ucsd.edu/pub]].

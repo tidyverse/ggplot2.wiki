@@ -1,5 +1,5 @@
 # Legend Attributes
-[[Return to opts() list|+opts()-List]]
+[[Return to opts() list|opts() theme() List]]
 
 ## Base Plot
 ```s

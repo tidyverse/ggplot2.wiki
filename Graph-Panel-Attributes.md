@@ -1,5 +1,5 @@
 ## Graph/Panel Attributes
-[[Return to opts() list|opts()    theme() List]]
+[[Return to opts() list|-opts()----theme()-List]]
 
 ## Base Plot
 ```s

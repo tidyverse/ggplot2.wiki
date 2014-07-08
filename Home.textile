@@ -39,7 +39,7 @@ h2. Tips and tricks
 * [[Share a legend between two ggplot2 graphs]]
 * [[alternative notation for multiple additions to a plot]]
 * [[plotting polygon shapefiles]]
-* [[List of Options for Fine Tuning Graphs|-opts()----theme()-List]]
+* [[List of Options for Fine Tuning Graphs|opts() theme() List]]
 * [[Legend Attributes]]
 * [[Themes]]
 * [[scales]]

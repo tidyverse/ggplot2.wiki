@@ -51,9 +51,9 @@ plot + theme(plot.background = element_rect(colour = 'purple', fill = 'pink', si
 ## plot.title (text)
 ```s
 #Give the plot a title first
-plot + theme(title = 'Graph Title')
+plot + labs(title = 'Graph Title')
 # Play with title appearance
-plot + theme(title = 'Graph Title', plot.title  = element_text(colour = 'red', angle = 45, size = 10,hjust = 0.5, vjust = 0.5, face = 'bold'))
+plot + labs(title = 'Graph Title') + theme(plot.title  = element_text(colour = 'red', angle = 45, size = 10,hjust = 0.5, vjust = 0.5, face = 'bold'))
 ```
 [[http://imgur.com/18NJW.png]]
 ## plot.margin (unit)

@@ -26,4 +26,4 @@ p
 
 This produces the following plot:
 
-![plot](http://d.pr/gvbf+)
+![](http://s29.postimg.org/lwims21o7/Rplot03.jpg)

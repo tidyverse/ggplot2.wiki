@@ -58,3 +58,4 @@ These are examples of packages or functions which create complete graphics of sp
 * ggdendro ([CRAN page](http://cran.r-project.org/web/packages/ggdendro/index.html)) ([GitHub repo](https://github.com/andrie/ggdendro)): does not implement in this way (as of 0.0-7), but has many of the pieces and some of the separation. Could be expanded/adapted if conventions are settled on.
 * granovaGG ([CRAN page](http://cran.r-project.org/web/packages/granovaGG/index.html)): first release September 4, 2011. 
 * Survival curves: I ([BrianDiggs](https://github.com/BrianDiggs)) have some code that creates Kaplan-Meier curves from `survfit` objects, but it needs work; partially, I was wondering about a framework such as this.
+* ACF, ROC and survival in [qwraps](/dewittpe/qwraps); not (yet) integrated with autoplot

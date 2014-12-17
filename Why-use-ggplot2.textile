@@ -36,5 +36,3 @@ Reasons to use ggplot2 contributed by ggplot2 users.
     * I think the big strength of ggplot2 is graphic-artist quality default output. An an information-focussed point of view.
     * Makes doing the right thing easy, while keeping harder things possible.
     * ggplot2 is an intuitive library that is founded on a logical mapping between data and graphical elements, building plots up not by thinking in terms of dots on paper, but in terms of what the data means.  Think about your data and what you want to communicate, not the mechanics of drawing.
-
- test change

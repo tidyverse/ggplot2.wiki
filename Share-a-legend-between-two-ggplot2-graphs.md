@@ -1,39 +1,37 @@
-# Share a legend between two ggplot2 graphs
+# Share a legend between multiple plots using grid.arrange
 
-Goal: align two plots, and place one or two legends on the side.
+Goal: share a legend between multiple plots that do not also share axes
 
-It is sometimes possible to obtain good results by creating a dummy facetting of the data as in [[Align-two-plots-on-a-page]]. For greater control, you can also use Grid to place the plots and the legends in an arbitrary layout,
+See this example at [RPubs:sjackman/grid_arrange_shared_legend](http://rpubs.com/sjackman/grid_arrange_shared_legend).
 
-Idea:
+It is sometimes possible to obtain good results by creating a dummy faceting of the data as in [[Align-two-plots-on-a-page]], but this technique is not entirely appropriate when the plots do not also share axes. For greater control, you can also use Grid to place the plots and the legends in an arbitrary layout.
 
-1. create your two plots p1 and p2
-2. save the legend of p1 as a separate grob,
-3. strip the legend of p1 and p2,
-4. create three viewports on the page and print p1, p2, p3.
+1. create four plots p1, p2, p3 and p4
+2. save the legend of p1 as a separate grob
+3. strip the legends from the plots
+4. draw the four plots and the legend below them
 
 ```r
 library(ggplot2)
 library(gridExtra)
-dsamp <- diamonds[sample(nrow(diamonds), 1000), ] 
 
+grid_arrange_shared_legend <- function(...) {
+	plots <- list(...)
+	g <- ggplotGrob(plots[[1]] + theme(legend.position="bottom"))$grobs
+	legend <- g[[which(sapply(g, function(x) x$name) == "guide-box")]]
+	lheight <- sum(legend$height)
+	grid.arrange(
+		do.call(arrangeGrob, lapply(plots, function(x)
+			x + theme(legend.position="none"))),
+		legend,
+		ncol = 1,
+		heights = unit.c(unit(1, "npc") - lheight, lheight))
+}
+
+dsamp <- diamonds[sample(nrow(diamonds), 1000), ]
 p1 <- qplot(carat, price, data=dsamp, colour=clarity)
-p2 <- qplot(carat, price, data=dsamp, colour=clarity, geom="path")
-
-g_legend<-function(p){
-tmp <- ggplotGrob(p)
-leg <- which(sapply(tmp$grobs, function(x) x$name) == "guide-box")
-legend <- tmp$grobs[[leg]]
-return(legend)}
-
-legend <- g_legend(p1)
-lwidth <- sum(legend$width)
-
-## using grid.arrange for convenience
-## could also manually push viewports
-grid.arrange(arrangeGrob(p1 + theme(legend.position="none"),
-                                        p2 + theme(legend.position="none"),
-                                        main ="this is a title",
-                                        left = "This is my global Y-axis title"), legend, 
-                     widths=unit.c(unit(1, "npc") - lwidth, lwidth), nrow=1)
-
+p2 <- qplot(cut, price, data=dsamp, colour=clarity)
+p3 <- qplot(color, price, data=dsamp, colour=clarity)
+p4 <- qplot(depth, price, data=dsamp, colour=clarity)
+grid_arrange_shared_legend(p1, p2, p3, p4)
 ```

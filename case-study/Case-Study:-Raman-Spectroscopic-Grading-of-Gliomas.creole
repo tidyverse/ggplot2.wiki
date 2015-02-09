@@ -8,7 +8,7 @@ However, a second advantage of ggplot2 is that it is actually also easy to plot 
 I present here three different plots demonstrating:
 * tabulating and {{{geom_hstep ()}}}
   
-  [[http://hyperspec.r-forge.r-project.org/membership.png|height=150px]],
+  [[https://github.com/cbeleites/ggplotcasestudies/blob/master/data.png|height=150px]],
 * plotting of weighted quantile spectra 
 
   [[http://hyperspec.r-forge.r-project.org/spc.png|height=150px]], and 

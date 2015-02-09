@@ -8,15 +8,15 @@ However, a second advantage of ggplot2 is that it is actually also easy to plot 
 I present here three different plots demonstrating:
 * tabulating and {{{geom_hstep ()}}}
   
-  [[https://github.com/cbeleites/ggplotcasestudies/blob/master/data.png|height=150px]],
+  [[https://github.com/cbeleites/ggplotcasestudies/blob/master/membership.png|height=150px]],
 * plotting of weighted quantile spectra 
 
-  [[http://hyperspec.r-forge.r-project.org/spc.png|height=150px]], and 
+  [[https://github.com/cbeleites/ggplotcasestudies/blob/master/spc.png|height=150px]], and 
 * plotting of 2d histogram with colours according to different classes 
 
-  [[http://hyperspec.r-forge.r-project.org/hist2d.png|height=150px]].
+  [[https://github.com/cbeleites/ggplotcasestudies/blob/master/hist2d.png|height=150px]].
 
-The code is available in two .R files: [[function definitions|http://hyperspec.r-forge.r-project.org/ggplot-gliomas-functions.R]] and [[the source of the actual plots|http://hyperspec.r-forge.r-project.org/ggplot-gliomas-plots.R]]. The remainder of this page is a mix of explanations and the respective function definitions and commands, following my lines of thought for producing the plots. However, if you plan to use the examples in order to produce similar graphs yourself, the two .R files are probably easier to start with: source the -functions file, and then you'll hopefully only need to change the code in -plots.
+The code is available in two .R files: [[function definitions|https://github.com/cbeleites/ggplotcasestudies/blob/master/ggplot-gliomas-functions.R]] and [[the source of the actual plots|https://github.com/cbeleites/ggplotcasestudies/blob/master/ggplot-gliomas-plots.R]]. The remainder of this page is a mix of explanations and the respective function definitions and commands, following my lines of thought for producing the plots. However, if you plan to use the examples in order to produce similar graphs yourself, the two .R files are probably easier to start with: source the -functions file, and then you'll hopefully only need to change the code in -plots.
 
 The Case Study is very much focused on the why and how of producing the plots, and contains just few hints about the application behind.  A paper dealing with the analysis of these data was recently submitted, and I'll put a link in here once it is available. You may also ask me by email for the manuscript of the paper.
 
@@ -158,7 +158,7 @@ ggplot (data = memberships, aes(x = x, y = y, colour = class)) +
   scale_x_continuous (name = "Fraction of Spectra", expand = c (0, 0), limits = c (0, 1.005)) +
   scale_y_continuous (name = "Class Membership", expand = c (0, 0), limits = c (0, 1.005)) 
 ```
-[[http://hyperspec.r-forge.r-project.org/membership.png]]
+[[https://github.com/cbeleites/ggplotcasestudies/blob/master/membership.png]]
 
 Almost half of all spectra do not belong exclusively to one of the three classes. The situation for the low grade tissues is most difficult: not only is this class biochemically "between" the normal and high grade tumours (and will thus probably suffer from confusion with both other classes), but only a small fraction (about 1/4) of the spectra with low grade tissue membership belong completely to this class.
 
@@ -216,7 +216,7 @@ p <- p + facet_grid (class ~ wlrange, scales = "free_x", space = "free",
 
 p
 ```
-[[http://hyperspec.r-forge.r-project.org/spc.png]]
+[[https://github.com/cbeleites/ggplotcasestudies/blob/master/spc.png]]
 
 The spectra of the three classes show differences mainly in the "high wavenumber region" above 2800 1/cm. This is were C-H stretching vibrations give signals. As lipids contain lots of C-H bonds, lipids are a main contributor to these signals (other biomolecules such as proteins have C-H bonds, too, but much less. In addition, the lipid content of brain tissues is high). Lower Raman intensities with increasing malignancy of the tissue in this region are attributed to lower lipid contents of the tissue - which is in fact reported in the literature. 
 However, the distributions of the spectra overlap heavily. This is of course partly due to the fact that almost half of the spectra do belong to a mixture of the classes. On the other hand, it certainly means that sepation of the classes is difficult.  Classifiers will need to pick up small differences over larger spectral regions. Subtracting the mean spectrum of gray tissue as a reference spectrum, the differences are already more pronounced (not shown, but that data is in fact used for the classification).
@@ -292,7 +292,7 @@ p <- ggplot (data = h, aes (x = x, y = y, fill = colour, colour = colour, group 
 ```
 The default background and grid options do not go nicely with the hexagons, and are removed via {{{opts ()}}}. Plot and calculation need to take into account the aspect ratio of the axes. The hexagons were calculated using the same ranges for x and y and are plotted with {{{coord_equal ()}}} so that the hexagons do not get squeezed. This calls for manual setting of the axis limits.  
 
-In addition to this histogram, I want to draw contours into the plot that include 50% of the hard spectra of each class. I construct these contours by using hull polygons (package sp) and peeling of shells, until only half of the spectra are left inside the hull polygon. I think of this as 2d quantiles, and the 50% contour is something like the interquartile range in 2d. Going on with the peeling, I arrive at the "2d median". As the peeling function is a bit longer and not of immediate concern for the graph, I do not display the code here (it is available nicely commented in [[function definitions|http://hyperspec.r-forge.r-project.org/ggplot-gliomas-functions.R]]). I add each contour immediately to the plot as a data.frame holding all three contours and a grouping variable needs much longer to display.
+In addition to this histogram, I want to draw contours into the plot that include 50% of the hard spectra of each class. I construct these contours by using hull polygons (package sp) and peeling of shells, until only half of the spectra are left inside the hull polygon. I think of this as 2d quantiles, and the 50% contour is something like the interquartile range in 2d. Going on with the peeling, I arrive at the "2d median". As the peeling function is a bit longer and not of immediate concern for the graph, I do not display the code here (it is available nicely commented in [[function definitions|https://github.com/cbeleites/ggplotcasestudies/blob/master/ggplot-gliomas-functions.R]]). I add each contour immediately to the plot as a data.frame holding all three contours and a grouping variable needs much longer to display.
 ```r
 library (sp)
 
@@ -372,13 +372,13 @@ plot.with.legend.right <- function (graph, legend, legend.width = 8, legend.unit
 
 plot.with.legend.right (p, l)  # save this one with png () or pdf (): ggsave () would save only the legend
 ```
-[[http://hyperspec.r-forge.r-project.org/hist2d.png]]
+[[https://github.com/cbeleites/ggplotcasestudies/blob/master/hist2d.png]]
 
 The data set is quite dominated by the borderline samples - particularly normal and low grade tissues are frequently mixed. But also the 50% contours of the classes practically touch each other.
 
 However,  the classes are quite overlapping even if only the spectra with hard reference are considered (same hexagon areas and colour scales as above):
 
-[[http://hyperspec.r-forge.r-project.org/hist2dhard.png]]
+[[https://github.com/cbeleites/ggplotcasestudies/blob/master/hist2dhard.png]]
 
 **Claudia Beleites**, \\
 Bioanalytische Chemie,\\

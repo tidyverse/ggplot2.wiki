@@ -45,6 +45,7 @@ On this page are listed some wish-lists for ggplot2.
 ## Visual aspect
 
 - more options to change the x and y axis parameters independently (grid lines, tick length, etc.)
+- option to show ticks as seperators _between_ discrete values rather than as marker to the respective value
 
 ## Themes
 

@@ -15,8 +15,12 @@ Use ggplot2 to plot polygons contained in a shapefile.
 
 ##Data
 The shapefile can be extracted from
-[[http://www.epa.gov/nheerl/arm/documents/design_doc/ecoregion_design.zip]]
 
+~~[[http://www.epa.gov/nheerl/arm/documents/design_doc/ecoregion_design.zip]]~~
+
+[[http://archive.epa.gov/nheerl/arm/web/html/design_files.html]]
+
+[[http://archive.epa.gov/nheerl/arm/web/zip/ecoregion_design.zip]]
 ##Introduction
 
 A shapefile is a group of files containing feature geometry and feature attribute data, as specified by Environmental Systems Research Institute, Inc. (ESRI).  In this example, we are interested in a shapefile that contains the geometry type polygons.  The example shapefile is eco_l3_ut, which contains the ecoregions of Utah.  The group files comprises

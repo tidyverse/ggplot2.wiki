@@ -27,6 +27,8 @@ p <- ggplot(data = d, mapping = aes(x = x, y = y)) +
 p
 ```
 
+![](http://s29.postimg.org/lwims21o7/Rplot03.jpg)
+
 ## Combining two plots
 
 Alternatively, it may be easier to produce separate plots, and align them on the page. We illustrate the procedure with the `gtable` package, used internally for the layout of ggplot objects.
@@ -53,9 +55,8 @@ g1 <- gtable_add_cols(g1, unit(0,"mm")) # add a column for missing legend
 g2 <- ggplotGrob(p2)
 g <- rbind(g1, g2, size="first") # stack the two plots
 g$widths <- unit.pmax(g1$widths, g2$widths) # use the largest widths
+# center the legend vertically
+g$layout[grepl("guide", g$layout$name),c("t","b")] <- c(1,nrow(g))
 grid.newpage()
 grid.draw(g)
 ```
-
-
-![](http://s29.postimg.org/lwims21o7/Rplot03.jpg)

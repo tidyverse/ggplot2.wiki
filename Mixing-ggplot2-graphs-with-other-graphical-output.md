@@ -17,7 +17,7 @@ library(ggplot2)
 p1 = qplot(1:10,rnorm(10))
 p2 = qplot(1:10,rnorm(10))
 library(gridExtra)
-grid.arrange(p1, p2, ncol=2, main = "Main title")
+grid.arrange(p1, p2, ncol=2, top = "Main title")
 ```
 
 ## Place a foreign graphical element inside a ggplot
@@ -48,5 +48,5 @@ virginica.
 g2 <- splitTextGrob(string)
 #"Sepal.Length" "Sepal.Width"  "Petal.Length" "Petal.Width"  "Species"
 g3 <- qplot(Sepal.Length,  Petal.Length, data=iris, colour=Species)
-grid.arrange(g1, g2, g3, ncol=1, main="The iris data")
+grid.arrange(g1, g2, g3, ncol=1, top="The iris data")
 ```

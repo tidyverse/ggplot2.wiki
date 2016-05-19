@@ -23,9 +23,7 @@ Reasons to use ggplot2 contributed by ggplot2 users.
     * easy to make pretty and elaborate graphs
     * carefully chosen default colour schemes and layout so the user needn't worry about aesthetic values that he wouldn't necessarily know himself  well enough
     * consistent look across graphics
-    * literate programming: you describe the plot almost in a natural
-    * language. It makes it much easier to reuse code and come back to a
-    * graph in a few years time without feeling lost.
+    * literate programming: you describe the plot almost in a natural language. It makes it much easier to reuse code and come back to a graph in a few years time without feeling lost.
     * only few high-end functions, but with very wide applicability
     * based on grid, the preferred and recommended way to develop new graphics in R
     * powerful layer system that makes it easy to combine different sources of data

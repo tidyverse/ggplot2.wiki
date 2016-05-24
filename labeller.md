@@ -1,3 +1,6 @@
+NOTE: the labeller API has changed.   Labellers taking `variable`and `value` arguments, like the examples on this page, are now deprecated.  See [Generic labeller function](http://docs.ggplot2.org/current/labellers.html) for more information.
+_____
+
 `facet_grid` has an option, labeller, which is not well documented as to what it does and how it is to be used.  This page is meant to try and document it.  [`facet_wrap` may gain this option as well.](https://github.com/hadley/ggplot2/issues/25) This documentation is descriptive, not proscriptive.  It is based on the structure of the source code and functions and is not guaranteed to work or be correct in future versions.
 
 # Purpose

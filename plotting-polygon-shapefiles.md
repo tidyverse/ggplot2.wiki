@@ -1,10 +1,10 @@
-#Plotting polygon shapefiles
+# Plotting polygon shapefiles
 
-##Goal
+## Goal
 
 Use ggplot2 to plot polygons contained in a shapefile.
 
-##Packages
+## Packages
 
 ```s
   require("rgdal") # requires sp, will use proj.4 if installed
@@ -13,7 +13,7 @@ Use ggplot2 to plot polygons contained in a shapefile.
   require("plyr")
 ```
 
-##Data
+## Data
 The shapefile can be extracted from
 
 ~~[[http://www.epa.gov/nheerl/arm/documents/design_doc/ecoregion_design.zip]]~~
@@ -21,8 +21,8 @@ The shapefile can be extracted from
 [[http://archive.epa.gov/nheerl/arm/web/html/design_files.html]]
 
 [[http://archive.epa.gov/nheerl/arm/web/zip/ecoregion_design.zip]]
-##Introduction
 
+## Introduction
 A shapefile is a group of files containing feature geometry and feature attribute data, as specified by Environmental Systems Research Institute, Inc. (ESRI).  In this example, we are interested in a shapefile that contains the geometry type polygons.  The example shapefile is eco_l3_ut, which contains the ecoregions of Utah.  The group files comprises
 
 <ul>
@@ -40,7 +40,7 @@ The .shp is the main file and contains feature geometry.  The .dbf file contain
 
 The .prj file is the projection of the geometry components.  Using the projection file is often critical when dealing with multiple shapefiles having different projections.  rgdal will use this file to set projection information when creating a spatial object from a shapefile (assuming the .prj file exists or the CRS string is given).  The information can be used to re-project spatial objects as needed.  See the rgdal and sp documentation for details.
 
-##Preparation
+## Preparation
 
 The shapefile contents are loaded as a spatial object and transformed for presentation by ggplot2.
 ```s
@@ -50,7 +50,7 @@ The shapefile contents are loaded as a spatial object and transformed for presen
   utah.df = join(utah.points, utah@data, by="id")
 ```
 
-###Notes
+### Notes
 
 Object utah is an instance of class sp::SpatialPolygonsDataFrame, which holds polygons with attributes.  Any spatial manipulation (such as re-projection) is performed on this object.
 
@@ -88,7 +88,7 @@ One of the remaining attributes is hole.  Each polygon in utah@polygons is defi
 ```
 joins the points to their corresponding attributes and finalizes the data preparation.
 
-##Plotting
+## Plotting
 ```s
   ggplot(utah.df) + 
   aes(long,lat,group=group,fill=LEVEL3_NAM) + 
@@ -99,7 +99,7 @@ joins the points to their corresponding attributes and finalizes the data prepar
 ```
 <img src="http://imgur.com/OhUpw.png" alt="" title="Utah Ecoregions" />
 
-##Problems
+## Problems
 ```s
   utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
   names(utah.points)[which(names(utah.points)=="id")] = "LEVEL3"
@@ -115,7 +115,7 @@ joins the points to their corresponding attributes and finalizes the data prepar
 
 In this plot, one of the polygons in the ecoregion Wasatch and Uinta Mountains is obscured by a the polygon of ecoregion Colorado Plateaus because the hole is not used to remove fill from the Colorado Plateaus polygon.  In the original SpatialFramesDataFrame, we got lucky in that Wasatch and Uinta Mountains were defined as three separate polygon instances in utah@polygons rather than as a single instance of multiple polygons.  We also were lucky that the Wasatch and Uinta Mountains polygon inside Colorado Plateaus appears after the Colorado Plateaus polygon.  Using id as the region identifier maintained this order, and the plot was properly rendered.  If the shapefile had been produced in another way, we might not have been so lucky and have ended up with the Wasatch and Uinta Mountains polygon obscured.  Bottom line: plots need to be checked for correctness.
 
-##Workaround: forced layering of geom_plot
+## Workaround: forced layering of geom_plot
 Force-order the plot to insure obscured polygons are moved above their obscurers.
 ```s
   utah.points = fortify.SpatialPolygonsDataFrame(utah, region="LEVEL3")
@@ -131,15 +131,15 @@ Force-order the plot to insure obscured polygons are moved above their obscurers
 ```
 <img src="http://imgur.com/M6iIR.png" alt="" title="Force-order correction" />
 
-##Additional techniques
-###Getting at label points
+## Additional techniques
+### Getting at label points
 Felipe points out that sp::coordinates returns the centroid label points from SpatialPolygons.
 ```s
   label_points = coordinates(utah)
 ```
 The coordinate points can be bound to the data to specify text location in geom_text.
 
-##References
+## References
 ESRI Shapefile Technical Description [[http://www.esri.com/library/whitepapers/pdfs/shapefile.pdf]]
 
 Detailed discussion of package sp classes (and many other spatial topics) can be found in the excellent Bivand, R.S., Pebesma, E.J. & Gómez-Rubio, V., 2008. Applied Spatial Data Analysis with R 1st ed., Springer.

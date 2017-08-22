@@ -90,5 +90,5 @@ Writing you own scale is now fairly simple - you need to figure out which compon
 * `breaks` and `labels` determine the breaks from the limits, and the labels
   from the breaks.
 
-To get started, I recommend downloading the source versions of `ggplot2` and `scales` off CRAN. This will provide you with a large set of examples to build learn from and build on.
+To get started, I recommend downloading the source versions of `ggplot2` and `scales` off CRAN. This will provide you with a large set of examples to learn from and build on.
 

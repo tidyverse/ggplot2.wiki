@@ -74,6 +74,13 @@ S. Suchindran, D. Rivedal, J. R. Guyton, T. Milledge, X. Gao, A. Benjamin,
 S. Vuilleumier, B. M. Bolker, and O. Lévêque. 2010. [[Effects of colonization asymmetries on metapopulation persistence|http://www.sciencedirect.com/science/article/B6WXD-50G6W5P-1/2/23355620ea6d30b21ff83d1bde42e226]]. Theoretical Population Biology 78, no. 3 (November): 225-238. doi:10.1016/j.tpb.2010.06.007.
 
 ## Economics
+
+Bagnai, A., Granville, B., and Mongeau Ospina, C.A. (2017), [Withdrawal of Italy from the euro area: Stochastic simulations of a structural macroeconometric model](https://doi.org/10.1016/j.econmod.2017.04.010). Economic Modelling, 64, 524-538 (figures 1, 2 and 3).
+
+Bagnai, A. and Mongeau Ospina, C.A. (2016) ["Asymmetric asymmetries" in Eurozone markets gasoline pricing](https://doi.org/10.1016/j.jeca.2016.03.004), The Journal of Economic Asymmetries, 13, 89-99 (figures 1 and 2).
+
+Bagnai, A. and Mongeau Ospina, C.A. (2018), [Asymmetries, outliers and structural stability in the US gasoline market](https://doi.org/10.1016/j.eneco.2017.11.014). Energy Economics, 69, 250-260 (figure 2).
+
 J. J. Horton. [The condition of the turking class: Are online employers fair and honest?](http://arxiv.org/abs/1001.1172)  2010.
 
 Sharad Goel, Jake M. Hofman, Sébastien Lahaie, David M. Pennock. [Predicting consumer behavior with Web search](http://www.pnas.org/content/107/41/17486). PNAS, 107(41), 17486-17490 (2010).

@@ -76,7 +76,7 @@ S. Vuilleumier, B. M. Bolker, and O. Lévêque. 2010. [[Effects of colonization 
 ## Economics
 J. J. Horton. [The condition of the turking class: Are online employers fair and honest?](http://arxiv.org/abs/1001.1172)  2010.
 
-Sharad Goel, Jake M. Hofman, Sébastien Lahaie, David M. Pennock. [P
+Sharad Goel, Jake M. Hofman, Sébastien Lahaie, David M. Pennock. [Predicting consumer behavior with Web search](http://www.pnas.org/content/107/41/17486). PNAS, 107(41), 17486-17490 (2010).
 
 ## Chemistry
 C. Beleites, K. Geiger, M. Kirsch, S. B. Sobottka, G. Schackert and R. Salzer: [Raman spectroscopic grading of astrocytoma tissues: using soft reference information.](http://www.springerlink.com/content/5020361378260270/)

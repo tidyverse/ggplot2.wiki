@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org/) instead!
+
 Goal: two plots with different meaning (y-scale, geom, etc.) need to be aligned for they share a common x-axis.
 
 There are two stategies: use facetting, or create two separate plots and combine them on a page.

@@ -1,4 +1,4 @@
-# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org/) instead!
+Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org/) instead!
 
 To publicize the new location of the [[ggplot2 wiki|Home]] and to showcase more of the things that you're doing with ggplot2, we're organizing a second ggplot2 case study competition. To enter, you need to write up a small case study where you've found ggplot2 useful and add it to the [[home page|Home]].  A valid entry is a wiki page that contains (at a minimum):
 

@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org/) instead!
+
 # autoplot
 **NOTE: This is still a discussion and nothing is final.**
 

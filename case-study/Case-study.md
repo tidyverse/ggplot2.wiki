@@ -1,3 +1,4 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org/) instead!
 
 
 To start the ball rolling on the new ggplot2 wiki and to show case some of things that you're doing with ggplot2, I've organised the first ggplot2 case study competition.  To enter, you need to write up a small case study where you've found ggplot2 useful.  A valid entry is a wiki page that contains (at a minimum):

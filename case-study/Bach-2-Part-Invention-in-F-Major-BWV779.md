@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org/) instead!
+
 # Background
 Modern [[musical notation|http://en.wikipedia.org/wiki/Musical_notation]] encodes musical symbols for the purpose of communicating with musicians.  However, the format is optimized for musical performance rather than pattern analysis.  R and ggplot2 can be used to analyze music and highlight patterns in a visual medium that are otherwise somewhat difficult to discern. 
 

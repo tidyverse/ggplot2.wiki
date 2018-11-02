@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 *  Calling qplot in a function or a for loop yields a blank page.
 
 *you need to explicitly call the print() method.*

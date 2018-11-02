@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 Illustration of the various elements of a ggplot. The names are taken from the corresponding `opts()` parameters.
 ![layout](http://i.imgur.com/OdU5p.png)
 ## TODO: 

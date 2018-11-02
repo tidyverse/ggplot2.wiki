@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org/) instead!
+
 This page aims at presenting the major steps involved in creating a new geom for the ggplot2 graphing package.
 
 You can download a self-contained file with all the code of this page at [[http://code.google.com/p/ggextra/source/browse/trunk/demos/geom-field-test.r]]

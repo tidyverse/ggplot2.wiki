@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 # Recommended Reading
 
 This is meant to provided references to high quality works on visualizing data.  If you know of a great reference that was left out, please add it!  If you have read one of these and are inclined, please share your thoughts.

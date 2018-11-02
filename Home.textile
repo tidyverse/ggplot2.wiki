@@ -1,4 +1,4 @@
-*The ggplot2 wiki is no longer maintained, please use the "ggplot2 website":http://ggplot2.tidyverse.org instead!*
+<h1>*Note: The ggplot2 wiki is no longer maintained, please use the "ggplot2 website":http://ggplot2.tidyverse.org instead!*</h1>
 
 ***
 

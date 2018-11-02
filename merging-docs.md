@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 # Merging docs
 
 These instructions are for ggplot2 collaborators who can make changes to the main repo. They detail the steps to take when someone submits a pull request for documentation changes.

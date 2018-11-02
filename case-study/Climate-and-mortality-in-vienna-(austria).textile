@@ -1,3 +1,4 @@
+<h1>Note: The ggplot2 wiki is no longer maintained, please use the "ggplot2 website":https://ggplot2.tidyverse.org instead!</h1>
  The goal is to identify and describe the influence of thermal stress on the human health for the different federal states of Austria between 1971 and 2007 and to apply the findings to different regional climate model data for the period 2000-2100.
 
 Thermal stress could be heat load during summer or cold stress in winter. Generally it is easier to identify the influence of heat load on human health, because of the faster responses and due to the climate change discussion and the european summer 2003 (many people died during the heatwaves of june and august) the focus is on heat stress.

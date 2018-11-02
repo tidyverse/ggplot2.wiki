@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 `ggplot2` is based on Grid graphics, and is therefore mostly incompatible with standard R graphics functions. In particular,
 
   * `par()` is without effect to specify a layout (mfrow, etc.)

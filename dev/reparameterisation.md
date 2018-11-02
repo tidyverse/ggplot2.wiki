@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 Scales and geoms interact because the geom may not be parameterised in variables that the scales know about. For example:
 
  * bar: width, ymin = 0

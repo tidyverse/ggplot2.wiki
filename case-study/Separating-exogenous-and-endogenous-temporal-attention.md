@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 Authors: Mike Lawrence & Ray Klein, Dalhousie University
 
 This case study describes work that at the time of the creation of this post (2010-09-18) is currently under peer review.

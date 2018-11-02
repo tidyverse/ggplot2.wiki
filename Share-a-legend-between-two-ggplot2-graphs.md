@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 # Share a legend between multiple plots using grid.arrange
 
 Goal: share a legend between multiple plots that do not also share axes

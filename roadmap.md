@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 # ggplot2 0.8.9
 
 Many bug fixes, particularly contributed by Kohske Takahashi.  Just needs testing before release.

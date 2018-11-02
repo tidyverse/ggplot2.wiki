@@ -1,3 +1,5 @@
+<h1>Note: The ggplot2 wiki is no longer maintained, please use the "ggplot2 website":https://ggplot2.tidyverse.org instead!</h1>
+
 The amount of light absorbed and scattered by neocortical (surface) brain tissue is altered
 by neuronal activity. Imaging of intrinsic optical signals (ImIOS), a
 technique for mapping these optical changes with an imaging

@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 NOTE: the labeller API has changed.   Labellers taking `variable`and `value` arguments, like the examples on this page, are now deprecated.  See [Generic labeller function](http://docs.ggplot2.org/current/labellers.html) for more information.
 _____
 

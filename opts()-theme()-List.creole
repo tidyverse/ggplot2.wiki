@@ -1,3 +1,5 @@
+= Note: The ggplot2 wiki is no longer maintained, please use the ggplot2 website, [[https://ggplot2.tidyverse.org|ggplot2 website]], instead!
+
 == opts() / theme() list
 This page presents the list of available options for fine tuning a ggplot2 graph object. 
 

@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 # Improving the ggplot2 documentation
 
 Thanks for being interested in improving ggplot2!  To get started, you first need to have a github account, so before you get started, make sure to [sign up for a free account](https://github.com/signup/free).

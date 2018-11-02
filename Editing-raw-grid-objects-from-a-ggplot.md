@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org/) instead!
+
 # Editing raw Grid objects from a ggplot
 
 1. save the plot as a grob

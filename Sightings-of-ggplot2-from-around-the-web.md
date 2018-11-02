@@ -1,3 +1,5 @@
+# Note: The ggplot2 wiki is no longer maintained, please use the [ggplot2 website](https://ggplot2.tidyverse.org) instead!
+
 * 2011-09: [You just shared a link. How long will people pay attention? (bitly blog)](http://blog.bitly.com/post/9887686919/you-just-shared-a-link-how-long-will-people-pay)
 * 2011-02: [A look at Smiley by the numbers (37signals)](http://37signals.com/svn/posts/2787-a-look-at-smiley-by-the-numbers)
 * 2011-02: [Choropleth tutorial and regression coefficient plots](http://dsparks.wordpress.com/2011/02/21/choropleth-tutorial-and-regression-coefficient-plots/)
